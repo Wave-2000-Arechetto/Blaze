@@ -10,3 +10,16 @@ G:\STS2mod\Blaze\.godot\mono\temp\obj\ExportDebug\win-x64\Blaze.dll
 G:\STS2mod\Blaze\.godot\mono\temp\obj\ExportDebug\win-x64\refint\Blaze.dll
 G:\STS2mod\Blaze\.godot\mono\temp\obj\ExportDebug\win-x64\Blaze.pdb
 G:\STS2mod\Blaze\.godot\mono\temp\obj\ExportDebug\win-x64\ref\Blaze.dll
+C:\Users\hw\Documents\GitHub\Blaze\.godot\mono\temp\bin\ExportDebug\win-x64\Blaze.deps.json
+C:\Users\hw\Documents\GitHub\Blaze\.godot\mono\temp\bin\ExportDebug\win-x64\Blaze.dll
+C:\Users\hw\Documents\GitHub\Blaze\.godot\mono\temp\bin\ExportDebug\win-x64\Blaze.pdb
+C:\Users\hw\Documents\GitHub\Blaze\.godot\mono\temp\obj\ExportDebug\win-x64\Blaze.csproj.AssemblyReference.cache
+C:\Users\hw\Documents\GitHub\Blaze\.godot\mono\temp\obj\ExportDebug\win-x64\Blaze.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hw\Documents\GitHub\Blaze\.godot\mono\temp\obj\ExportDebug\win-x64\Blaze.AssemblyInfoInputs.cache
+C:\Users\hw\Documents\GitHub\Blaze\.godot\mono\temp\obj\ExportDebug\win-x64\Blaze.AssemblyInfo.cs
+C:\Users\hw\Documents\GitHub\Blaze\.godot\mono\temp\obj\ExportDebug\win-x64\Blaze.csproj.CoreCompileInputs.cache
+C:\Users\hw\Documents\GitHub\Blaze\.godot\mono\temp\obj\ExportDebug\win-x64\Blaze.sourcelink.json
+C:\Users\hw\Documents\GitHub\Blaze\.godot\mono\temp\obj\ExportDebug\win-x64\Blaze.dll
+C:\Users\hw\Documents\GitHub\Blaze\.godot\mono\temp\obj\ExportDebug\win-x64\refint\Blaze.dll
+C:\Users\hw\Documents\GitHub\Blaze\.godot\mono\temp\obj\ExportDebug\win-x64\Blaze.pdb
+C:\Users\hw\Documents\GitHub\Blaze\.godot\mono\temp\obj\ExportDebug\win-x64\ref\Blaze.dll

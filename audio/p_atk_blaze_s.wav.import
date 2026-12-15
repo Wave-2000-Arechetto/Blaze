@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://gw3k6nx88i3i"
-path="res://.godot/imported/p_atk_blaze_s.wav-54f0f5886bcca36c82bbedf0354de924.sample"
+path="res://.godot/imported/p_atk_blaze_s.wav-1f916d198168bafe7bcd3714b603dba9.sample"
 
 [deps]
 
-source_file="res://Blaze/audio/p_atk_blaze_s.wav"
-dest_files=["res://.godot/imported/p_atk_blaze_s.wav-54f0f5886bcca36c82bbedf0354de924.sample"]
+source_file="res://audio/p_atk_blaze_s.wav"
+dest_files=["res://.godot/imported/p_atk_blaze_s.wav-1f916d198168bafe7bcd3714b603dba9.sample"]
 
 [params]
 

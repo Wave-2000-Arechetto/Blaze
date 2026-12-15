@@ -17,6 +17,7 @@ namespace Blaze.Scripts;
 [ModInitializer("Init")]
 public static class Entry
 {
+    private static Harmony? _harmony;
     public static void Init()
     {
         var assembly = Assembly.GetExecutingAssembly();
@@ -31,6 +32,8 @@ public static class Entry
                 key: "skin_data", fileName: "blaze_skin_data.json", scope: SaveScope.Global,
                 defaultFactory: () => new SkinData(), autoCreateIfMissing: true);
         }
+        _harmony = new Harmony("sts2.wave.Blaze");
+		_harmony.PatchAll();
         Log.Debug("Blaze mod initialized.");
     }
 }

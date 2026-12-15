@@ -5,22 +5,86 @@
     <RestoreTool Condition=" '$(RestoreTool)' == '' ">NuGet</RestoreTool>
     <ProjectAssetsFile Condition=" '$(ProjectAssetsFile)' == '' ">$(MSBuildThisFileDirectory)project.assets.json</ProjectAssetsFile>
     <NuGetPackageRoot Condition=" '$(NuGetPackageRoot)' == '' ">$(UserProfile)\.nuget\packages\</NuGetPackageRoot>
-    <NuGetPackageFolders Condition=" '$(NuGetPackageFolders)' == '' ">C:\Users\22884\.nuget\packages\</NuGetPackageFolders>
+    <NuGetPackageFolders Condition=" '$(NuGetPackageFolders)' == '' ">C:\Users\hw\.nuget\packages\</NuGetPackageFolders>
     <NuGetProjectStyle Condition=" '$(NuGetProjectStyle)' == '' ">PackageReference</NuGetProjectStyle>
     <NuGetToolVersion Condition=" '$(NuGetToolVersion)' == '' ">7.0.0</NuGetToolVersion>
   </PropertyGroup>
   <ItemGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
-    <SourceRoot Include="C:\Users\22884\.nuget\packages\" />
+    <SourceRoot Include="C:\Users\hw\.nuget\packages\" />
   </ItemGroup>
   <ItemGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
-    <Content Include="$(NuGetPackageRoot)sts2.ritsulib\0.4.31\contentFiles\any\net9.0\.godot\mono\temp\obj\Release\mod_manifest.generated.json" Condition="Exists('$(NuGetPackageRoot)sts2.ritsulib\0.4.31\contentFiles\any\net9.0\.godot\mono\temp\obj\Release\mod_manifest.generated.json')">
+    <None Include="$(NuGetPackageRoot)sts2.ritsulib\0.6.23\contentFiles\any\any\RitsuLib.References.props" Condition="Exists('$(NuGetPackageRoot)sts2.ritsulib\0.6.23\contentFiles\any\any\RitsuLib.References.props')">
       <NuGetPackageId>STS2.RitsuLib</NuGetPackageId>
-      <NuGetPackageVersion>0.4.31</NuGetPackageVersion>
-      <NuGetItemType>Content</NuGetItemType>
+      <NuGetPackageVersion>0.6.23</NuGetPackageVersion>
+      <NuGetItemType>None</NuGetItemType>
       <Pack>false</Pack>
       <Private>False</Private>
-      <Link>.godot\mono\temp\obj\Release\mod_manifest.generated.json</Link>
-    </Content>
+      <Link>RitsuLib.References.props</Link>
+    </None>
+    <None Include="$(NuGetPackageRoot)sts2.ritsulib\0.6.23\contentFiles\any\any\assets.rpak" Condition="Exists('$(NuGetPackageRoot)sts2.ritsulib\0.6.23\contentFiles\any\any\assets.rpak')">
+      <NuGetPackageId>STS2.RitsuLib</NuGetPackageId>
+      <NuGetPackageVersion>0.6.23</NuGetPackageVersion>
+      <NuGetItemType>None</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>assets.rpak</Link>
+    </None>
+    <None Include="$(NuGetPackageRoot)sts2.ritsulib\0.6.23\contentFiles\any\any\compat-target.txt" Condition="Exists('$(NuGetPackageRoot)sts2.ritsulib\0.6.23\contentFiles\any\any\compat-target.txt')">
+      <NuGetPackageId>STS2.RitsuLib</NuGetPackageId>
+      <NuGetPackageVersion>0.6.23</NuGetPackageVersion>
+      <NuGetItemType>None</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>compat-target.txt</Link>
+    </None>
+    <None Include="$(NuGetPackageRoot)sts2.ritsulib\0.6.23\contentFiles\any\any\loader\STS2-RitsuLib.dll" Condition="Exists('$(NuGetPackageRoot)sts2.ritsulib\0.6.23\contentFiles\any\any\loader\STS2-RitsuLib.dll')">
+      <NuGetPackageId>STS2.RitsuLib</NuGetPackageId>
+      <NuGetPackageVersion>0.6.23</NuGetPackageVersion>
+      <NuGetItemType>None</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>loader\STS2-RitsuLib.dll</Link>
+    </None>
+    <None Include="$(NuGetPackageRoot)sts2.ritsulib\0.6.23\contentFiles\any\any\mod_manifest.json" Condition="Exists('$(NuGetPackageRoot)sts2.ritsulib\0.6.23\contentFiles\any\any\mod_manifest.json')">
+      <NuGetPackageId>STS2.RitsuLib</NuGetPackageId>
+      <NuGetPackageVersion>0.6.23</NuGetPackageVersion>
+      <NuGetItemType>None</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>mod_manifest.json</Link>
+    </None>
+    <None Include="$(NuGetPackageRoot)sts2.ritsulib\0.6.23\contentFiles\any\any\ritsulib-variants.manifest" Condition="Exists('$(NuGetPackageRoot)sts2.ritsulib\0.6.23\contentFiles\any\any\ritsulib-variants.manifest')">
+      <NuGetPackageId>STS2.RitsuLib</NuGetPackageId>
+      <NuGetPackageVersion>0.6.23</NuGetPackageVersion>
+      <NuGetItemType>None</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>ritsulib-variants.manifest</Link>
+    </None>
+    <None Include="$(NuGetPackageRoot)sts2.ritsulib\0.6.23\contentFiles\any\any\viewer\assets\index.css" Condition="Exists('$(NuGetPackageRoot)sts2.ritsulib\0.6.23\contentFiles\any\any\viewer\assets\index.css')">
+      <NuGetPackageId>STS2.RitsuLib</NuGetPackageId>
+      <NuGetPackageVersion>0.6.23</NuGetPackageVersion>
+      <NuGetItemType>None</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>viewer\assets\index.css</Link>
+    </None>
+    <None Include="$(NuGetPackageRoot)sts2.ritsulib\0.6.23\contentFiles\any\any\viewer\assets\index.js" Condition="Exists('$(NuGetPackageRoot)sts2.ritsulib\0.6.23\contentFiles\any\any\viewer\assets\index.js')">
+      <NuGetPackageId>STS2.RitsuLib</NuGetPackageId>
+      <NuGetPackageVersion>0.6.23</NuGetPackageVersion>
+      <NuGetItemType>None</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>viewer\assets\index.js</Link>
+    </None>
+    <None Include="$(NuGetPackageRoot)sts2.ritsulib\0.6.23\contentFiles\any\any\viewer\index.html" Condition="Exists('$(NuGetPackageRoot)sts2.ritsulib\0.6.23\contentFiles\any\any\viewer\index.html')">
+      <NuGetPackageId>STS2.RitsuLib</NuGetPackageId>
+      <NuGetPackageVersion>0.6.23</NuGetPackageVersion>
+      <NuGetItemType>None</NuGetItemType>
+      <Pack>false</Pack>
+      <Private>False</Private>
+      <Link>viewer\index.html</Link>
+    </None>
   </ItemGroup>
   <ItemGroup Condition=" '$(Language)' == 'C#' AND '$(ExcludeRestorePackageImports)' != 'true' ">
     <Compile Include="$(NuGetPackageRoot)krafs.publicizer\2.3.2\contentfiles\cs\any\Publicizer\IgnoresAccessChecksToAttribute.cs" Condition="Exists('$(NuGetPackageRoot)krafs.publicizer\2.3.2\contentfiles\cs\any\Publicizer\IgnoresAccessChecksToAttribute.cs')">
@@ -33,7 +97,7 @@
     </Compile>
   </ItemGroup>
   <ImportGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
-    <Import Project="$(NuGetPackageRoot)godot.sourcegenerators\4.5.1\build\Godot.SourceGenerators.props" Condition="Exists('$(NuGetPackageRoot)godot.sourcegenerators\4.5.1\build\Godot.SourceGenerators.props')" />
     <Import Project="$(NuGetPackageRoot)krafs.publicizer\2.3.2\build\Krafs.Publicizer.props" Condition="Exists('$(NuGetPackageRoot)krafs.publicizer\2.3.2\build\Krafs.Publicizer.props')" />
+    <Import Project="$(NuGetPackageRoot)godot.sourcegenerators\4.5.1\build\Godot.SourceGenerators.props" Condition="Exists('$(NuGetPackageRoot)godot.sourcegenerators\4.5.1\build\Godot.SourceGenerators.props')" />
   </ImportGroup>
 </Project>

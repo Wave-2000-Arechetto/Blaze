@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://dwokiee77vqgj"
-path="res://.godot/imported/p_aoe_mon3tr_n.wav-6ffeff3b690cb0df6e13874bec7e4b4b.sample"
+path="res://.godot/imported/p_aoe_mon3tr_n.wav-e7cd9da8c8bf278d76b9d71e8288e6ee.sample"
 
 [deps]
 
-source_file="res://Blaze/audio/p_aoe_mon3tr_n.wav"
-dest_files=["res://.godot/imported/p_aoe_mon3tr_n.wav-6ffeff3b690cb0df6e13874bec7e4b4b.sample"]
+source_file="res://audio/p_aoe_mon3tr_n.wav"
+dest_files=["res://.godot/imported/p_aoe_mon3tr_n.wav-e7cd9da8c8bf278d76b9d71e8288e6ee.sample"]
 
 [params]
 

@@ -291,6 +291,11 @@ public class Blaze : ModCharacterTemplate<BlazeCardPool, BlazeRelicPool, BlazePo
         new(typeof(ChangeWeapon), 1)
     ];
 
+    
+
+
+
+
     protected override IEnumerable<Type> StartingRelicTypes => [
         typeof(MeltPoint),
 

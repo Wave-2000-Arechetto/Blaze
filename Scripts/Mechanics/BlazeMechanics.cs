@@ -74,9 +74,13 @@ public static class BlazeMechanics
 
     public static async Task CandleChosenCard(PlayerChoiceContext context, Player player, CardModel card)
     {
-        CardCmd.ApplyKeyword(card, BlazeKeywords.CandledKeyword);
-        await CardCmd.Exhaust(context, card);
-        await StoreCandleCard(context, player, card);
+        if (!card.Keywords.Contains(BlazeKeywords.CandledKeyword))
+        {
+            CardCmd.ApplyKeyword(card, BlazeKeywords.CandledKeyword);
+            await CardCmd.Exhaust(context, card);
+            await StoreCandleCard(context, player, card);
+        }
+        
     }
 
     public static async Task ChooseAndCandleCard(PlayerChoiceContext context, Player player, IReadOnlyList<CardModel> cards, CardModel source)

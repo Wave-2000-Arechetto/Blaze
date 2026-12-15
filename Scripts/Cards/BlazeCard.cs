@@ -18,28 +18,23 @@ public abstract class BlazeCard : ModCardTemplate
 
     public bool IsCandled => this.HasModKeyword(BlazeKeywords.CandledKeyword);
 
-    public override CardAssetProfile AssetProfile
+    public string replaceID(string path)
     {
-        get
-        {
-            var name = System.Text.RegularExpressions.Regex.Replace(GetType().Name, "([a-z0-9])([A-Z])", "$1_$2")
-                .ToLowerInvariant();
-            var profile = base.AssetProfile with { PortraitPath = $"res://Blaze/images/cards/{name}.png" };
-            if (!IsCandled)
-            {
-                return profile;
-            }
-
-            var candledFramePath = Type switch
-            {
-                CardType.Attack => "res://Blaze/images/bg_attack_track_512.png",
-                CardType.Power => "res://Blaze/images/bg_power_track_512.png",
-                _ => "res://Blaze/images/bg_skill_track_512.png"
-            };
-
-            return profile with { FramePath = candledFramePath };
-        }
+        return path.Replace("blaze_card_","");
     }
+    public override CardAssetProfile AssetProfile => new(
+        PortraitPath: 
+        $"res://Blaze/images/cards/{replaceID(Id.Entry.ToLowerInvariant())}.png",
+        // 根据不同类型设置不同卡框
+        FramePath: (IsCandled) switch
+        {
+            true => "res://Blaze/images/bg_blaze_candled.png",
+            false => "res://Blaze/images/bg_blaze.png",
+            
+        },
+        PortraitBorderPath: "res://Blaze/images/bg_border.png",
+        BannerTexturePath: "res://Blaze/images/bg_banner.png"
+    );
 
     protected BlazeCard(int energyCost, CardType type, CardRarity rarity, TargetType targetType)
         : base(energyCost, type, rarity, targetType, true)

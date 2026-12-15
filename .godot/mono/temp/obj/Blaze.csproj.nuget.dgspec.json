@@ -1,27 +1,25 @@
 {
   "format": 1,
   "restore": {
-    "G:\\STS2mod\\Blaze\\Blaze.csproj": {}
+    "C:\\Users\\hw\\Documents\\GitHub\\Blaze\\Blaze.csproj": {}
   },
   "projects": {
-    "G:\\STS2mod\\Blaze\\Blaze.csproj": {
+    "C:\\Users\\hw\\Documents\\GitHub\\Blaze\\Blaze.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "G:\\STS2mod\\Blaze\\Blaze.csproj",
+        "projectUniqueName": "C:\\Users\\hw\\Documents\\GitHub\\Blaze\\Blaze.csproj",
         "projectName": "Blaze",
-        "projectPath": "G:\\STS2mod\\Blaze\\Blaze.csproj",
-        "packagesPath": "C:\\Users\\22884\\.nuget\\packages\\",
-        "outputPath": "G:\\STS2mod\\Blaze\\.godot\\mono\\temp\\obj\\",
+        "projectPath": "C:\\Users\\hw\\Documents\\GitHub\\Blaze\\Blaze.csproj",
+        "packagesPath": "C:\\Users\\hw\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\hw\\Documents\\GitHub\\Blaze\\.godot\\mono\\temp\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\22884\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+          "C:\\Users\\hw\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
         ],
         "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -41,7 +39,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "10.0.300"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net9.0": {
@@ -58,11 +56,6 @@
               "version": "[4.5.1, )",
               "autoReferenced": true
             },
-            "GodotSharpEditor": {
-              "target": "Package",
-              "version": "[4.5.1, )",
-              "autoReferenced": true
-            },
             "Krafs.Publicizer": {
               "suppressParent": "All",
               "target": "Package",
@@ -70,7 +63,7 @@
             },
             "STS2.RitsuLib": {
               "target": "Package",
-              "version": "[0.4.31, )"
+              "version": "[0.6.23, )"
             }
           },
           "imports": [
@@ -84,12 +77,43 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[9.0.23, 9.0.23]"
+            },
+            {
+              "name": "Microsoft.AspNetCore.App.Runtime.win-x64",
+              "version": "[9.0.23, 9.0.23]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[9.0.23, 9.0.23]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Runtime.win-x64",
+              "version": "[9.0.23, 9.0.23]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[9.0.23, 9.0.23]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Runtime.win-x64",
+              "version": "[9.0.23, 9.0.23]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.301/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.404/PortableRuntimeIdentifierGraph.json"
+        }
+      },
+      "runtimes": {
+        "win-x64": {
+          "#import": []
         }
       }
     }
