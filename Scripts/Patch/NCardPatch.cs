@@ -2,6 +2,7 @@ using Godot;
 using HarmonyLib;
 
 using Blaze.Scripts.Cards;
+using Blaze.Scripts.Pools;
 using MegaCrit.Sts2.Core.Nodes.Cards;
 
 [HarmonyPatch(typeof(NCard), "Reload")]
@@ -10,10 +11,14 @@ public static class NCardFramePatch
     private const string OriginalPositionKey =
         "blaze_original_frame_position";
 
+    private const string OriginalScaleKey =
+        "blaze_original_frame_scale";
+
     public static float BlazeScale = 440f / 320f;
     public static float BlazeOffsetY = 0f;
 
     [HarmonyPostfix]
+    [HarmonyPriority(Priority.Last)]
     public static void Postfix(
         NCard __instance,
         TextureRect? ____frame)
@@ -21,24 +26,59 @@ public static class NCardFramePatch
         if (____frame is null || !__instance.IsNodeReady())
             return;
 
-        // 关键：其他 MOD 的卡牌直接不处理。
-        if (__instance.Model is not BlazeCard)
-            return;
-
         TextureRect frame = ____frame;
 
-        if (!frame.HasMeta(OriginalPositionKey))
+        bool shouldModify =
+            __instance.Model is BlazeCard ||
+            __instance.Model?.Pool is BlazeCardPool;
+
+        if (shouldModify)
         {
-            frame.SetMeta(
-                OriginalPositionKey,
-                frame.Position);
+            SaveOriginalState(frame);
+
+            Vector2 originalPosition =
+                frame.GetMeta(OriginalPositionKey).AsVector2();
+
+            frame.Scale = Vector2.One * BlazeScale;
+            frame.Position =
+                originalPosition + new Vector2(0f, BlazeOffsetY);
+
+            return;
         }
 
-        Vector2 originalPosition =
-            frame.GetMeta(OriginalPositionKey).AsVector2();
+        // 只恢复本补丁修改过的框，绝不重置其他 MOD 的缩放。
+        RestoreIfModified(frame);
+    }
 
-        frame.Scale = Vector2.One * BlazeScale;
-        frame.Position =
-            originalPosition + new Vector2(0f, BlazeOffsetY);
+    private static void SaveOriginalState(TextureRect frame)
+    {
+        if (!frame.HasMeta(OriginalPositionKey))
+        {
+            frame.SetMeta(OriginalPositionKey, frame.Position);
+        }
+
+        if (!frame.HasMeta(OriginalScaleKey))
+        {
+            frame.SetMeta(OriginalScaleKey, frame.Scale);
+        }
+    }
+
+    private static void RestoreIfModified(TextureRect frame)
+    {
+        if (!frame.HasMeta(OriginalScaleKey))
+            return;
+
+        frame.Scale =
+            frame.GetMeta(OriginalScaleKey).AsVector2();
+
+        frame.RemoveMeta(OriginalScaleKey);
+
+        if (frame.HasMeta(OriginalPositionKey))
+        {
+            frame.Position =
+                frame.GetMeta(OriginalPositionKey).AsVector2();
+
+            frame.RemoveMeta(OriginalPositionKey);
+        }
     }
 }
