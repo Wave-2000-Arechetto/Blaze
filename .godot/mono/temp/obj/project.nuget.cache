@@ -1,19 +1,17 @@
 {
   "version": 2,
-  "dgSpecHash": "MkO5VZd/fGA=",
+  "dgSpecHash": "RZB3PUwLdXs=",
   "success": true,
   "projectFilePath": "C:\\Users\\hw\\Documents\\GitHub\\Blaze\\Blaze.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\hw\\.nuget\\packages\\godot.sourcegenerators\\4.5.1\\godot.sourcegenerators.4.5.1.nupkg.sha512",
     "C:\\Users\\hw\\.nuget\\packages\\godotsharp\\4.5.1\\godotsharp.4.5.1.nupkg.sha512",
+    "C:\\Users\\hw\\.nuget\\packages\\godotsharpeditor\\4.5.1\\godotsharpeditor.4.5.1.nupkg.sha512",
     "C:\\Users\\hw\\.nuget\\packages\\krafs.publicizer\\2.3.2\\krafs.publicizer.2.3.2.nupkg.sha512",
     "C:\\Users\\hw\\.nuget\\packages\\sts2.ritsulib\\0.6.23\\sts2.ritsulib.0.6.23.nupkg.sha512",
     "C:\\Users\\hw\\.nuget\\packages\\microsoft.netcore.app.ref\\9.0.23\\microsoft.netcore.app.ref.9.0.23.nupkg.sha512",
-    "C:\\Users\\hw\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x64\\9.0.23\\microsoft.netcore.app.runtime.win-x64.9.0.23.nupkg.sha512",
     "C:\\Users\\hw\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\9.0.23\\microsoft.windowsdesktop.app.ref.9.0.23.nupkg.sha512",
-    "C:\\Users\\hw\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x64\\9.0.23\\microsoft.windowsdesktop.app.runtime.win-x64.9.0.23.nupkg.sha512",
-    "C:\\Users\\hw\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\9.0.23\\microsoft.aspnetcore.app.ref.9.0.23.nupkg.sha512",
-    "C:\\Users\\hw\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x64\\9.0.23\\microsoft.aspnetcore.app.runtime.win-x64.9.0.23.nupkg.sha512"
+    "C:\\Users\\hw\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\9.0.23\\microsoft.aspnetcore.app.ref.9.0.23.nupkg.sha512"
   ],
   "logs": []
 }
