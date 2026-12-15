@@ -1,0 +1,14 @@
+[remap]
+
+importer="spine.skel"
+type="SpineSkeletonFileResource"
+uid="uid://cge2e4n8rvs1s"
+path="res://.godot/imported/char_1040_blaze2_winter_542.skel-f88f231b15c58e653dc288b06809d0f1.spskel"
+
+[deps]
+
+source_file="res://Blaze/images/char/default/char_1040_blaze2_winter_542.skel"
+dest_files=["res://.godot/imported/char_1040_blaze2_winter_542.skel-f88f231b15c58e653dc288b06809d0f1.spskel"]
+
+[params]
+

@@ -1,0 +1,84 @@
+[gd_scene load_steps=7 format=3 uid="uid://c5r12lq4h5co8"]
+
+[ext_resource type="Script" path="res://Blaze/scenes/BlazeSkinSelectPanel.cs" id="1"]
+[ext_resource type="Texture2D" uid="uid://dfycg121u6qdd" path="res://Blaze/scenes/button/left_arrow.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://dgakmp3dwokkk" path="res://Blaze/scenes/button/right_arrow.png" id="3"]
+[ext_resource type="PackedScene" uid="uid://cc6e6vqc0k8en" path="res://Blaze/scenes/BlazeGuard1Model.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://dte2iqoj2k4rw" path="res://Blaze/scenes/BlazeGuard2Model.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://c6gecnjarb7xm" path="res://Blaze/scenes/BlazeGuard3Model.tscn" id="6"]
+
+[node name="BlazeGuardSkinSelect" type="Control"]
+custom_minimum_size = Vector2(540, 420)
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1")
+CasterForm = false
+
+[node name="PreviewBackdrop" type="Panel" parent="."]
+layout_mode = 0
+offset_left = -576.0
+offset_top = 160.0
+offset_right = -496.0
+offset_bottom = 200.0
+scale = Vector2(9.9, 9.9)
+
+[node name="Previous" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = -512.0
+offset_top = 287.0
+offset_right = -384.0
+offset_bottom = 415.0
+texture_normal = ExtResource("2")
+
+[node name="Next" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 62.0
+offset_top = 283.0
+offset_right = 190.0
+offset_bottom = 411.0
+texture_normal = ExtResource("3")
+
+[node name="Title" type="Label" parent="."]
+layout_mode = 0
+offset_left = -315.0
+offset_top = 519.0
+offset_right = -29.0
+offset_bottom = 555.0
+text = "近卫形态"
+horizontal_alignment = 1
+
+[node name="SkinName" type="Label" parent="."]
+layout_mode = 0
+offset_left = -276.0
+offset_top = 485.0
+offset_right = -76.0
+offset_bottom = 519.0
+horizontal_alignment = 1
+
+[node name="Preview" type="SubViewportContainer" parent="."]
+layout_mode = 0
+offset_left = 407.0
+offset_top = -49.0
+offset_right = 599.0
+offset_bottom = 211.0
+stretch = true
+
+[node name="Viewport" type="SubViewport" parent="Preview"]
+transparent_bg = true
+handle_input_locally = false
+size = Vector2i(192, 260)
+render_target_update_mode = 4
+
+[node name="ModelRoot" type="Node2D" parent="Preview/Viewport"]
+position = Vector2(-585, 529)
+
+[node name="BlazeGuard1Model" parent="." instance=ExtResource("4")]
+position = Vector2(-174, 481)
+
+[node name="BlazeGuard2Model" parent="." instance=ExtResource("5")]
+position = Vector2(-176, 480)
+
+[node name="BlazeGuard3Model" parent="." instance=ExtResource("6")]
+position = Vector2(-178, 479)
+
+

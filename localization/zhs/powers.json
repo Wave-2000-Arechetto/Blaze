@@ -1,0 +1,113 @@
+{
+  "BLAZE_POWER_BANG_TIAN_POWER.title": "谤天",
+  "BLAZE_POWER_BANG_TIAN_POWER.description": "回合开始时受到{Amount}点伤害，每次受到此伤害后伤害+5。",
+  "BLAZE_POWER_BANG_TIAN_POWER.smartDescription": "回合开始时受到{Amount}点伤害，每次受到此伤害后伤害+5。",
+
+  "BLAZE_POWER_BLAST_POWER.title": "偏转",
+  "BLAZE_POWER_BLAST_POWER.description": "本回合受到攻击伤害减少{Amount}。",
+  "BLAZE_POWER_BLAST_POWER.smartDescription": "本回合受到攻击伤害减少{Amount}。",
+
+  "BLAZE_POWER_BURN_POWER.title": "灼燃损伤",
+  "BLAZE_POWER_BURN_POWER.description": "损伤达到5层时，移除所有层数并使其失去10点生命，并获得2层[gold]爆发[/gold]。\n现有{Amount}层。\n目标处于[gold]爆发[/gold]期间受到[gold]灼燃损伤[/gold]时，改为失去2点生命。",
+  "BLAZE_POWER_BURN_POWER.smartDescription": "损伤达到5层时，移除所有层数并使其失去10点生命，并获得2层[gold]爆发[/gold]。\n现有{Amount}层。\n目标处于[gold]爆发[/gold]期间受到[gold]灼燃损伤[/gold]时，改为失去2点生命。",
+
+  "BLAZE_POWER_BURST_FIRE_POWER.title": "灼燃爆发",
+  "BLAZE_POWER_BURST_FIRE_POWER.description": "受到攻击伤害增加1。\n目标处于[gold]爆发[/gold]期间受到[gold]灼燃损伤[/gold]时，改为失去2点生命。\n持续{Amount}回合。",
+  "BLAZE_POWER_BURST_FIRE_POWER.smartDescription": "受到攻击伤害增加1。\n目标处于[gold]爆发[/gold]期间受到[gold]灼燃损伤[/gold]时，改为失去2点生命。\n持续{Amount}回合。",
+
+  "BLAZE_POWER_CASTER_STANCE_POWER.title": "术师",
+  "BLAZE_POWER_CASTER_STANCE_POWER.description": "进入时获得2点临时[gold]力量[/gold]。\n每当你造成非[gold]灼燃伤害[/gold]时，给予受到伤害的敌人1层[gold]灼燃损伤[/gold]。",
+  "BLAZE_POWER_CASTER_STANCE_POWER.smartDescription": "进入时获得2点临时[gold]力量[/gold]。\n每当你造成非[gold]灼燃伤害[/gold]时，给予受到伤害的敌人1层[gold]灼燃损伤[/gold]。",
+
+  "BLAZE_POWER_CHANGE_TACTICS_POWER.title": "交替战术",
+  "BLAZE_POWER_CHANGE_TACTICS_POWER.description": "回合开始时，[gold]切换姿态[/gold]，然后抽{Amount}张名字带有攻击/防御的牌（视切换后姿态确定）。",
+  "BLAZE_POWER_CHANGE_TACTICS_POWER.smartDescription": "回合开始时，[gold]切换姿态[/gold]，然后抽{Amount}张名字带有攻击/防御的牌（视切换后姿态确定）。",
+
+  "BLAZE_POWER_EMERGENCY_CURE_POWER.title": "受伤",
+  "BLAZE_POWER_EMERGENCY_CURE_POWER.description": "回合结束时，失去{Amount}点生命。",
+  "BLAZE_POWER_EMERGENCY_CURE_POWER.smartDescription": "回合结束时，失去{Amount}点生命。",
+
+  "BLAZE_POWER_GUARD_STANCE_POWER.title": "近卫",
+  "BLAZE_POWER_GUARD_STANCE_POWER.description": "进入时获得8点[gold]格挡[/gold]。\n每当你受到攻击伤害时，给予来源1层[gold]灼燃损伤[/gold]。",
+  "BLAZE_POWER_GUARD_STANCE_POWER.smartDescription": "进入时获得8点[gold]格挡[/gold]。\n每当你受到攻击伤害时，给予来源1层[gold]灼燃损伤[/gold]。",
+
+  "BLAZE_POWER_HAND_OF_HELP_POWER.title": "炙手之援",
+  "BLAZE_POWER_HAND_OF_HELP_POWER.description": "你的回合结束时，给予所有敌人{Amount}点[gold]灼燃损伤[/gold]。",
+  "BLAZE_POWER_HAND_OF_HELP_POWER.smartDescription": "你的回合结束时，给予所有敌人{Amount}点[gold]灼燃损伤[/gold]。",
+
+  "BLAZE_POWER_LONG_PAINT_POWER.title": "长卷",
+  "BLAZE_POWER_LONG_PAINT_POWER.description": "本回合只能使用被[gold]燃烛[/gold]的牌。",
+  "BLAZE_POWER_LONG_PAINT_POWER.smartDescription": "本回合只能使用被[gold]燃烛[/gold]的牌。",
+
+  "BLAZE_POWER_NEXT_TURN_CHANGE_POWER.title": "下回合切换",
+  "BLAZE_POWER_NEXT_TURN_CHANGE_POWER.description": "下%d回合[gold]切换姿态[/gold]。",
+  "BLAZE_POWER_NEXT_TURN_CHANGE_POWER.smartDescription": "下%d回合[gold]切换姿态[/gold]。",
+
+  "BLAZE_POWER_NOODLE_POWER.title": "长寿面",
+  "BLAZE_POWER_NOODLE_POWER.description": "每当使用被[gold]燃烛[/gold]的牌时，[gold]秉烛[/gold]1,现有{Amount}次。",
+  "BLAZE_POWER_NOODLE_POWER.smartDescription": "每当使用被[gold]燃烛[/gold]的牌时，[gold]秉烛[/gold]1,现有{Amount}次。",
+
+  "BLAZE_POWER_RETURN_POWER.title": "重回",
+  "BLAZE_POWER_RETURN_POWER.description": "你的回合结束时，可以[gold]燃烛[/gold]弃牌堆的%d张牌。",
+  "BLAZE_POWER_RETURN_POWER.smartDescription": "你的回合结束时，可以[gold]燃烛[/gold]弃牌堆的%d张牌。",
+
+  "BLAZE_POWER_FIRE_CLOUD_POWER.title": "火烧云",
+  "BLAZE_POWER_FIRE_CLOUD_POWER.description": "每当1名敌人进入[gold]爆发[/gold]时，抽{Amount}张牌。",
+  "BLAZE_POWER_FIRE_CLOUD_POWER.smartDescription": "每当1名敌人进入[gold]爆发[/gold]时，抽{Amount}张牌。",
+
+  "BLAZE_POWER_DAYBY_DAY_POWER.title": "练习",
+  "BLAZE_POWER_DAYBY_DAY_POWER.description": "你每使用3张牌，使本场战斗名字带有[gold]打击[/gold]和[gold]防御[/gold]的牌数值增加{Amount}。",
+  "BLAZE_POWER_DAYBY_DAY_POWER.smartDescription": "你每使用3张牌，使本场战斗名字带有[gold]打击[/gold]和[gold]防御[/gold]的牌数值增加{Amount}。",
+  "BLAZE_POWER_GET_ALL_WEAPON_POWER.title": "双持",
+  "BLAZE_POWER_GET_ALL_WEAPON_POWER.description": "本回合你同时拥有两种[gold]姿态[/gold]的非进入效果。",
+  "BLAZE_POWER_GET_ALL_WEAPON_POWER.smartDescription": "本回合你同时拥有两种[gold]姿态[/gold]的非进入效果。",
+  "BLAZE_POWER_RECOVER_POWER.title": "坚韧",
+  "BLAZE_POWER_RECOVER_POWER.description": "你每从一张牌中失去生命，回复1点生命（不叠加），并获得{Amount}点[gold]格挡[/gold]。",
+  "BLAZE_POWER_RECOVER_POWER.smartDescription": "你每从一张牌中失去生命，回复1点生命（不叠加），并获得{Amount}点[gold]格挡[/gold]。",
+
+  "BLAZE_POWER_BOILING_BURST_POWER.title": "沸腾爆裂",
+  "BLAZE_POWER_BOILING_BURST_POWER.description": "你每从一张牌中失去生命，对所有敌人造成{Amount}点伤害。",
+  "BLAZE_POWER_BOILING_BURST_POWER.smartDescription": "你每从一张牌中失去生命，对所有敌人造成{Amount}点伤害。",
+  "BLAZE_POWER_AMMUNITION_POWER.title": "弹药",
+  "BLAZE_POWER_AMMUNITION_POWER.description": "每次使用攻击牌时，消耗最多5层弹药，每层随机造成1点[gold]灼燃伤害[/gold]。\n剩余{Amount}层。",
+  "BLAZE_POWER_AMMUNITION_POWER.smartDescription": "每次使用攻击牌时，消耗最多5层弹药，每层随机造成1点[gold]灼燃伤害[/gold]。\n剩余{Amount}层。",
+  "BLAZE_POWER_PURIFY_POWER.title": "清白",
+  "BLAZE_POWER_PURIFY_POWER.description": "可以失去1点生命，打出不能被打出的诅咒牌。\n每次打出诅咒牌时抽{Amount}张牌。",
+  "BLAZE_POWER_PURIFY_POWER.smartDescription": "可以失去1点生命，打出不能被打出的诅咒牌。\n每次打出诅咒牌时抽{Amount}张牌。",
+
+  "BLAZE_POWER_DRUNK_POWER.title": "酒劲",
+  "BLAZE_POWER_DRUNK_POWER.description": "你的回合开始时，获得[energy:1]，抽{Amount}张牌并[gold]燃烛[/gold]{Amount}张牌。",
+  "BLAZE_POWER_DRUNK_POWER.smartDescription": "你的回合开始时，获得[energy:1]，抽{Amount}张牌并[gold]燃烛[/gold]{Amount}张牌。",
+
+  "BLAZE_POWER_ALL_POWER.title": "“顾全”",
+  "BLAZE_POWER_ALL_POWER.description": "你在1回合内打出了3种类以上的牌时，获得{Amount}层[gold]缓冲[/gold]。",
+  "BLAZE_POWER_ALL_POWER.smartDescription": "你在1回合内打出了3种类以上的牌时，获得{Amount}层[gold]缓冲[/gold]。",
+
+  "BLAZE_POWER_BUFFER_ATTACK_POWER.title": "攻击缓冲",
+  "BLAZE_POWER_BUFFER_ATTACK_POWER.description": "抵挡下{Amount}次受到的[gold]攻击[/gold]伤害。",
+  "BLAZE_POWER_BUFFER_ATTACK_POWER.smartDescription": "抵挡下{Amount}次受到的[gold]攻击[/gold]伤害。",
+
+  "BLAZE_POWER_BURN_AGAIN_POWER.title": "重燃",
+  "BLAZE_POWER_BURN_AGAIN_POWER.description": "受到致命伤害时，回复10点生命，获得30点[gold]格挡[/gold]。",
+  "BLAZE_POWER_BURN_AGAIN_POWER.smartDescription": "受到致命伤害时，回复10点生命，获得30点[gold]格挡[/gold]。",
+
+  "BLAZE_POWER_STANCE_UPGRADE_POWER.title": "升级姿态",
+  "BLAZE_POWER_STANCE_UPGRADE_POWER.description": "本场战斗[gold]升级[/gold]你的[gold]姿态[/gold]。",
+  "BLAZE_POWER_STANCE_UPGRADE_POWER.smartDescription": "本场战斗[gold]升级[/gold]你的[gold]姿态[/gold]。",
+
+  "BLAZE_POWER_ELEMENT_ENHANCE_POWER.title": "元素脆弱",
+  "BLAZE_POWER_ELEMENT_ENHANCE_POWER.description": "受到[gold]灼燃伤害[/gold]时，额外给予1层[gold]灼燃损伤[/gold]。持续{Amount}回合。",
+  "BLAZE_POWER_ELEMENT_ENHANCE_POWER.smartDescription": "受到[gold]灼燃伤害[/gold]时，额外给予1层[gold]灼燃损伤[/gold]。持续{Amount}回合。",
+  "BLAZE_POWER_TRAIN_POWER.title": "技巧",
+  "BLAZE_POWER_TRAIN_POWER.description": "名字带有[gold]打击[/gold]和[gold]防御[/gold]的牌数值增加{Amount}点。",
+  "BLAZE_POWER_TRAIN_POWER.smartDescription": "名字带有[gold]打击[/gold]和[gold]防御[/gold]的牌数值增加{Amount}点。",
+
+  "BLAZE_POWER_RITUAL_FIRE_POWER.title": "火祀",
+  "BLAZE_POWER_RITUAL_FIRE_POWER.description": "每当[gold]燃烛[/gold]1张牌时，获得{Amount}点[gold]力量[/gold]。",
+  "BLAZE_POWER_RITUAL_FIRE_POWER.smartDescription": "每当[gold]燃烛[/gold]1张牌时，获得{Amount}点[gold]力量[/gold]。"
+}
+
+
+
+
+

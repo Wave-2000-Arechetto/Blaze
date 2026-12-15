@@ -1,0 +1,8 @@
+[gd_resource type="SpineSkeletonDataResource" load_steps=3 format=3 uid="uid://csy1rufj5ib5x"]
+
+[ext_resource type="SpineAtlasResource" uid="uid://cuse2i033ohw3" path="res://Blaze/images/char/default/char_017_huang_as_1.atlas" id="1_ty1cn"]
+[ext_resource type="SpineSkeletonFileResource" uid="uid://d0mx46w8tanki" path="res://Blaze/images/char/default/char_017_huang_as_142.skel" id="2_qnug5"]
+
+[resource]
+atlas_res = ExtResource("1_ty1cn")
+skeleton_file_res = ExtResource("2_qnug5")

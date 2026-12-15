@@ -1,0 +1,14 @@
+[remap]
+
+importer="spine.skel"
+type="SpineSkeletonFileResource"
+uid="uid://dbt7rwet7fnlj"
+path="res://.godot/imported/char_017_huang42.skel-3930aee99c5999f07062684756ed0c56.spskel"
+
+[deps]
+
+source_file="res://Blaze/images/char/default/char_017_huang42.skel"
+dest_files=["res://.godot/imported/char_017_huang42.skel-3930aee99c5999f07062684756ed0c56.spskel"]
+
+[params]
+

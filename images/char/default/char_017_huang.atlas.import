@@ -1,0 +1,16 @@
+[remap]
+
+importer="spine.atlas"
+type="SpineAtlasResource"
+uid="uid://gqlk0ixs4nno"
+path="res://.godot/imported/char_017_huang.atlas-76465313d83e4b37280939b3be065656.spatlas"
+
+[deps]
+
+source_file="res://Blaze/images/char/default/char_017_huang.atlas"
+dest_files=["res://.godot/imported/char_017_huang.atlas-76465313d83e4b37280939b3be065656.spatlas"]
+
+[params]
+
+normal_map_prefix="n"
+specular_map_prefix="s"
