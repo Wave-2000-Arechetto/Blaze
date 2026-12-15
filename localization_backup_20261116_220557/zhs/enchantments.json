@@ -1,0 +1,9 @@
+{
+    "ARCHETTO_ENCHANTMENT_WEI_SWIFT.title": "盟约：灵巧",
+	"ARCHETTO_ENCHANTMENT_WEI_SWIFT.description":"在手牌时，每当打出一张同类型手牌，本回合下次打出时耗能-1。",
+    "ARCHETTO_ENCHANTMENT_WEI_SWIFT.extraCardText": "盟约：灵巧",
+
+    "ARCHETTO_ENCHANTMENT_ENHANCED.title": "振奋",
+	"ARCHETTO_ENCHANTMENT_ENHANCED.description":"首次打出时，造成伤害增加50%，并给予所有敌人1层[gold]易伤[/gold]。",
+    "ARCHETTO_ENCHANTMENT_ENHANCED.extraCardText": "振奋"
+}

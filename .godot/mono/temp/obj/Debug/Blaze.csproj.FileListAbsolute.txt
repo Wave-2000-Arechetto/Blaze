@@ -1,0 +1,12 @@
+G:\STS2mod\Blaze\.godot\mono\temp\obj\Debug\Blaze.csproj.AssemblyReference.cache
+G:\STS2mod\Blaze\.godot\mono\temp\obj\Debug\Blaze.GeneratedMSBuildEditorConfig.editorconfig
+G:\STS2mod\Blaze\.godot\mono\temp\obj\Debug\Blaze.AssemblyInfoInputs.cache
+G:\STS2mod\Blaze\.godot\mono\temp\obj\Debug\Blaze.AssemblyInfo.cs
+G:\STS2mod\Blaze\.godot\mono\temp\obj\Debug\Blaze.csproj.CoreCompileInputs.cache
+G:\STS2mod\Blaze\.godot\mono\temp\bin\Debug\Blaze.deps.json
+G:\STS2mod\Blaze\.godot\mono\temp\bin\Debug\Blaze.dll
+G:\STS2mod\Blaze\.godot\mono\temp\bin\Debug\Blaze.pdb
+G:\STS2mod\Blaze\.godot\mono\temp\obj\Debug\Blaze.dll
+G:\STS2mod\Blaze\.godot\mono\temp\obj\Debug\refint\Blaze.dll
+G:\STS2mod\Blaze\.godot\mono\temp\obj\Debug\Blaze.pdb
+G:\STS2mod\Blaze\.godot\mono\temp\obj\Debug\ref\Blaze.dll

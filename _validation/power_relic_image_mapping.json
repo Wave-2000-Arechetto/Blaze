@@ -1,0 +1,182 @@
+[
+  {
+    "Model": "AllPower",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\powers_Blaze\\PoPPower_32.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/powers/all_power.png"
+  },
+  {
+    "Model": "AmmunitionPower",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\powers_Blaze\\PoPPower_32.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/powers/ammunition_power.png"
+  },
+  {
+    "Model": "BangTianPower",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\powers_Blaze\\BangTianPower_32.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/powers/bang_tian_power.png"
+  },
+  {
+    "Model": "BlastPower",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\powers_Blaze\\BlastPower_32.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/powers/blast_power.png"
+  },
+  {
+    "Model": "BoilingBurstPower",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\powers_Blaze\\BoilingBloodPower_32.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/powers/boiling_burst_power.png"
+  },
+  {
+    "Model": "BurnAgainPower",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\powers_Blaze\\BoilingBloodPower_32.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/powers/burn_again_power.png"
+  },
+  {
+    "Model": "BurnPower",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\powers_Blaze\\BurnPower_32.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/powers/burn_power.png"
+  },
+  {
+    "Model": "BurstFirePower",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\powers_Blaze\\BurstFirePower_32.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/powers/burst_fire_power.png"
+  },
+  {
+    "Model": "ChangeTacticsPower",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\powers_Blaze\\HandofHelpPower_32.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/powers/change_tactics_power.png"
+  },
+  {
+    "Model": "DaybyDayPower",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\powers_Blaze\\TrainPower_32.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/powers/dayby_day_power.png"
+  },
+  {
+    "Model": "DrunkPower",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\powers_Blaze\\DrunkPower_32.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/powers/drunk_power.png"
+  },
+  {
+    "Model": "ElementEnhancePower",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\powers_Blaze\\ElementEnhancePower_32.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/powers/element_enhance_power.png"
+  },
+  {
+    "Model": "FireCloudPower",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\powers_Blaze\\FireCloudPower_32.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/powers/fire_cloud_power.png"
+  },
+  {
+    "Model": "GetAllWeaponPower",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\powers_Blaze\\LongPaintPower_32.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/powers/get_all_weapon_power.png"
+  },
+  {
+    "Model": "HandOfHelpPower",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\powers_Blaze\\HandofHelpPower_32.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/powers/hand_of_help_power.png"
+  },
+  {
+    "Model": "LongPaintPower",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\powers_Blaze\\LongPaintPower_32.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/powers/long_paint_power.png"
+  },
+  {
+    "Model": "NoodlePower",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\powers_Blaze\\NoodlePower_32.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/powers/noodle_power.png"
+  },
+  {
+    "Model": "PurifyPower",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\powers_Blaze\\NoodlePower_32.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/powers/purify_power.png"
+  },
+  {
+    "Model": "RecoverPower",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\powers_Blaze\\HandofHelpPower_32.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/powers/recover_power.png"
+  },
+  {
+    "Model": "ReturnPower",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\powers_Blaze\\PoPPower_32.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/powers/return_power.png"
+  },
+  {
+    "Model": "RitualFirePower",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\powers_Blaze\\RitualFirePower_32.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/powers/ritual_fire_power.png"
+  },
+  {
+    "Model": "StanceUpgradePower",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\powers_Blaze\\TrainPower_32.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/powers/stance_upgrade_power.png"
+  },
+  {
+    "Model": "TrainPower",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\powers_Blaze\\TrainPower_32.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/powers/train_power.png"
+  },
+  {
+    "Model": "BreakThrough_outline",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\relics_Blaze\\BreakThrough_outline.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/relic/blaze_relic_break_through_outline.png"
+  },
+  {
+    "Model": "BreakThrough",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\relics_Blaze\\BreakThrough.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/relic/blaze_relic_break_through.png"
+  },
+  {
+    "Model": "Delicious_outline",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\relics_Blaze\\Delicious_outline.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/relic/blaze_relic_delicious_outline.png"
+  },
+  {
+    "Model": "Delicious",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\relics_Blaze\\Delicious.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/relic/blaze_relic_delicious.png"
+  },
+  {
+    "Model": "EOCar_outline",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\relics_Blaze\\EOCar_outline.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/relic/blaze_relic_eo_car_outline.png"
+  },
+  {
+    "Model": "EOCar",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\relics_Blaze\\EOCar.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/relic/blaze_relic_eo_car.png"
+  },
+  {
+    "Model": "GandB_outline",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\relics_Blaze\\GandB_outline.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/relic/blaze_relic_gand_b_outline.png"
+  },
+  {
+    "Model": "GandB",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\relics_Blaze\\GandB.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/relic/blaze_relic_gand_b.png"
+  },
+  {
+    "Model": "Kite_outline",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\relics_Blaze\\Kite_outline.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/relic/blaze_relic_kite_outline.png"
+  },
+  {
+    "Model": "Kite",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\relics_Blaze\\Kite.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/relic/blaze_relic_kite.png"
+  },
+  {
+    "Model": "MeltPoint",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\relics_Blaze\\MeltPoint.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/relic/blaze_relic_melt_point.png"
+  },
+  {
+    "Model": "Saw_outline",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\relics_Blaze\\Saw_outline.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/relic/blaze_relic_saw_outline.png"
+  },
+  {
+    "Model": "Saw",
+    "Source": "G:\\杀戮尖塔mod制作\\顾烛煌mod\\Blaze\\src\\main\\resources\\BlazeResources\\img\\relics_Blaze\\Saw.png",
+    "Destination": "G:/STS2mod/Blaze/Blaze/images/relic/blaze_relic_saw.png"
+  }
+]

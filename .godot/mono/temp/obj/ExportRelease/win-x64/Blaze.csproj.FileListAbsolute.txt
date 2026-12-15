@@ -1,0 +1,12 @@
+G:\STS2mod\Blaze\.godot\mono\temp\bin\ExportRelease\win-x64\Blaze.deps.json
+G:\STS2mod\Blaze\.godot\mono\temp\bin\ExportRelease\win-x64\Blaze.dll
+G:\STS2mod\Blaze\.godot\mono\temp\bin\ExportRelease\win-x64\Blaze.pdb
+G:\STS2mod\Blaze\.godot\mono\temp\obj\ExportRelease\win-x64\Blaze.csproj.AssemblyReference.cache
+G:\STS2mod\Blaze\.godot\mono\temp\obj\ExportRelease\win-x64\Blaze.GeneratedMSBuildEditorConfig.editorconfig
+G:\STS2mod\Blaze\.godot\mono\temp\obj\ExportRelease\win-x64\Blaze.AssemblyInfoInputs.cache
+G:\STS2mod\Blaze\.godot\mono\temp\obj\ExportRelease\win-x64\Blaze.AssemblyInfo.cs
+G:\STS2mod\Blaze\.godot\mono\temp\obj\ExportRelease\win-x64\Blaze.csproj.CoreCompileInputs.cache
+G:\STS2mod\Blaze\.godot\mono\temp\obj\ExportRelease\win-x64\Blaze.dll
+G:\STS2mod\Blaze\.godot\mono\temp\obj\ExportRelease\win-x64\refint\Blaze.dll
+G:\STS2mod\Blaze\.godot\mono\temp\obj\ExportRelease\win-x64\Blaze.pdb
+G:\STS2mod\Blaze\.godot\mono\temp\obj\ExportRelease\win-x64\ref\Blaze.dll

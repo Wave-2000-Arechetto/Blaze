@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "qyggRb3eJVc=",
+  "success": true,
+  "projectFilePath": "G:\\STS2mod\\Blaze\\Blaze.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\22884\\.nuget\\packages\\godot.sourcegenerators\\4.5.1\\godot.sourcegenerators.4.5.1.nupkg.sha512",
+    "C:\\Users\\22884\\.nuget\\packages\\godotsharp\\4.5.1\\godotsharp.4.5.1.nupkg.sha512",
+    "C:\\Users\\22884\\.nuget\\packages\\godotsharpeditor\\4.5.1\\godotsharpeditor.4.5.1.nupkg.sha512",
+    "C:\\Users\\22884\\.nuget\\packages\\krafs.publicizer\\2.3.2\\krafs.publicizer.2.3.2.nupkg.sha512",
+    "C:\\Users\\22884\\.nuget\\packages\\sts2.ritsulib\\0.4.31\\sts2.ritsulib.0.4.31.nupkg.sha512",
+    "C:\\Users\\22884\\.nuget\\packages\\system.io.hashing\\9.0.0\\system.io.hashing.9.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

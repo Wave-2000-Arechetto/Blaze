@@ -1,0 +1,31 @@
+项目“Blaze.csproj”(Restore 个目标):
+	项目“Blaze.csproj”(_IsProjectRestoreSupported 个目标):
+	已完成生成项目“Blaze.csproj”的操作。
+	NuGetMessageTask: 正在确定要还原的项目…
+	项目“Blaze.csproj”(_GenerateRestoreProjectPathWalk 个目标):
+	已完成生成项目“Blaze.csproj”的操作。
+	项目“Blaze.csproj”(_IsProjectRestoreSupported 个目标):
+	已完成生成项目“Blaze.csproj”的操作。
+	项目“Blaze.csproj”(_GenerateRestoreGraphProjectEntry 个目标):
+	已完成生成项目“Blaze.csproj”的操作。
+	项目“Blaze.csproj”(_GenerateProjectRestoreGraph 个目标):
+	已完成生成项目“Blaze.csproj”的操作。
+	RestoreTask: X.509 证书链验证将使用 .NET 选择的默认信任存储进行代码签名。
+	RestoreTask: X.509 证书链验证将使用 .NET 选择的默认信任存储进行时间戳。
+	RestoreTask: 正在还原 G:\STS2mod\Blaze\Blaze.csproj 的包...
+	G:\STS2mod\Blaze\Blaze.csproj(0,0): error NU1301: 无法加载源 https://api.nuget.org/v3/index.json 的服务索引。
+  以一种访问权限不允许的方式做了一个访问套接字的尝试。 (api.nuget.org:443)
+  以一种访问权限不允许的方式做了一个访问套接字的尝试。 [G:\STS2mod\Blaze\Blaze.csproj]
+	RestoreTask: 正在生成 MSBuild 文件 G:\STS2mod\Blaze\.godot\mono\temp\obj\Blaze.csproj.nuget.g.props。
+	RestoreTask: 正在生成 MSBuild 文件 G:\STS2mod\Blaze\.godot\mono\temp\obj\Blaze.csproj.nuget.g.targets。
+	RestoreTask: 将资产文件写入磁盘。路径: G:\STS2mod\Blaze\.godot\mono\temp\obj\project.assets.json
+	RestoreTask: 未能还原 G:\STS2mod\Blaze\Blaze.csproj (用时 5.68 秒)。
+	RestoreTask: 
+	RestoreTask: 使用的 NuGet 配置文件:
+	RestoreTask:     G:\STS2mod\Blaze\.godot-local\Roaming\NuGet\NuGet.Config
+	RestoreTask:     C:\Program Files (x86)\NuGet\Config\Microsoft.VisualStudio.Offline.config
+	RestoreTask: 
+	RestoreTask: 使用的源:
+	RestoreTask:     https://api.nuget.org/v3/index.json
+	RestoreTask:     C:\Program Files (x86)\Microsoft SDKs\NuGetPackages\
+已完成生成项目“Blaze.csproj”的操作 - 失败。

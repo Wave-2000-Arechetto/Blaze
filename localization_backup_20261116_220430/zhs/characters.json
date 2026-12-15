@@ -1,0 +1,17 @@
+{
+  "ARCHETTO_CHARACTER_ARCHETTO.aromaPrinciple": "只要信仰和啤酒依然存在——\n——兰登修道院就在那里。",
+  "ARCHETTO_CHARACTER_ARCHETTO.banter.alive.endTurnPing": "唔，怎么了？",
+  "ARCHETTO_CHARACTER_ARCHETTO.banter.dead.endTurnPing": "……",
+  "ARCHETTO_CHARACTER_ARCHETTO.cardsModifierDescription": "空弦的卡牌现在会出现在奖励和商店中。",
+  "ARCHETTO_CHARACTER_ARCHETTO.cardsModifierTitle": "空弦卡牌",
+  "ARCHETTO_CHARACTER_ARCHETTO.description": "只要信仰和啤酒依然存在——\n——兰登修道院就在那里。",
+  "ARCHETTO_CHARACTER_ARCHETTO.eventDeathPrevention": "……",
+  "ARCHETTO_CHARACTER_ARCHETTO.goldMonologue": "[sine]金币，身外之物[/sine]",
+  "ARCHETTO_CHARACTER_ARCHETTO.possessiveAdjective": "她的",
+  "ARCHETTO_CHARACTER_ARCHETTO.pronounObject": "她",
+  "ARCHETTO_CHARACTER_ARCHETTO.pronounPossessive": "她的",
+  "ARCHETTO_CHARACTER_ARCHETTO.pronounSubject": "她",
+  "ARCHETTO_CHARACTER_ARCHETTO.title": "空弦",
+  "ARCHETTO_CHARACTER_ARCHETTO.titleObject": "空弦",
+  "ARCHETTO_CHARACTER_ARCHETTO.unlockText": "用[pink]{Prerequisite}[/pink]进行一局游戏来解锁这个角色。"
+}

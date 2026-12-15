@@ -1,0 +1,548 @@
+[
+  {
+    "Group": "basic",
+    "Source": "BringCandle",
+    "Target": "BringCandle",
+    "Implemented": true
+  },
+  {
+    "Group": "basic",
+    "Source": "ChangeWeapon",
+    "Target": "ChangeWeapon",
+    "Implemented": true
+  },
+  {
+    "Group": "basic",
+    "Source": "Defend_Blaze",
+    "Target": "DefendBlaze",
+    "Implemented": true
+  },
+  {
+    "Group": "basic",
+    "Source": "Strike_Blaze",
+    "Target": "StrikeBlaze",
+    "Implemented": true
+  },
+  {
+    "Group": "basic",
+    "Source": "ToCandle",
+    "Target": "ToCandle",
+    "Implemented": true
+  },
+  {
+    "Group": "colorless",
+    "Source": "Ace",
+    "Target": "Ace",
+    "Implemented": true
+  },
+  {
+    "Group": "colorless",
+    "Source": "Logos",
+    "Target": "Logos",
+    "Implemented": true
+  },
+  {
+    "Group": "colorless",
+    "Source": "Mantra",
+    "Target": "Mantra",
+    "Implemented": true
+  },
+  {
+    "Group": "colorless",
+    "Source": "PlusTrain",
+    "Target": "PlusTrain",
+    "Implemented": true
+  },
+  {
+    "Group": "colorless",
+    "Source": "Raidian",
+    "Target": "Raidian",
+    "Implemented": true
+  },
+  {
+    "Group": "colorless",
+    "Source": "ReturnYan",
+    "Target": "ReturnYan",
+    "Implemented": true
+  },
+  {
+    "Group": "colorless",
+    "Source": "Rosmontis",
+    "Target": "Rosmontis",
+    "Implemented": true
+  },
+  {
+    "Group": "colorless",
+    "Source": "Sharp",
+    "Target": "Sharp",
+    "Implemented": true
+  },
+  {
+    "Group": "colorless",
+    "Source": "Stormeye",
+    "Target": "Stormeye",
+    "Implemented": true
+  },
+  {
+    "Group": "colorless",
+    "Source": "Touch",
+    "Target": "Touch",
+    "Implemented": true
+  },
+  {
+    "Group": "common",
+    "Source": "Against",
+    "Target": "Against",
+    "Implemented": true
+  },
+  {
+    "Group": "common",
+    "Source": "AlertDefend",
+    "Target": "AlertDefend",
+    "Implemented": true
+  },
+  {
+    "Group": "common",
+    "Source": "Basic",
+    "Target": "Basic",
+    "Implemented": true
+  },
+  {
+    "Group": "common",
+    "Source": "Beer",
+    "Target": "Beer",
+    "Implemented": true
+  },
+  {
+    "Group": "common",
+    "Source": "Belief",
+    "Target": "Belief",
+    "Implemented": true
+  },
+  {
+    "Group": "common",
+    "Source": "Blast",
+    "Target": "Blast",
+    "Implemented": true
+  },
+  {
+    "Group": "common",
+    "Source": "ContinousStrike",
+    "Target": "ContinousStrike",
+    "Implemented": true
+  },
+  {
+    "Group": "common",
+    "Source": "Fire_Start",
+    "Target": "Fire_Start",
+    "Implemented": true
+  },
+  {
+    "Group": "common",
+    "Source": "FireStrike",
+    "Target": "FireStrike",
+    "Implemented": true
+  },
+  {
+    "Group": "common",
+    "Source": "HeatDefend",
+    "Target": "HeatDefend",
+    "Implemented": true
+  },
+  {
+    "Group": "common",
+    "Source": "ImpulseStrike",
+    "Target": "ImpulseStrike",
+    "Implemented": true
+  },
+  {
+    "Group": "common",
+    "Source": "MoveFast",
+    "Target": "MoveFast",
+    "Implemented": true
+  },
+  {
+    "Group": "common",
+    "Source": "OriginiumBook",
+    "Target": "OriginiumBook",
+    "Implemented": true
+  },
+  {
+    "Group": "common",
+    "Source": "PowerStrike",
+    "Target": "PowerStrike",
+    "Implemented": true
+  },
+  {
+    "Group": "common",
+    "Source": "QuickAttack",
+    "Target": "QuickAttack",
+    "Implemented": true
+  },
+  {
+    "Group": "common",
+    "Source": "RelaxTime",
+    "Target": "RelaxTime",
+    "Implemented": true
+  },
+  {
+    "Group": "common",
+    "Source": "Respect",
+    "Target": "Respect",
+    "Implemented": true
+  },
+  {
+    "Group": "common",
+    "Source": "Tangyuan",
+    "Target": "Tangyuan",
+    "Implemented": true
+  },
+  {
+    "Group": "common",
+    "Source": "Terrible",
+    "Target": "Terrible",
+    "Implemented": true
+  },
+  {
+    "Group": "common",
+    "Source": "TrainStrike",
+    "Target": "TrainStrike",
+    "Implemented": true
+  },
+  {
+    "Group": "common",
+    "Source": "WarmFire",
+    "Target": "WarmFire",
+    "Implemented": true
+  },
+  {
+    "Group": "curse",
+    "Source": "Away",
+    "Target": "CurseAway",
+    "Implemented": true
+  },
+  {
+    "Group": "curse",
+    "Source": "Froze",
+    "Target": "CurseFroze",
+    "Implemented": true
+  },
+  {
+    "Group": "curse",
+    "Source": "Implusion",
+    "Target": "CurseImpulse",
+    "Implemented": true
+  },
+  {
+    "Group": "curse",
+    "Source": "Originium",
+    "Target": "CurseOriginium",
+    "Implemented": true
+  },
+  {
+    "Group": "curse",
+    "Source": "Repression",
+    "Target": "CurseRepression",
+    "Implemented": true
+  },
+  {
+    "Group": "rare",
+    "Source": "Advanced",
+    "Target": "Advanced",
+    "Implemented": true
+  },
+  {
+    "Group": "rare",
+    "Source": "All",
+    "Target": "All",
+    "Implemented": true
+  },
+  {
+    "Group": "rare",
+    "Source": "BoilingBurst",
+    "Target": "BoilingBurst",
+    "Implemented": true
+  },
+  {
+    "Group": "rare",
+    "Source": "BurnAgain",
+    "Target": "BurnAgain",
+    "Implemented": true
+  },
+  {
+    "Group": "rare",
+    "Source": "DaybyDay",
+    "Target": "DaybyDay",
+    "Implemented": true
+  },
+  {
+    "Group": "rare",
+    "Source": "DeathBattle",
+    "Target": "DeathBattle",
+    "Implemented": true
+  },
+  {
+    "Group": "rare",
+    "Source": "DifferentRoad",
+    "Target": "DifferentRoad",
+    "Implemented": true
+  },
+  {
+    "Group": "rare",
+    "Source": "Drunk",
+    "Target": "Drunk",
+    "Implemented": true
+  },
+  {
+    "Group": "rare",
+    "Source": "GoldInHeart",
+    "Target": "GoldInHeart",
+    "Implemented": true
+  },
+  {
+    "Group": "rare",
+    "Source": "Loong",
+    "Target": "Loong",
+    "Implemented": false
+  },
+  {
+    "Group": "rare",
+    "Source": "Noodle",
+    "Target": "Noodle",
+    "Implemented": true
+  },
+  {
+    "Group": "rare",
+    "Source": "Overload",
+    "Target": "Overload",
+    "Implemented": true
+  },
+  {
+    "Group": "rare",
+    "Source": "Photo",
+    "Target": "Photo",
+    "Implemented": true
+  },
+  {
+    "Group": "rare",
+    "Source": "PreciseControl",
+    "Target": "PreciseControl",
+    "Implemented": true
+  },
+  {
+    "Group": "rare",
+    "Source": "PyreOfPerdition",
+    "Target": "PyreOfPerdition",
+    "Implemented": true
+  },
+  {
+    "Group": "rare",
+    "Source": "UltraHit",
+    "Target": "UltraHit",
+    "Implemented": true
+  },
+  {
+    "Group": "rare",
+    "Source": "WalkTogether",
+    "Target": "WalkTogether",
+    "Implemented": true
+  },
+  {
+    "Group": "rare",
+    "Source": "WarmExpect",
+    "Target": "WarmExpect",
+    "Implemented": true
+  },
+  {
+    "Group": "uncommon",
+    "Source": "AwayYan",
+    "Target": "AwayYan",
+    "Implemented": true
+  },
+  {
+    "Group": "uncommon",
+    "Source": "BangTian",
+    "Target": "BangTian",
+    "Implemented": true
+  },
+  {
+    "Group": "uncommon",
+    "Source": "BoilingBlood",
+    "Target": "BoilingBlood",
+    "Implemented": true
+  },
+  {
+    "Group": "uncommon",
+    "Source": "CandleTrain",
+    "Target": "CandleTrain",
+    "Implemented": true
+  },
+  {
+    "Group": "uncommon",
+    "Source": "ChangeTactics",
+    "Target": "ChangeTactics",
+    "Implemented": true
+  },
+  {
+    "Group": "uncommon",
+    "Source": "CommonBody",
+    "Target": "CommonBody",
+    "Implemented": true
+  },
+  {
+    "Group": "uncommon",
+    "Source": "ConfusingPoem",
+    "Target": "ConfusingPoem",
+    "Implemented": true
+  },
+  {
+    "Group": "uncommon",
+    "Source": "CurseOnBody",
+    "Target": "CurseOnBody",
+    "Implemented": true
+  },
+  {
+    "Group": "uncommon",
+    "Source": "DestroyFire",
+    "Target": "DestroyFire",
+    "Implemented": true
+  },
+  {
+    "Group": "uncommon",
+    "Source": "DontForget",
+    "Target": "DontForget",
+    "Implemented": true
+  },
+  {
+    "Group": "uncommon",
+    "Source": "DoubleWeapon",
+    "Target": "DoubleWeapon",
+    "Implemented": true
+  },
+  {
+    "Group": "uncommon",
+    "Source": "Eat",
+    "Target": "Eat",
+    "Implemented": true
+  },
+  {
+    "Group": "uncommon",
+    "Source": "EmergencyCure",
+    "Target": "EmergencyCure",
+    "Implemented": true
+  },
+  {
+    "Group": "uncommon",
+    "Source": "FireCloud",
+    "Target": "FireCloud",
+    "Implemented": true
+  },
+  {
+    "Group": "uncommon",
+    "Source": "FireFall",
+    "Target": "FireFall",
+    "Implemented": true
+  },
+  {
+    "Group": "uncommon",
+    "Source": "FireHammer",
+    "Target": "FireHammer",
+    "Implemented": true
+  },
+  {
+    "Group": "uncommon",
+    "Source": "FireOnDoor",
+    "Target": "FireOnDoor",
+    "Implemented": true
+  },
+  {
+    "Group": "uncommon",
+    "Source": "Fireworks",
+    "Target": "Fireworks",
+    "Implemented": true
+  },
+  {
+    "Group": "uncommon",
+    "Source": "Friendship",
+    "Target": "Friendship",
+    "Implemented": true
+  },
+  {
+    "Group": "uncommon",
+    "Source": "HandofHelp",
+    "Target": "HandOfHelp",
+    "Implemented": true
+  },
+  {
+    "Group": "uncommon",
+    "Source": "HundredTimes",
+    "Target": "HundredTimes",
+    "Implemented": true
+  },
+  {
+    "Group": "uncommon",
+    "Source": "Joy",
+    "Target": "Joy",
+    "Implemented": true
+  },
+  {
+    "Group": "uncommon",
+    "Source": "JustFall",
+    "Target": "JustFall",
+    "Implemented": true
+  },
+  {
+    "Group": "uncommon",
+    "Source": "LongPaint",
+    "Target": "LongPaint",
+    "Implemented": true
+  },
+  {
+    "Group": "uncommon",
+    "Source": "LongSaw",
+    "Target": "LongSaw",
+    "Implemented": true
+  },
+  {
+    "Group": "uncommon",
+    "Source": "Purify",
+    "Target": "Purify",
+    "Implemented": true
+  },
+  {
+    "Group": "uncommon",
+    "Source": "Recover",
+    "Target": "Recover",
+    "Implemented": true
+  },
+  {
+    "Group": "uncommon",
+    "Source": "Return",
+    "Target": "Return",
+    "Implemented": true
+  },
+  {
+    "Group": "uncommon",
+    "Source": "RitualFire",
+    "Target": "RitualFire",
+    "Implemented": true
+  },
+  {
+    "Group": "uncommon",
+    "Source": "Sad",
+    "Target": "Sad",
+    "Implemented": true
+  },
+  {
+    "Group": "uncommon",
+    "Source": "SeenAsCaster",
+    "Target": "SeenAsCaster",
+    "Implemented": true
+  },
+  {
+    "Group": "uncommon",
+    "Source": "Teach",
+    "Target": "Teach",
+    "Implemented": true
+  }
+]

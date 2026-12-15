@@ -1,0 +1,175 @@
+{
+    "ARCHETTO_POWER_EXERCISE_POWER.description": "The damage of [gold]Arrows[/gold] increases by [blue]{Amount}[/blue].",
+    "ARCHETTO_POWER_EXERCISE_POWER.smartDescription": "The damage of [gold]Arrows[/gold] increases by [blue]{Amount}[/blue].", 
+    "ARCHETTO_POWER_EXERCISE_POWER.title": "Exercise",
+
+    "ARCHETTO_POWER_BREAD_POWER.description": "When received damage, recover HP equal to the amount and lose 1. Maximun for 6.\n[blue]{Amount}[/blue] for now.",
+    "ARCHETTO_POWER_BREAD_POWER.smartDescription": "When received damage, recover HP equal to the amount and lose 1. Maximun for 6.\n[blue]{Amount}[/blue] for now.", 
+    "ARCHETTO_POWER_BREAD_POWER.title": "Bread",
+
+    "ARCHETTO_POWER_IRON_STRING_POWER.description": "Prevent next received damage. Gain {energyPrefix:energyIcons(1)} when triggered. \n[blue]{Amount}[/blue] for now.",
+    "ARCHETTO_POWER_IRON_STRING_POWER.smartDescription": "Prevent next received damage. Gain {energyPrefix:energyIcons(1)} when triggered. \n[blue]{Amount}[/blue] for now.", 
+    "ARCHETTO_POWER_IRON_STRING_POWER.title": "Iron String",
+
+
+    "ARCHETTO_POWER_ANCIENT_WAR_POWER.description": "In [blue]{Amount}[/blue] turns, your [gold]Bread[/gold] will not decrease.",
+    "ARCHETTO_POWER_ANCIENT_WAR_POWER.smartDescription": "In [blue]{Amount}[/blue] turns, your [gold]Bread[/gold] will not decrease.", 
+    "ARCHETTO_POWER_ANCIENT_WAR_POWER.title": "Ancient War",
+
+    "ARCHETTO_POWER_GLORY_POWER.description": "Whenever you [gold]FindRoad[/gold]1 card in hand, mark it as [gold]Track[/gold].\nWhenever you draw 1 [gold]Track[/gold], deal [blue]{Amount}[/blue] damage to all enemies.",
+    "ARCHETTO_POWER_GLORY_POWER.smartDescription": "Whenever you [gold]FindRoad[/gold]1 card in hand, mark it as [gold]Track[/gold].\nWhenever you draw 1 [gold]Track[/gold], deal [blue]{Amount}[/blue] damage to all enemies.", 
+    "ARCHETTO_POWER_GLORY_POWER.title": "Glory",
+
+    "ARCHETTO_POWER_DAILY_POWER.description": "Put [blue]{Amount}[/blue] [gold]Bell[/gold] to the Draw Pile at the end of turn.",
+    "ARCHETTO_POWER_DAILY_POWER.smartDescription": "Put [blue]{Amount}[/blue] [gold]Bell[/gold] to the Draw Pile at the end of turn.", 
+    "ARCHETTO_POWER_DAILY_POWER.title": "Daily",
+
+    "ARCHETTO_POWER_AS_RAIN_POWER.description": "Whenever you play 3 Attack cards continuously in a turn, put [blue]{Amount}[/blue] cost-0 [gold]Arrows[/gold] to hand.",
+    "ARCHETTO_POWER_AS_RAIN_POWER.smartDescription": "Whenever you play 3 Attack cards continuously in a turn, put [blue]{Amount}[/blue] cost-0 [gold]Arrows[/gold] to hand.", 
+    "ARCHETTO_POWER_AS_RAIN_POWER.title": "As Rain",
+
+    "ARCHETTO_POWER_SAVE_POWER.description": "Whenever you play a card with a lower cost than the original cost, draw [blue]{Amount}[/blue] cards.",
+    "ARCHETTO_POWER_SAVE_POWER.smartDescription": "Whenever you play a card with a lower cost than the original cost, draw [blue]{Amount}[/blue] cards.", 
+    "ARCHETTO_POWER_SAVE_POWER.title": "Save Money",
+
+    "ARCHETTO_POWER_TAME_POWER.description": "The damage received increases by [blue]{Amount}[/blue].",
+    "ARCHETTO_POWER_TAME_POWER.smartDescription": "The damage received increases by [blue]{Amount}[/blue].", 
+    "ARCHETTO_POWER_TAME_POWER.title": "Tame",
+
+    "ARCHETTO_POWER_WANTED_POWER.description": "Gain [blue]10[/blue] gold after being killed.",
+    "ARCHETTO_POWER_WANTED_POWER.smartDescription": "Gain [blue]10[/blue] gold after being killed.", 
+    "ARCHETTO_POWER_WANTED_POWER.title": "Wanted",
+
+    "ARCHETTO_POWER_ENCORE_POWER.description": "After completing the [gold]Third Phase[/gold], enter the [gold]First Phase[/gold].",
+    "ARCHETTO_POWER_ENCORE_POWER.smartDescription": "After completing the [gold]Third Phase[/gold], enter the [gold]First Phase[/gold] again.", 
+    "ARCHETTO_POWER_ENCORE_POWER.title": "Encore!",
+
+    "ARCHETTO_POWER_HOT_POWER.description": "Gain [blue]{Amount}[/blue] Vigor after success in the stage of [gold]Performance[/gold].",
+    "ARCHETTO_POWER_HOT_POWER.smartDescription": "Gain [blue]{Amount}[/blue] Vigor after success in the stage of [gold]Performance[/gold].", 
+    "ARCHETTO_POWER_HOT_POWER.title": "Hot",
+
+    "ARCHETTO_POWER_IS_YOU_POWER.description": "If it intends to attack, The damage of [gold]Criminal![/gold] doubles.",
+    "ARCHETTO_POWER_IS_YOU_POWER.smartDescription": "If it intends to attack, The damage of [gold]Criminal![/gold] doubles.", 
+    "ARCHETTO_POWER_IS_YOU_POWER.title": "Archetto Reasoning",
+
+
+    "ARCHETTO_POWER_LANDEN_POWER.description": "Randomly put [blue]{Amount}[/blue] [gold]Tactics[/gold] to hand at the start of turn, it exhausts after played.",
+    "ARCHETTO_POWER_LANDEN_POWER.smartDescription": "Randomly put [blue]{Amount}[/blue] [gold]Tactics[/gold] to hand at the start of turn, it exhausts after played.", 
+    "ARCHETTO_POWER_LANDEN_POWER.title": "Landen Tactics",
+
+    "ARCHETTO_POWER_PREPARED_POWER.description": "Randomly put [blue]{Amount}[/blue] [gold]Arrows[/gold] to hand at the start of turn.",
+    "ARCHETTO_POWER_PREPARED_POWER.smartDescription": "Randomly put [blue]{Amount}[/blue] [gold]Arrows[/gold] to hand at the start of turn.", 
+    "ARCHETTO_POWER_PREPARED_POWER.title": "Prepared",
+
+    "ARCHETTO_POWER_GHOST_POWER.description": "Gain [blue]{Amount}[/blue] [gold]Strength[/gold] this turn.",
+    "ARCHETTO_POWER_GHOST_POWER.smartDescription": "Gain [blue]{Amount}[/blue] [gold]Strength[/gold] this turn.", 
+    "ARCHETTO_POWER_GHOST_POWER.title": "Ghost",
+
+    "ARCHETTO_POWER_TRASHBIN_POWER.description": "Draw 1 [gold]Track[/gold] at the start of turn.\nWhenever you draw 1 [gold]Track[/gold], gain [blue]{Amount}[/blue] [gold]Block[/gold].",
+    "ARCHETTO_POWER_TRASHBIN_POWER.smartDescription": "Draw 1 [gold]Track[/gold] at the start of turn.\nWhenever you draw 1 [gold]Track[/gold], gain [blue]{Amount}[/blue] [gold]Block[/gold].", 
+    "ARCHETTO_POWER_TRASHBIN_POWER.title": "Round",
+
+    "ARCHETTO_POWER_SMALL_CAKE_POWER.description": "Whenever you gain [gold]Bread[/gold], apply [blue]{Amount}[/blue] [gold]Poison[/gold] to all enemies.",
+    "ARCHETTO_POWER_SMALL_CAKE_POWER.smartDescription": "Whenever you gain [gold]Bread[/gold], apply [blue]{Amount}[/blue] [gold]Poison[/gold] to all enemies.", 
+    "ARCHETTO_POWER_SMALL_CAKE_POWER.title": "Small Cake",
+
+    "ARCHETTO_POWER_FLOAT_POWER.description": "Deal 50% damage less.\nReceive [blue]10[/blue] damage and 1 [gold]Vulnerable[/gold] ,when attacked or when its turn ends.",
+    "ARCHETTO_POWER_FLOAT_POWER.smartDescription": "Deal 50% damage less.\nReceive [blue]10[/blue] damage and 1 [gold]Vulnerable[/gold] ,when attacked or when its turn ends.", 
+    "ARCHETTO_POWER_FLOAT_POWER.title": "Float",
+
+    "ARCHETTO_POWER_FREEZE_POWER.description": "Apply [blue]{Amount}[/blue] [gold]Weak[/gold] to all enemies when you play an Attack card this turn.",
+    "ARCHETTO_POWER_FREEZE_POWER.smartDescription": "Apply [blue]{Amount}[/blue] [gold]Weak[/gold] to all enemies when you play an Attack card this turn.", 
+    "ARCHETTO_POWER_FREEZE_POWER.title": "Freeze",
+
+    "ARCHETTO_POWER_REGRET_POWER.description": "Deal damage to all enemies when you are attacked it.",
+    "ARCHETTO_POWER_REGRET_POWER.smartDescription": "Deal damage to all enemies when you are attacked it.", 
+    "ARCHETTO_POWER_REGRET_POWER.title": "Regret",
+
+    "ARCHETTO_POWER_AGRICULTURE_POWER.description": "Gain [blue]{Amount}[/blue] [gold]Bread[/gold] at start of turn.\nWhenever you gain [gold]Bread[/gold] over the maximum, gain 1 [gold]Plating[/gold](Unstackable).",
+    "ARCHETTO_POWER_AGRICULTURE_POWER.smartDescription": "Gain [blue]{Amount}[/blue] [gold]Bread[/gold] at start of turn.\nWhenever you gain [gold]Bread[/gold] over the maximum, gain 1 [gold]Plating[/gold](Unstackable).", 
+    "ARCHETTO_POWER_AGRICULTURE_POWER.title": "Agriculture",
+
+    "ARCHETTO_POWER_COOPERATE_POWER.description": "Whenever you [gold]Cooperate[/gold], gain [blue]{Amount}[/blue] [gold]Exercise[/gold]. \nWhenever you [gold]Reply[/gold], gain {energyPrefix:energyIcons({Amount})}.",
+    "ARCHETTO_POWER_COOPERATE_POWER.smartDescription": "Whenever you [gold]Cooperate[/gold], gain [blue]{Amount}[/blue] [gold]Exercise[/gold]. \nWhenever you [gold]Reply[/gold], gain {energyPrefix:energyIcons({Amount})}.", 
+    "ARCHETTO_POWER_COOPERATE_POWER.title": "Cooperate",
+
+    "ARCHETTO_POWER_TERRA_POWER.description": "Whenever your [gold]Bread[/gold] changed, gain [blue]{Amount}[/blue] [gold]Block[/gold].",
+    "ARCHETTO_POWER_TERRA_POWER.smartDescription": "Whenever your [gold]Bread[/gold] changed, gain [blue]{Amount}[/blue] [gold]Block[/gold]", 
+    "ARCHETTO_POWER_TERRA_POWER.title": "Terra",
+
+    "ARCHETTO_POWER_WHEAT_WAVE_POWER.description": "The maximum of [gold]Bread[/gold] is increased by [blue]{Amount}[/blue].",
+    "ARCHETTO_POWER_WHEAT_WAVE_POWER.smartDescription": "The maximum of [gold]Bread[/gold] is increased by [blue]{Amount}[/blue].", 
+    "ARCHETTO_POWER_WHEAT_WAVE_POWER.title": "Wheat Wave",
+
+    "ARCHETTO_POWER_NARROW_ROAD_POWER.description": "Put [blue]{Amount}[/blue] [gold]Aim[/gold] to Draw Pile at end of turn.",
+    "ARCHETTO_POWER_NARROW_ROAD_POWER.smartDescription": "Put [blue]{Amount}[/blue] [gold]Aim[/gold] to Draw Pile at end of turn.", 
+    "ARCHETTO_POWER_NARROW_ROAD_POWER.title": "Narrow Road",
+
+    "ARCHETTO_POWER_STATE_POWER.description": "Deal [blue]{Amount}[/blue]% damage more.",
+    "ARCHETTO_POWER_STATE_POWER.smartDescription": "Deal [blue]{Amount}[/blue]% damage more.", 
+    "ARCHETTO_POWER_STATE_POWER.title": "State",
+
+    "ARCHETTO_POWER_STATELOSTHP_POWER.description": "Lose 3 HP at start of turn. Gain [blue]{Amount}[/blue] [gold]Bread[/gold] if HP is below half.",
+    "ARCHETTO_POWER_STATELOSTHP_POWER.smartDescription": "Lose 3 HP at start of turn. Gain [blue]{Amount}[/blue] [gold]Bread[/gold] if HP is below half.", 
+    "ARCHETTO_POWER_STATELOSTHP_POWER.title": "State Suffer",
+
+    "ARCHETTO_POWER_POET_POWER.description": "Draw [blue]{Amount}[/blue] card and [gold]FindRoad[/gold] [blue]{Amount}[/blue] card in hand at start of turn.",
+    "ARCHETTO_POWER_POET_POWER.smartDescription": "Draw [blue]{Amount}[/blue] card and [gold]FindRoad[/gold] [blue]{Amount}[/blue] card in hand at start of turn.", 
+    "ARCHETTO_POWER_POET_POWER.title": "Poet",
+
+    "ARCHETTO_POWER_OURS_POWER.description": "Your [gold]Bells[/gold]will be upgraded and copied by [blue]{Amount}[/blue].",
+    "ARCHETTO_POWER_OURS_POWER.smartDescription": "Your [gold]Bells[/gold]will be upgraded and copied by [blue]{Amount}[/blue].", 
+    "ARCHETTO_POWER_OURS_POWER.title": "Ours",
+
+    "ARCHETTO_POWER_CARDINAL_POWER.description": "Your [gold]Bread[/gold] will not lose below than [blue]2[/blue].\nBut it will not be larger than your maximum [gold]Bread[/gold].",
+    "ARCHETTO_POWER_CARDINAL_POWER.smartDescription": "Your [gold]Bread[/gold] will not lose below than [blue]2[/blue].\nBut it will not be larger than your maximum [gold]Bread[/gold].", 
+    "ARCHETTO_POWER_CARDINAL_POWER.title": "Cardinal",
+
+    "ARCHETTO_POWER_STAR_FALL_POWER.description": "Lose 10 gold at end of turn.\nDeal [blue]{Amount}[/blue] damage to all enemies when you lose gold.",
+    "ARCHETTO_POWER_STAR_FALL_POWER.smartDescription": "Lose 10 gold at end of turn.\nDeal [blue]{Amount}[/blue] damage to all enemies when you lose gold.", 
+    "ARCHETTO_POWER_STAR_FALL_POWER.title": "Star Fall",
+
+    "ARCHETTO_POWER_SANDBEAST_POWER.description": "Your [gold]Performance[/gold] is considered as success in this turn.",
+    "ARCHETTO_POWER_SANDBEAST_POWER.smartDescription": "Your [gold]Performance[/gold] is considered as success in this turn.", 
+    "ARCHETTO_POWER_SANDBEAST_POWER.title": "SandBeast",
+
+    "ARCHETTO_POWER_ONE_POWER.description": "Success when you gain 10 [gold]Block[/gold] after entered. [blue]{PerformanceAmount:diff()}[/blue] [gold]Block[/gold] for now.",
+    "ARCHETTO_POWER_ONE_POWER.smartDescription": "Success when you gain 10 [gold]Block[/gold] after entered. [blue]{PerformanceAmount:diff()}[/blue] [gold]Block[/gold] for now.", 
+    "ARCHETTO_POWER_ONE_POWER.title": "First Stage: Warm Up",
+
+    "ARCHETTO_POWER_TWO_POWER.description": "Success when you played 6 cards this turn. [blue]{PerformanceAmount:diff()}[/blue] cards for now.",
+    "ARCHETTO_POWER_TWO_POWER.smartDescription": "Success when you played 6 cards this turn. [blue]{PerformanceAmount:diff()}[/blue] cards for now.", 
+    "ARCHETTO_POWER_TWO_POWER.title": "Second Stage: Preheat",
+
+    "ARCHETTO_POWER_THREE_POWER.description": "Success when you deal 50 damage this turn. [blue]{PerformanceAmount:diff()}[/blue] damage for now.",
+    "ARCHETTO_POWER_THREE_POWER.smartDescription": "Success when you deal 50 damage this turn. [blue]{PerformanceAmount:diff()}[/blue] damage for now.", 
+    "ARCHETTO_POWER_THREE_POWER.title": "Third Stage: Hide Tide",
+
+    "ARCHETTO_POWER_SUCCESS_POWER.description": "You have succeeded [blue]{Amount}[/blue] performance stages!",
+    "ARCHETTO_POWER_SUCCESS_POWER.smartDescription": "You have succeeded [blue]{Amount}[/blue] performance stages!", 
+    "ARCHETTO_POWER_SUCCESS_POWER.title": "Success",
+
+    "ARCHETTO_POWER_DOUBLE_POWER.description": "Next [blue]{Amount}[/blue] [gold]Arrows[/gold] deal double damage.",
+    "ARCHETTO_POWER_DOUBLE_POWER.smartDescription": "Next [blue]{Amount}[/blue] [gold]Arrows[/gold] deal double damage.", 
+    "ARCHETTO_POWER_DOUBLE_POWER.title": "Double",
+
+    "ARCHETTO_POWER_EXERCISE_BOOK_POWER.description": "When {Applier} obtains [gold]Exercise[/gold], you gain [blue]{Amount}[/blue] times of the number of [gold]Strength[/gold].",
+    "ARCHETTO_POWER_EXERCISE_BOOK_POWER.smartDescription": "When {Applier} obtains [gold]Exercise[/gold], you gain [blue]{Amount}[/blue] times of the number of [gold]Strength[/gold].", 
+    "ARCHETTO_POWER_EXERCISE_BOOK_POWER.title": "learn together",
+
+    "ARCHETTO_POWER_ATTACK_WHEAT.description": "Gain [blue]{Amount}[/blue] [gold]Attack[/gold] cards in [gold]Chance[/gold].",
+    "ARCHETTO_POWER_ATTACK_WHEAT.smartDescription": "Gain [blue]{Amount}[/blue] [gold]Attack[/gold] cards in [gold]Chance[/gold].", 
+    "ARCHETTO_POWER_ATTACK_WHEAT.title": "Wheat: Attack",
+
+    "ARCHETTO_POWER_SKILL_WHEAT.description": "Gain [blue]{Amount}[/blue] [gold]Skill[/gold] cards in [gold]Chance[/gold].",
+    "ARCHETTO_POWER_SKILL_WHEAT.smartDescription": "Gain [blue]{Amount}[/blue] [gold]Skill[/gold] cards in [gold]Chance[/gold].", 
+    "ARCHETTO_POWER_SKILL_WHEAT.title": "Wheat: Skill",
+
+    "ARCHETTO_POWER_POWER_WHEAT.description": "Gain [blue]{Amount}[/blue] [gold]Power[/gold] cards in [gold]Chance[/gold].",
+    "ARCHETTO_POWER_POWER_WHEAT.smartDescription": "Gain [blue]{Amount}[/blue] [gold]Power[/gold] cards in [gold]Chance[/gold].",
+    "ARCHETTO_POWER_POWER_WHEAT.title": "Wheat: Power"
+
+
+
+
+}
