@@ -1,0 +1,12 @@
+<Project>
+  <!-- Import once from the existing host csproj. The default is a bundled extra PCK. -->
+  <ItemGroup>
+    <Compile Remove="$(MSBuildThisFileDirectory)Source/*.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Source/*.cs" Link="BlazeHostKit/Source/%(Filename)%(Extension)" />
+    <None Remove="$(MSBuildThisFileDirectory)BlazeOriginalVisuals.pck" />
+    <None Include="$(MSBuildThisFileDirectory)BlazeOriginalVisuals.pck"
+          Condition="'$(BlazeUseSharedPack)' != 'true'"
+          TargetPath="BlazeOriginalVisuals.pck" CopyToOutputDirectory="PreserveNewest"
+          CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

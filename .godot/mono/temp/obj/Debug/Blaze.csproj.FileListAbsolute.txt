@@ -23,3 +23,4 @@ C:\Users\hw\Documents\GitHub\Blaze\.godot\mono\temp\bin\Debug\Blaze.deps.json
 C:\Users\hw\Documents\GitHub\Blaze\.godot\mono\temp\bin\Debug\Blaze.dll
 C:\Users\hw\Documents\GitHub\Blaze\.godot\mono\temp\bin\Debug\Blaze.pdb
 C:\Users\hw\Documents\GitHub\Blaze\.godot\mono\temp\obj\Debug\ref\Blaze.dll
+C:\Users\hw\Documents\GitHub\Blaze\.godot\mono\temp\bin\Debug\BlazeOriginalVisuals.pck

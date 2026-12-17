@@ -11,9 +11,9 @@ namespace Blaze.Scripts.Cards.Uncommon;
 [RegisterCard(typeof(BlazeCardPool))]
 public sealed class FireCloud : BlazeCard
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new CardsVar(2)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new PowerVar<FireCloudPower>(2)];
     public FireCloud() : base(1, CardType.Power, CardRarity.Uncommon, TargetType.Self) { }
     protected override async Task OnPlay(PlayerChoiceContext context, CardPlay play) =>
-        await PowerCmd.Apply<FireCloudPower>(context, Owner.Creature, DynamicVars.Cards.IntValue, Owner.Creature, this);
+        await PowerCmd.Apply<FireCloudPower>(context, Owner.Creature, DynamicVars["FireCloudPower"].IntValue, Owner.Creature, this);
     protected override void OnUpgrade() => EnergyCost.UpgradeBy(-1);
 }

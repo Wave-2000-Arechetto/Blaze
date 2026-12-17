@@ -1,0 +1,8 @@
+{
+  "dependencies": [
+    {
+      "id": "BlazeOriginalVisuals",
+      "min_version": "1.0.2"
+    }
+  ]
+}

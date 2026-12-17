@@ -36,4 +36,6 @@
           EnvironmentVariables="IsInnerGodotExport=true;MSBUILDDISABLENODEREUSE=1"
           ContinueOnError="WarnAndContinue" />
   </Target>
+
+  <Import Project="BlazeHostKit/BlazeHostKit.targets" />
 </Project>

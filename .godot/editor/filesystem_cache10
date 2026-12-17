@@ -1,5 +1,5 @@
 cb68465a049d370e5dc715e0fed1d1f8
-::res://::1797337829
+::res://::1797496411
 Blaze.json::JSON::-1::1794662376::0::1::::<><><>0<>0<><>::
 blaze.png::CompressedTexture2D::6221317103262117260::1795225560::1795226706::1::::<><><>0<>0<>35739c6009a3739332dbb068c62d0e1f<>res://.godot/imported/blaze.png-4331f83b99d06f7a3f8e7c5e7ef51b26.ctex::
 export_presets.cfg::TextFile::-1::1795449082::0::1::::<><><>0<>0<><>::
@@ -25,7 +25,7 @@ p_atk_blaze_s.wav::AudioStreamWAV::468268955550752280::1797318530::1797319234::1
 p_atk_shooting_p12_n.wav::AudioStreamWAV::955522411099203517::1797318530::1797319234::1::::<><><>0<>0<>5ddd91f3a1b6a3d6bfd7cda4d4627f1e<>res://.godot/imported/p_atk_shooting_p12_n.wav-951f36ae0f62caf40d8abaa0b2a8c73d.sample::
 p_skill_blaze_shot.mp3::AudioStreamMP3::4214170174449572828::1797318530::1797319234::1::::<><><>0<>0<>095f402b0452f8b63b9c40fd9f1e0e1b<>res://.godot/imported/p_skill_blaze_shot.mp3-8486125b85a8f409e4dfcdf06e63c5f2.mp3str::
 p_skill_blaze_shot.wav::AudioStreamWAV::670816277693069813::1797318530::1797319234::1::::<><><>0<>0<>289b91fad0a47567b0f787e1bc104e79<>res://.godot/imported/p_skill_blaze_shot.wav-3e123c55282ecea68e042cf5cc313ffe.sample::
-::res://Blaze/::1797318758
+::res://Blaze/::1797385481
 skin.json::JSON::-1::1779087548::0::1::::<><><>0<>0<><>::
 ::res://Blaze/audio/::1797318757
 p_aoe_mon3tr_n.wav::AudioStreamWAV::8732939573721914941::1778903288::1794761572::1::::<><><>0<>0<>a1d9acc35fe14ec506e483ab6b035764<>res://.godot/imported/p_aoe_mon3tr_n.wav-6ffeff3b690cb0df6e13874bec7e4b4b.sample::
@@ -326,8 +326,8 @@ powers.json::JSON::-1::1795226134::0::1::::<><><>0<>0<><>::
 relics.json::JSON::-1::1794837958::0::1::::<><><>0<>0<><>::
 ::res://Blaze/localization/zhs/::1797318758
 ancients.json::JSON::-1::1794837958::0::1::::<><><>0<>0<><>::
-cards.json::JSON::-1::1797325650::0::1::::<><><>0<>0<><>::
-card_keywords.json::JSON::-1::1797337793::0::1::::<><><>0<>0<><>::
+cards.json::JSON::-1::1797387774::0::1::::<><><>0<>0<><>::
+card_keywords.json::JSON::-1::1797388045::0::1::::<><><>0<>0<><>::
 card_library.json::JSON::-1::1794837958::0::1::::<><><>0<>0<><>::
 characters.json::JSON::-1::1794837958::0::1::::<><><>0<>0<><>::
 enchantments.json::JSON::-1::1794837958::0::1::::<><><>0<>0<><>::
@@ -353,7 +353,7 @@ left_arrow_pressed.png::CompressedTexture2D::5008904748528162863::1779021592::17
 right_arrow.png::CompressedTexture2D::7581024543633064502::1779021592::1794761570::1::::<><><>0<>0<>121edf7d56fce21a9230f17273e042c2<>res://.godot/imported/right_arrow.png-b026262b4b8cbbe2181e4a15e376310b.ctex::
 right_arrow_hover.png::CompressedTexture2D::7266746765587078942::1779021592::1794761570::1::::<><><>0<>0<>a87235d23c5106c4be81b5046f2a4052<>res://.godot/imported/right_arrow_hover.png-c06a57b71330089238362bc18875d6ed.ctex::
 right_arrow_pressed.png::CompressedTexture2D::2523779835908649374::1779021592::1794761570::1::::<><><>0<>0<>c5f0f989eab7210311312a2f87d8a1ac<>res://.godot/imported/right_arrow_pressed.png-c651e9fd438377c74e8b783fe7a7475f.ctex::
-::res://Scripts/::1797322521
+::res://Scripts/::1797385494
 Entry.cs::CSharpScript::8430084524896703944::1797323976::0::1::::<><><>0<>0<><>::
 ::res://Scripts/Cards/::1797318759
 BlazeCard.cs::CSharpScript::2149617918051698307::1797322305::0::1::::<><><>0<>0<><>::
@@ -410,7 +410,7 @@ All.cs::CSharpScript::636960074545239446::1795447622::0::1::::<><><>0<>0<><>::
 BoilingBurst.cs::CSharpScript::3291733866667782191::1795446962::0::1::::<><><>0<>0<><>::
 BurnAgain.cs::CSharpScript::5619304512872311943::1795447620::0::1::::<><><>0<>0<><>::
 DaybyDay.cs::CSharpScript::8006087060757381767::1795443950::0::1::::<><><>0<>0<><>::
-DeathBattle.cs::CSharpScript::6508756553785295430::1795538076::0::1::::<><><>0<>0<><>::
+DeathBattle.cs::CSharpScript::6508756553785295430::1797385371::0::1::::<><><>0<>0<><>::
 DifferentRoad.cs::CSharpScript::5114488282128083593::1794838748::0::1::::<><><>0<>0<><>::
 Drunk.cs::CSharpScript::1524671676638868593::1795538076::0::1::::<><><>0<>0<><>::
 GoldInHeart.cs::CSharpScript::8897016279902076046::1795447966::0::1::::<><><>0<>0<><>::
@@ -433,9 +433,9 @@ CurseOnBody.cs::CSharpScript::4818312016619432036::1795538076::0::1::::<><><>0<>
 DestroyFire.cs::CSharpScript::6490390602929874314::1794838748::0::1::::<><><>0<>0<><>::
 DontForget.cs::CSharpScript::4393145728653164334::1795447182::0::1::::<><><>0<>0<><>::
 DoubleWeapon.cs::CSharpScript::5188995703143008841::1795444022::0::1::::<><><>0<>0<><>::
-Eat.cs::CSharpScript::655907475929206847::1794838748::0::1::::<><><>0<>0<><>::
+Eat.cs::CSharpScript::655907475929206847::1797385747::0::1::::<><><>0<>0<><>::
 EmergencyCure.cs::CSharpScript::8024697228225988242::1794838748::0::1::::<><><>0<>0<><>::
-FireCloud.cs::CSharpScript::2023717196525550284::1795538076::0::1::::<><><>0<>0<><>::
+FireCloud.cs::CSharpScript::2023717196525550284::1797386700::0::1::::<><><>0<>0<><>::
 FireFall.cs::CSharpScript::6286245204879650983::1794838748::0::1::::<><><>0<>0<><>::
 FireHammer.cs::CSharpScript::3678715188651992847::1795961940::0::1::::<><><>0<>0<><>::
 FireOnDoor.cs::CSharpScript::3582306952458458705::1795538076::0::1::::<><><>0<>0<><>::
@@ -464,7 +464,7 @@ BlazeCharacterSkinData.cs::CSharpScript::7451636615084476847::1794760710::0::1::
 SkinData.cs::CSharpScript::4108985877223985408::1794788992::0::1::::<><><>0<>0<><>::
 ::res://Scripts/Enums/::1797318759
 BlazeEliteKeywords.cs::CSharpScript::5886662318438068862::1795448290::0::1::::<><><>0<>0<><>::
-BlazeKeywords.cs::CSharpScript::5395147505478672194::1797326637::0::1::::<><><>0<>0<><>::
+BlazeKeywords.cs::CSharpScript::5395147505478672194::1797387989::0::1::::<><><>0<>0<><>::
 ::res://Scripts/Helpers/::1797318759
 BlazeCombatLifecyclePatch.cs::CSharpScript::1713324135429896306::1795788852::0::1::::<><><>0<>0<><>::
 BlazeStartingHpPatch.cs::CSharpScript::6969428583497806578::1795799008::0::1::::<><><>0<>0<><>::
@@ -476,7 +476,7 @@ BlazeStance.cs::CSharpScript::4100740504608481157::1794663860::0::1::::<><><>0<>
 BlazeStartCandle.cs::CSharpScript::7650859664881224086::1797335980::0::1::::<><><>0<>0<><>::
 CandleState.cs::CSharpScript::1641720167858638735::1795269260::0::1::::<><><>0<>0<><>::
 ::res://Scripts/Patch/::1797322638
-NCardPatch.cs::CSharpScript::3351505629141032868::1797324233::0::1::::<><><>0<>0<><>::
+NCardPatch.cs::CSharpScript::3351505629141032868::1797496194::0::1::::<><><>0<>0<><>::
 ::res://Scripts/Pools/::1797318759
 BlazeCardPool.cs::CSharpScript::8388240077433487310::1797325822::0::1::::<><><>0<>0<><>::
 BlazePotionPool.cs::CSharpScript::6078741586167194519::1794662386::0::1::::<><><>0<>0<><>::
@@ -520,4 +520,4 @@ BlazeCandlePileButton.cs::CSharpScript::7979601082282622024::1795010328::0::1:::
 BlazeCandlePilePatch.cs::CSharpScript::632259552732444037::1795186532::0::1::::<><><>0<>0<><>::
 BlazeCandlePileScreen.cs::CSharpScript::2521772999281428516::1795010436::0::1::::<><><>0<>0<><>::
 ::res://text_editor_themes/::1794662506
-::res://windows/::1797337824
+::res://windows/::1797496407

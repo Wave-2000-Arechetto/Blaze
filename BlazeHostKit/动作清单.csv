@@ -1,0 +1,59 @@
+﻿小人ID,动作,事件点
+char_017_huang_front,Attack,"[{""time"": 0.33333, ""name"": ""OnAttack"", ""string"": """"}]"
+char_017_huang_front,Attack_Down,"[{""time"": 0.33333, ""name"": ""OnAttack"", ""string"": """"}]"
+char_017_huang_front,Default,[]
+char_017_huang_front,Die,[]
+char_017_huang_front,Idle,[]
+char_017_huang_front,Skill_1,"[{""time"": 0.6, ""name"": ""OnAttack"", ""string"": """"}]"
+char_017_huang_front,Skill_1_Begin,[]
+char_017_huang_front,Skill_1_Die,[]
+char_017_huang_front,Skill_1_Down,"[{""time"": 0.6, ""name"": ""OnAttack"", ""string"": """"}]"
+char_017_huang_front,Skill_1_Idle,[]
+char_017_huang_front,Skill_2_Begin,[]
+char_017_huang_front,Skill_2_Down_Begin,[]
+char_017_huang_front,Skill_2_Loop,"[{""name"": ""OnAttack"", ""string"": """"}]"
+char_017_huang_front,Skill_2_Loop_Down,"[{""name"": ""OnAttack"", ""string"": """"}]"
+char_017_huang_front,Skill_2_Loop_Down_End,"[{""name"": ""OnAttack"", ""string"": """"}, {""time"": 0.33333, ""name"": ""OnAttack"", ""string"": """"}, {""time"": 0.56667, ""name"": ""OnAttack"", ""string"": """"}, {""time"": 0.73333, ""name"": ""OnAttack"", ""string"": """"}, {""time"": 0.9, ""name"": ""OnAttack"", ""string"": """"}, {""time"": 1.47, ""name"": ""OnAttack"", ""string"": """"}, {""time"": 1.7, ""name"": ""OnAttack"", ""string"": """"}, {""time"": 2, ""name"": ""OnAttack"", ""string"": """"}]"
+char_017_huang_front,Skill_2_Loop_End,"[{""name"": ""OnAttack"", ""string"": """"}, {""time"": 0.33333, ""name"": ""OnAttack"", ""string"": """"}, {""time"": 0.56667, ""name"": ""OnAttack"", ""string"": """"}, {""time"": 0.73333, ""name"": ""OnAttack"", ""string"": """"}, {""time"": 0.9, ""name"": ""OnAttack"", ""string"": """"}, {""time"": 1.47, ""name"": ""OnAttack"", ""string"": """"}, {""time"": 1.7, ""name"": ""OnAttack"", ""string"": """"}, {""time"": 2, ""name"": ""OnAttack"", ""string"": """"}]"
+char_017_huang_front,Start,"[{""time"": 0.16667, ""name"": ""OnStart"", ""string"": """"}]"
+char_017_huang_back,Attack,"[{""time"": 0.33333, ""name"": ""OnAttack"", ""string"": """"}]"
+char_017_huang_back,Default,[]
+char_017_huang_back,Idle,[]
+char_017_huang_back,Skill_1,"[{""time"": 0.6, ""name"": ""OnAttack"", ""string"": """"}]"
+char_017_huang_back,Skill_1_Begin,[]
+char_017_huang_back,Skill_1_Idle,[]
+char_017_huang_back,Skill_2_Begin,"[{""time"": 1.5, ""name"": ""OnAttack"", ""string"": """"}]"
+char_017_huang_back,Skill_2_End,"[{""name"": ""OnAttack"", ""string"": """"}, {""time"": 0.33333, ""name"": ""OnAttack"", ""string"": """"}, {""time"": 0.56667, ""name"": ""OnAttack"", ""string"": """"}, {""time"": 0.73333, ""name"": ""OnAttack"", ""string"": """"}, {""time"": 0.9, ""name"": ""OnAttack"", ""string"": """"}, {""time"": 1.47, ""name"": ""OnAttack"", ""string"": """"}, {""time"": 1.7, ""name"": ""OnAttack"", ""string"": """"}, {""time"": 2, ""name"": ""OnAttack"", ""string"": """"}]"
+char_017_huang_back,Skill_2_Loop,"[{""name"": ""OnAttack"", ""string"": """"}]"
+char_017_huang_back,Start,"[{""time"": 0.16667, ""name"": ""OnStart"", ""string"": """"}]"
+char_1040_blaze2_front,Attack,"[{""time"": 0.43333, ""name"": ""OnAttack"", ""string"": """"}]"
+char_1040_blaze2_front,Default,[]
+char_1040_blaze2_front,Die,[]
+char_1040_blaze2_front,Idle,[]
+char_1040_blaze2_front,Revive_Begin,[]
+char_1040_blaze2_front,Revive_End,"[{""time"": 0.8, ""name"": ""OnAttack"", ""string"": """"}]"
+char_1040_blaze2_front,Revive_Idle,[]
+char_1040_blaze2_front,Skill_1,"[{""time"": 0.46667, ""name"": ""OnAttack"", ""string"": """"}]"
+char_1040_blaze2_front,Skill_2_Begin,[]
+char_1040_blaze2_front,Skill_2_End,[]
+char_1040_blaze2_front,Skill_2_Idle,[]
+char_1040_blaze2_front,Skill_2_Loop,"[{""time"": 0.43333, ""name"": ""OnAttack"", ""string"": """"}]"
+char_1040_blaze2_front,Skill_3_Begin,[]
+char_1040_blaze2_front,Skill_3_End,[]
+char_1040_blaze2_front,Skill_3_Loop,[]
+char_1040_blaze2_front,Start,"[{""time"": 0.13333, ""name"": ""OnStart"", ""string"": """"}]"
+char_1040_blaze2_back,Attack,"[{""time"": 0.43333, ""name"": ""OnAttack"", ""string"": """"}]"
+char_1040_blaze2_back,Default,[]
+char_1040_blaze2_back,Idle,[]
+char_1040_blaze2_back,Revive_Begin,[]
+char_1040_blaze2_back,Revive_End,"[{""time"": 0.8, ""name"": ""OnAttack"", ""string"": """"}]"
+char_1040_blaze2_back,Revive_Idle,[]
+char_1040_blaze2_back,Skill_1,"[{""time"": 0.46667, ""name"": ""OnAttack"", ""string"": """"}]"
+char_1040_blaze2_back,Skill_2_Begin,[]
+char_1040_blaze2_back,Skill_2_End,[]
+char_1040_blaze2_back,Skill_2_Idle,[]
+char_1040_blaze2_back,Skill_2_Loop,"[{""time"": 0.43333, ""name"": ""OnAttack"", ""string"": """"}]"
+char_1040_blaze2_back,Skill_3_Begin,[]
+char_1040_blaze2_back,Skill_3_End,[]
+char_1040_blaze2_back,Skill_3_Loop,[]
+char_1040_blaze2_back,Start,"[{""time"": 0.13333, ""name"": ""OnStart"", ""string"": """"}]"

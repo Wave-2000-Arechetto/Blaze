@@ -1,0 +1,18 @@
+﻿煌与烛煌 · 模组接入包 1.0.2
+
+给已有《杀戮尖塔2》C#模组项目使用。可以只用命中特效，也可以使用整套战斗小人。
+以下步骤按目标项目已有RitsuLib、游戏版本0.115.0编写。不会改变卡牌数值和伤害结算。
+
+1. 把整个BlazeHostKit文件夹放在目标项目的.csproj旁边。
+2. 在.csproj结尾的</Project>之前加入这一行，然后重新编译项目。
+   <Import Project="BlazeHostKit/BlazeHostKit.targets" />
+3. 在目标模组现有清单的顶层加入下面这个字段。已有extra_pcks时，把文件名追加到原数组，保留其余内容。注意JSON字段间的逗号。
+   "extra_pcks": ["BlazeOriginalVisuals.pck"]
+4. 在想用特效的卡牌.cs文件顶部加上
+   using BlazeOriginalVisuals.Integration;
+   在现有的DamageCmd.Attack命令链中，放到.Execute(choiceContext)之前
+   .WithHitVfxNode(t => BlazeFx.CreateHit(t, "blaze2_skill_03_hit"))
+5. 确认发布目录里，BlazeOriginalVisuals.pck和目标模组的清单、DLL在同一层。自定义发布脚本如果只复制同名文件，需要把此PCK也包含进去。
+
+这时玩家只需安装你的模组和原有依赖。内置时不用再安装BlazeOriginalVisuals，也不要复制它的独立清单。
+不要把整个开发包直接放进游戏mods目录。整套小人、持续特效、共享依赖和故障排查请看“接入说明.md”。
