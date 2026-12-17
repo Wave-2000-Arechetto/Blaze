@@ -255,11 +255,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\hw\\Documents\\GitHub\\Blaze\\Blaze.csproj",
+      "projectUniqueName": "C:\\Users\\hw\\Documents\\GitHub\\Blaze_Wave\\Blaze.csproj",
       "projectName": "Blaze",
-      "projectPath": "C:\\Users\\hw\\Documents\\GitHub\\Blaze\\Blaze.csproj",
+      "projectPath": "C:\\Users\\hw\\Documents\\GitHub\\Blaze_Wave\\Blaze.csproj",
       "packagesPath": "C:\\Users\\hw\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\hw\\Documents\\GitHub\\Blaze\\.godot\\mono\\temp\\obj\\",
+      "outputPath": "C:\\Users\\hw\\Documents\\GitHub\\Blaze_Wave\\.godot\\mono\\temp\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\hw\\AppData\\Roaming\\NuGet\\NuGet.Config"

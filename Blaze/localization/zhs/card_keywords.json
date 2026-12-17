@@ -1,0 +1,11 @@
+{
+  "BLAZE_KEYWORD_CANDLED.title": "已燃烛",
+  "BLAZE_KEYWORD_CANDLED.description": "此牌已被[gold]燃烛[/gold]。\n如果已被[gold]燃烛[/gold]的牌在牌组中，这些牌会在战斗开始时被[gold]燃烛[/gold]。",
+
+  "BLAZE_KEYWORD_CHANGE_STANCE.title": "切换姿态",
+  "BLAZE_KEYWORD_CHANGE_STANCE.description": "在[gold]近卫[/gold]和[gold]术师[/gold]之间切换。",
+  
+  "BLAZE_KEYWORD_ELITE_OPERATOR.title": "精英干员牌",
+  "BLAZE_KEYWORD_ELITE_OPERATOR.description": "由煌的卡牌效果生成的精英干员牌。"
+}
+

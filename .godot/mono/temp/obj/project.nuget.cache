@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "RZB3PUwLdXs=",
+  "dgSpecHash": "gcmUjrYA81U=",
   "success": true,
-  "projectFilePath": "C:\\Users\\hw\\Documents\\GitHub\\Blaze\\Blaze.csproj",
+  "projectFilePath": "C:\\Users\\hw\\Documents\\GitHub\\Blaze_Wave\\Blaze.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\hw\\.nuget\\packages\\godot.sourcegenerators\\4.5.1\\godot.sourcegenerators.4.5.1.nupkg.sha512",
     "C:\\Users\\hw\\.nuget\\packages\\godotsharp\\4.5.1\\godotsharp.4.5.1.nupkg.sha512",

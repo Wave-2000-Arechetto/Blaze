@@ -1,0 +1,271 @@
+{
+  "BLAZE_CARD_BRING_CANDLE.title": "秉烛",
+  "BLAZE_CARD_BRING_CANDLE.description": "[gold]秉烛[/gold]{Cards:diff()}。",
+
+  "BLAZE_CARD_CHANGE_WEAPON.title": "武器切换",
+  "BLAZE_CARD_CHANGE_WEAPON.description": "[gold]切换姿态[/gold]。",
+
+  "BLAZE_CARD_CURSE_AWAY.title": "远离",
+  "BLAZE_CARD_CURSE_AWAY.description": "失去3点生命。[gold]秉烛[/gold]1。",
+
+  "BLAZE_CARD_CURSE_FROZE.title": "冻伤",
+  "BLAZE_CARD_CURSE_FROZE.description": "你的回合结束时，失去1点[gold]敏捷[/gold]。[gold]伺烛[/gold]:获得2点[gold]力量[/gold]。",
+
+  "BLAZE_CARD_CURSE_IMPULSE.title": "冲动",
+  "BLAZE_CARD_CURSE_IMPULSE.description": "每当你使用1张牌后，随机弃置1张[gold]冲动[/gold]以外的牌。\n[gold]伺烛[/gold]：然后抽{Cards:diff()}张牌。",
+
+  "BLAZE_CARD_CURSE_ORIGINIUM.title": "矿石病",
+  "BLAZE_CARD_CURSE_ORIGINIUM.description": "每当你使用1张牌后，失去2点生命。\n[gold]伺烛[/gold]：获得1点临时[gold]力量[/gold]。",
+
+  "BLAZE_CARD_CURSE_REPRESSION.title": "压抑",
+  "BLAZE_CARD_CURSE_REPRESSION.description": "被消耗时，获得{energyPrefix:energyIcons(1)}{energyPrefix:energyIcons(1)}。",
+
+  "BLAZE_CARD_DEFEND_BLAZE.title": "防御",
+  "BLAZE_CARD_DEFEND_BLAZE.description": "获得{Block:diff()}点[gold]格挡[/gold]。",
+
+  "BLAZE_CARD_PLUS_TRAIN.title": "加练",
+  "BLAZE_CARD_PLUS_TRAIN.description": "[gold]切换姿态[/gold]。",
+
+  "BLAZE_CARD_RETURN_YAN.title": "真相",
+  "BLAZE_CARD_RETURN_YAN.description": "造成{Damage:diff()}点伤害。\n[gold]伺烛[/gold]：伤害翻倍。",
+
+  "BLAZE_CARD_STRIKE_BLAZE.title": "打击",
+  "BLAZE_CARD_STRIKE_BLAZE.description": "造成{Damage:diff()}点伤害。",
+
+  "BLAZE_CARD_TO_CANDLE.title": "提请引烛",
+  "BLAZE_CARD_TO_CANDLE.description": "失去1点生命，选择1张手牌[gold]燃烛[/gold]。\n将1张[gold]秉烛{IfUpgraded:show:+|}[/gold]放入手牌。",
+
+  "BLAZE_CARD_AGAINST.title": "抗争",
+  "BLAZE_CARD_AGAINST.description": "对所有敌人造成{Damage:diff()}点[gold]灼燃伤害[/gold]。\n如果所有敌人意图为攻击，重复一次。",
+
+  "BLAZE_CARD_ALERT_DEFEND.title": "预警防御",
+  "BLAZE_CARD_ALERT_DEFEND.description": "获得{Block:diff()}点[gold]格挡[/gold]。\n被消耗时，获得{energyPrefix:energyIcons(1)}。",
+
+  "BLAZE_CARD_BASIC.title": "基本功",
+  "BLAZE_CARD_BASIC.description": "本场战斗升级你的所有[gold]打击[/gold]和[gold]防御[/gold]。",
+
+  "BLAZE_CARD_BEER.title": "当浮一大白",
+  "BLAZE_CARD_BEER.description": "只在同名牌以外的其他手牌都无法打出时打出。\n获得{energyPrefix:energyIcons(2)}。",
+
+  "BLAZE_CARD_BELIEF.title": "信念",
+  "BLAZE_CARD_BELIEF.description": "造成{Damage:diff()}点伤害。\n如果你手牌中有[gold]诅咒牌[/gold]，再造成一次。",
+
+  "BLAZE_CARD_BLAST.title": "爆风偏转",
+  "BLAZE_CARD_BLAST.description": "获得{Block:diff()}点[gold]格挡[/gold]。本回合受到攻击伤害减少{Reduction:diff()}。\n[gold]伺烛[/gold]：获得{Reduction:diff()}层[gold]火焰屏障[/gold]。",
+
+  "BLAZE_CARD_CONFUSING_POEM.title": "“烘炉！……啥来着？”",
+  "BLAZE_CARD_CONFUSING_POEM.description": "造成{Damage:diff()}点伤害。\n本场战斗每有1张牌被[gold]燃烛[/gold]则耗能-1。",
+
+  "BLAZE_CARD_FIRE_START.title": "初火",
+  "BLAZE_CARD_FIRE_START.description": "随机造成{Damage:diff()}点[gold]灼燃伤害[/gold]{Hits:diff()}次。",
+
+  "BLAZE_CARD_FIRE_STRIKE.title": "燃烧打击",
+  "BLAZE_CARD_FIRE_STRIKE.description": "造成{Damage:diff()}点[gold]灼燃伤害[/gold]。\n[gold]术师[/gold]:再给予2层[gold]灼燃损伤[/gold]。\n[gold]近卫：[/gold][gold]切换姿态[/gold]。",
+
+  "BLAZE_CARD_HEAT_DEFEND.title": "热能防御",
+  "BLAZE_CARD_HEAT_DEFEND.description": "获得{Block:diff()}点[gold]格挡[/gold]。\n[gold]燃烛[/gold]1张[gold]防御[/gold]。",
+
+  "BLAZE_CARD_IMPULSE_STRIKE.title": "冲动打击",
+  "BLAZE_CARD_IMPULSE_STRIKE.description": "造成{Damage:diff()}点伤害。\n将[gold]冲动[/gold]放入弃牌堆。",
+
+  "BLAZE_CARD_MOVE_FAST.title": "高机动",
+  "BLAZE_CARD_MOVE_FAST.description": "获得{Block:diff()}点[gold]格挡[/gold]。\n[gold]燃烛[/gold]1张手牌。",
+
+  "BLAZE_CARD_ORIGINIUM_BOOK.title": "源石技艺机械自动化",
+  "BLAZE_CARD_ORIGINIUM_BOOK.description": "抽{Cards:diff()}张牌。\n将[gold]打击[/gold]放入手牌。",
+
+  "BLAZE_CARD_POWER_STRIKE.title": "强力打击γ",
+  "BLAZE_CARD_POWER_STRIKE.description": "造成{Damage:diff()}点伤害。\n[gold]近卫[/gold]：改为对所有敌人造成伤害。\n[gold]术师：[/gold][gold]切换姿态[/gold]。",
+
+  "BLAZE_CARD_QUICK_ATTACK.title": "奇袭",
+  "BLAZE_CARD_QUICK_ATTACK.description": "将3张耗能为0，消耗的[gold]打击{IfUpgraded:show:+|}[/gold]放入抽牌堆。\n抽{Cards:diff()}张牌。",
+
+  "BLAZE_CARD_RELAX_TIME.title": "小憩",
+  "BLAZE_CARD_RELAX_TIME.description": "获得{Block:diff()}点[gold]格挡[/gold]。\n在下回合[gold]切换姿态[/gold]。",
+
+  "BLAZE_CARD_RESPECT.title": "可敬的人",
+  "BLAZE_CARD_RESPECT.description": "造成{Damage:diff()}点伤害。\n如果敌人意图为攻击，获得{Block:diff()}点[gold]格挡[/gold]。",
+
+  "BLAZE_CARD_TANGYUAN.title": "芝麻汤圆",
+  "BLAZE_CARD_TANGYUAN.description": "抽1张[gold]诅咒[/gold]牌和{Cards:diff()}张非[gold]诅咒[/gold]牌。",
+
+  "BLAZE_CARD_TERRIBLE.title": "恐怖传言",
+  "BLAZE_CARD_TERRIBLE.description": "获得{Amount:diff()}点临时[gold]力量[/gold]和临时[gold]敏捷[/gold]。\n给予所有敌人1层[gold]虚弱[/gold]。",
+
+  "BLAZE_CARD_TRAIN_STRIKE.title": "训练打击",
+  "BLAZE_CARD_TRAIN_STRIKE.description": "造成{Damage:diff()}点伤害。\n[gold]燃烛[/gold]1张[gold]打击[/gold]。",
+
+  "BLAZE_CARD_WARM_FIRE.title": "小火堆",
+  "BLAZE_CARD_WARM_FIRE.description": "[gold]秉烛[/gold]{Cards:diff()}。",
+
+  "BLAZE_CARD_CONTINOUS_STRIKE.title": "连续打击",
+  "BLAZE_CARD_CONTINOUS_STRIKE.description": "造成{Damage:diff()}点伤害。\n每当你在回合内失去生命时，将弃牌堆中的此牌移回手牌。",
+
+  "BLAZE_CARD_DEATH_BATTLE.title": "死斗",
+  "BLAZE_CARD_DEATH_BATTLE.description": "失去5点生命。\n获得{StrengthPower:diff()}点[gold]力量[/gold]。\n抽{Cards:diff()}张牌。\n获得{Energy:diff()}点能量。\n将1张[gold]冻伤[/gold]放入抽牌堆。",
+
+  "BLAZE_CARD_DIFFERENT_ROAD.title": "交错命运",
+  "BLAZE_CARD_DIFFERENT_ROAD.description": "消耗你的所有手牌。\n[gold]秉烛[/gold]等量{IfUpgraded:show:+1|}的数量。",
+
+  "BLAZE_CARD_NOODLE.title": "长寿面",
+  "BLAZE_CARD_NOODLE.description": "[gold]秉烛[/gold]1。获得{Amount:diff()}次：\n本回合每当使用被[gold]燃烛[/gold]的牌，[gold]秉烛[/gold]1。",
+
+  "BLAZE_CARD_OVERLOAD.title": "过度",
+  "BLAZE_CARD_OVERLOAD.description": "对所有敌人造成{Damage:diff()}点伤害。\n将1张[gold]矿石病[/gold]放入抽牌堆。",
+
+  "BLAZE_CARD_PHOTO.title": "留于此刻",
+  "BLAZE_CARD_PHOTO.description": "选择抽牌堆{Amount:diff()}张牌[gold]燃烛[/gold]。",
+
+  "BLAZE_CARD_ULTRA_HIT.title": "奋不顾身",
+  "BLAZE_CARD_ULTRA_HIT.description": "{IfUpgraded:show:造成{Damage:diff()}点伤害。\n[gold]燃尽[/gold]所有名字带有[gold]打击[/gold]和[gold]防御[/gold]的牌。|造成{Damage:diff()}点伤害。\n[gold]燃尽[/gold]所有名字带有[gold]打击[/gold]和[gold]防御[/gold]的牌。}",
+
+  "BLAZE_CARD_WALK_TOGETHER.title": "同行",
+  "BLAZE_CARD_WALK_TOGETHER.description": "{IfUpgraded:show:造成{Damage:diff()}点伤害。\n你的抽牌堆，弃牌堆，手牌，[gold]燃烛台[/gold]和消耗牌堆每有1张[gold]诅咒牌[/gold]，重复1次。|造成{Damage:diff()}点伤害。\n你的抽牌堆，弃牌堆，手牌，[gold]燃烛台[/gold]每有1张[gold]诅咒牌[/gold]，重复1次。}",
+
+  "BLAZE_CARD_AWAY_YAN.title": "不得见",
+  "BLAZE_CARD_AWAY_YAN.description": "获得{Block:diff()}点[gold]格挡[/gold]。\n[gold]燃烛[/gold]1张[gold]远离[/gold]和[gold]真相[/gold]。",
+
+  "BLAZE_CARD_BANG_TIAN.title": "谤天",
+  "BLAZE_CARD_BANG_TIAN.description": "选择1名敌人，在其回合开始时受到{Amount:diff()}点伤害。每当其受到此伤害后数值+5。",
+
+  "BLAZE_CARD_BOILING_BLOOD.title": "沸血燎原",
+  "BLAZE_CARD_BOILING_BLOOD.description": "对所有敌人造成{Damage:diff()}点伤害。\n给予所有敌人[gold]燃烧[/gold]。",
+
+  "BLAZE_CARD_CANDLE_TRAIN.title": "考验",
+  "BLAZE_CARD_CANDLE_TRAIN.description": "[gold]燃尽[/gold]1张牌。\n抽{Cards:diff()}张牌。",
+
+  "BLAZE_CARD_CHANGE_TACTICS.title": "游击战术",
+  "BLAZE_CARD_CHANGE_TACTICS.description": "回合开始时，[gold]切换姿态[/gold]。\n切换为[gold]术师[/gold]/[gold]近卫[/gold]：抽一张名字带有[gold]攻击[/gold]/[gold]防御[/gold]的牌。",
+
+  "BLAZE_CARD_CURSE_ON_BODY.title": "加诸我身",
+  "BLAZE_CARD_CURSE_ON_BODY.description": "抽{Cards:diff()}张牌。\n消耗其中的[gold]诅咒[/gold]或[gold]状态[/gold]牌。",
+
+  "BLAZE_CARD_DESTROY_FIRE.title": "劫火",
+  "BLAZE_CARD_DESTROY_FIRE.description": "造成{Damage:diff()}点伤害。[gold]燃尽[/gold]{Amount:diff()}张牌。",
+
+  "BLAZE_CARD_EAT.title": "百珍宴",
+  "BLAZE_CARD_EAT.description": "抽不同类型的牌各1张。",
+
+  "BLAZE_CARD_EMERGENCY_CURE.title": "紧急除颤",
+  "BLAZE_CARD_EMERGENCY_CURE.description": "恢复{Heal:diff()}点生命。\n每当回合结束时，失去2点生命。",
+
+  "BLAZE_CARD_FIRE_FALL.title": "天坠之火",
+  "BLAZE_CARD_FIRE_FALL.description": "造成{Damage:diff()}点伤害。\n给予{Burst:diff()}层[gold]爆发[/gold]。",
+
+  "BLAZE_CARD_FIRE_HAMMER.title": "灼燃维式重锤",
+  "BLAZE_CARD_FIRE_HAMMER.description": "造成{Damage:diff()}点[gold]灼燃伤害[/gold]。\n[gold]伺烛[/gold]：再给予2层[gold]灼燃损伤[/gold]。",
+
+  "BLAZE_CARD_FIRE_ON_DOOR.title": "火曜门楹",
+  "BLAZE_CARD_FIRE_ON_DOOR.description": "抽{Cards:diff()}张牌，[gold]燃烛[/gold]其中1张手牌。",
+
+  "BLAZE_CARD_FIREWORKS.title": "烟火",
+  "BLAZE_CARD_FIREWORKS.description": "移除所有敌人的[gold]格挡[/gold]。\n对所有敌人造成{Damage:diff()}点[gold]灼燃伤害[/gold]。",
+
+  "BLAZE_CARD_HAND_OF_HELP.title": "炙手之援",
+  "BLAZE_CARD_HAND_OF_HELP.description": "你的回合结束时，给予所有敌人2层[gold]灼燃损伤[/gold]。",
+
+  "BLAZE_CARD_HUNDRED_TIMES.title": "百折不挠",
+  "BLAZE_CARD_HUNDRED_TIMES.description": "[gold]秉烛[/gold]{Cards:diff()}。\n如果其中有[gold]诅咒[/gold]牌，重复此流程。",
+
+  "BLAZE_CARD_JOY.title": "天涯外",
+  "BLAZE_CARD_JOY.description": "丢弃2张手牌，状态牌和诅咒牌会被消耗。\n获得{energyPrefix:energyIcons(1)}{IfUpgraded:show:energyPrefix:energyIcons(1)}|}。",
+
+  "BLAZE_CARD_JUST_FALL.title": "只是从天而降！",
+  "BLAZE_CARD_JUST_FALL.description": "失去{Loss:diff()}点生命。\n对所有敌人造成{Damage:diff()}点伤害。",
+
+  "BLAZE_CARD_LONG_PAINT.title": "没入长卷",
+  "BLAZE_CARD_LONG_PAINT.description": "[gold]秉烛[/gold]{Cards:diff()}。\n本回合只能使用被[gold]燃烛[/gold]的牌。",
+
+  "BLAZE_CARD_RETURN.title": "重回",
+  "BLAZE_CARD_RETURN.description": "你的回合结束时，[gold]燃烛[/gold]弃牌堆的{Amount:diff()}张牌。",
+
+  "BLAZE_CARD_RITUAL_FIRE.title": "火祀",
+  "BLAZE_CARD_RITUAL_FIRE.description": "每当你[gold]燃烛[/gold]1张牌时，获得{Amount:diff()}点[gold]力量[/gold]。",
+
+  "BLAZE_CARD_SAD.title": "深闺中",
+  "BLAZE_CARD_SAD.description": "获得{Block:diff()}点[gold]格挡[/gold]。\n本回合保留你的手牌。\n将[gold]压抑[/gold]放入抽牌堆底。",
+
+  "BLAZE_CARD_FIRE_CLOUD.title": "火烧云",
+  "BLAZE_CARD_FIRE_CLOUD.description": "每当1名敌人进入[gold]爆发[/gold]时，抽{FireCloudPower:diff()}张牌。",
+
+  "BLAZE_CARD_DAYBY_DAY.title": "日复一日",
+  "BLAZE_CARD_DAYBY_DAY.description": "你每使用3张牌，使本场战斗名字带有[gold]打击[/gold]和[gold]防御[/gold]的牌数值增加{Amount:diff()}。",
+  "BLAZE_CARD_DOUBLE_WEAPON.title": "双持",
+  "BLAZE_CARD_DOUBLE_WEAPON.description": "造成{Damage:diff()}点伤害。\n[gold]切换姿态[/gold]。\n本回合你同时拥有两种[gold]姿态[/gold]的非进入效果。",
+  "BLAZE_CARD_RECOVER.title": "坚韧",
+  "BLAZE_CARD_RECOVER.description": "你每从一张牌中失去生命，回复1点生命（不叠加），并获得{Amount:diff()}点[gold]格挡[/gold]。",
+
+  "BLAZE_CARD_BOILING_BURST.title": "沸腾爆裂",
+  "BLAZE_CARD_BOILING_BURST.description": "你每从一张牌中失去生命，对所有敌人造成{Amount:diff()}点伤害。",
+
+  "BLAZE_CARD_TEACH.title": "指点迷津",
+  "BLAZE_CARD_TEACH.description": "从3张牌中获得1张牌，然后[gold]燃烛[/gold]其复制。",
+  "BLAZE_CARD_WARM_EXPECT.title": "热烈的期盼",
+  "BLAZE_CARD_WARM_EXPECT.description": "给予{Amount:diff()}层[gold]灼燃损伤[/gold]。\n如果其进入[gold]爆发[/gold]，将弃牌堆的此卡返回手牌。",
+  "BLAZE_CARD_COMMON_BODY.title": "平凡之躯",
+  "BLAZE_CARD_COMMON_BODY.description": "[gold]切换姿态[/gold]，抽{Cards:diff()}张牌。\n首次使用时[gold]燃烛[/gold]1张[gold]加练[/gold]。",
+
+  "BLAZE_CARD_DONT_FORGET.title": "毋忘",
+  "BLAZE_CARD_DONT_FORGET.description": "造成{Damage:diff()}点伤害。\n[gold]燃烛[/gold]1张手牌，然后此牌基础伤害增加{Amount:diff()}。",
+
+  "BLAZE_CARD_PYRE_OF_PERDITION.title": "众恶的焚场",
+  "BLAZE_CARD_PYRE_OF_PERDITION.description": "获得{Amount:diff()}层[gold]弹药[/gold]。\n每次使用攻击牌时，消耗最多5层[gold]弹药[/gold]，每层随机造成1点[gold]灼燃伤害[/gold]。",
+  "BLAZE_CARD_ACE.title": "Ace的防御",
+  "BLAZE_CARD_ACE.description": "获得{Block:diff()}点[gold]格挡[/gold]，给予{Amount:diff()}层[gold]虚弱[/gold]。",
+
+  "BLAZE_CARD_LOGOS.title": "Logos的咒言",
+  "BLAZE_CARD_LOGOS.description": "造成{Damage:diff()}点伤害。\n给予1层[gold]元素脆弱[/gold]。",
+
+  "BLAZE_CARD_MANTRA.title": "Mantra的感知",
+  "BLAZE_CARD_MANTRA.description": "[gold]预见[/gold]{Amount:diff()}并抽{Cards:diff()}张牌。",
+
+  "BLAZE_CARD_RAIDIAN.title": "Raidian的干扰",
+  "BLAZE_CARD_RAIDIAN.description": "使目标失去{Amount:diff()}点[gold]力量[/gold]。",
+
+  "BLAZE_CARD_ROSMONTIS.title": "Rosmontis的歼灭",
+  "BLAZE_CARD_ROSMONTIS.description": "造成{Damage:diff()}点伤害，然后对所有敌人造成{SplashDamage:diff()}点伤害3次。",
+
+  "BLAZE_CARD_SHARP.title": "Sharp的重刃",
+  "BLAZE_CARD_SHARP.description": "造成{Damage:diff()}点伤害。",
+
+  "BLAZE_CARD_STORMEYE.title": "Stormeye的箭雨",
+  "BLAZE_CARD_STORMEYE.description": "造成{Damage:diff()}点伤害。\n给予{Amount:diff()}层[gold]易伤[/gold]。",
+
+  "BLAZE_CARD_TOUCH.title": "Touch的疗愈",
+  "BLAZE_CARD_TOUCH.description": "获得{Block:diff()}点[gold]格挡[/gold]。\n如果你没有[gold]再生[/gold]，获得{Amount:diff()}层[gold]再生[/gold]。",
+
+  "BLAZE_CARD_FRIENDSHIP.title": "交付信任",
+  "BLAZE_CARD_FRIENDSHIP.description": "[gold]燃烛[/gold]1张[gold]精英干员牌[/gold]。",
+
+  "BLAZE_CARD_PURIFY.title": "天下一白",
+  "BLAZE_CARD_PURIFY.description": "可以失去1点生命，打出不能被打出的诅咒牌。\n每次打出诅咒牌后抽{Cards:diff()}张牌。",
+
+  "BLAZE_CARD_BURN_AGAIN.title": "重燃",
+  "BLAZE_CARD_BURN_AGAIN.description": "当受到致命伤害时，回复10点生命并获得30[gold]格挡[/gold]。",
+
+  "BLAZE_CARD_DRUNK.title": "酩酊",
+  "BLAZE_CARD_DRUNK.description": "获得[gold]混乱[/gold]。\n回合开始时获得{energyPrefix:energyIcons(1)}，抽{Cards:diff()}张牌，然后可以[gold]燃烛[/gold]1张手牌。",
+
+  "BLAZE_CARD_ALL.title": "“顾全”",
+  "BLAZE_CARD_ALL.description": "你在1回合内打出过3种类以上的牌时，抵挡下{Amount:diff()}次受到的[gold]攻击[/gold]伤害。",
+
+  "BLAZE_CARD_ADVANCED.title": "精进",
+  "BLAZE_CARD_ADVANCED.description": "从三张耗能大于2的牌选择[gold]燃烛[/gold]1张。",
+
+  "BLAZE_CARD_PRECISE_CONTROL.title": "精准控制",
+  "BLAZE_CARD_PRECISE_CONTROL.description": "本场战斗升级你的[gold]姿态[/gold]。",
+
+  "BLAZE_CARD_GOLD_IN_HEART.title": "金玉藏心",
+  "BLAZE_CARD_GOLD_IN_HEART.description": "造成{Damage:diff()}点伤害。\n[gold]斩杀[/gold]时，可以选择1张牌组的牌在战斗开始时[gold]燃烛[/gold]。",
+  "BLAZE_CARD_LONG_SAW.title": "链锯延伸模块",
+  "BLAZE_CARD_LONG_SAW.description": "你的名字带有[gold]打击[/gold]和[gold]防御[/gold]的牌本场战斗数值增加{Amount:diff()}。",
+
+  "BLAZE_CARD_SEEN_AS_CASTER.title": "疑似术师",
+  "BLAZE_CARD_SEEN_AS_CASTER.description": "[gold]切换姿态[/gold]。\n[gold]伺烛[/gold]：[gold]燃尽[/gold]{Amount:diff()}张牌。"
+}
+
+
+
+
+
+
