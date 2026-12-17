@@ -17,6 +17,7 @@ public sealed class LongSaw : BlazeCard
 
     protected override async Task OnPlay(PlayerChoiceContext context, CardPlay play)
     {
+        await CreatureCmd.TriggerAnim(Owner.Creature, "Skill_1_Begin", 0f);
         await PowerCmd.Apply<TrainPower>(context, Owner.Creature,
             DynamicVars["Amount"].BaseValue, Owner.Creature, this);
     }

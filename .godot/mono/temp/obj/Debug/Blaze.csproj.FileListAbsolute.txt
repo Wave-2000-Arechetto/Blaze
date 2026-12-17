@@ -24,3 +24,17 @@ C:\Users\hw\Documents\GitHub\Blaze\.godot\mono\temp\bin\Debug\Blaze.dll
 C:\Users\hw\Documents\GitHub\Blaze\.godot\mono\temp\bin\Debug\Blaze.pdb
 C:\Users\hw\Documents\GitHub\Blaze\.godot\mono\temp\obj\Debug\ref\Blaze.dll
 C:\Users\hw\Documents\GitHub\Blaze\.godot\mono\temp\bin\Debug\BlazeOriginalVisuals.pck
+C:\Users\hw\Documents\GitHub\Blaze_Wave\.godot\mono\temp\bin\Debug\BlazeOriginalVisuals.pck
+C:\Users\hw\Documents\GitHub\Blaze_Wave\.godot\mono\temp\bin\Debug\Blaze.deps.json
+C:\Users\hw\Documents\GitHub\Blaze_Wave\.godot\mono\temp\bin\Debug\Blaze.dll
+C:\Users\hw\Documents\GitHub\Blaze_Wave\.godot\mono\temp\bin\Debug\Blaze.pdb
+C:\Users\hw\Documents\GitHub\Blaze_Wave\.godot\mono\temp\obj\Debug\Blaze.csproj.AssemblyReference.cache
+C:\Users\hw\Documents\GitHub\Blaze_Wave\.godot\mono\temp\obj\Debug\Blaze.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hw\Documents\GitHub\Blaze_Wave\.godot\mono\temp\obj\Debug\Blaze.AssemblyInfoInputs.cache
+C:\Users\hw\Documents\GitHub\Blaze_Wave\.godot\mono\temp\obj\Debug\Blaze.AssemblyInfo.cs
+C:\Users\hw\Documents\GitHub\Blaze_Wave\.godot\mono\temp\obj\Debug\Blaze.csproj.CoreCompileInputs.cache
+C:\Users\hw\Documents\GitHub\Blaze_Wave\.godot\mono\temp\obj\Debug\Blaze.sourcelink.json
+C:\Users\hw\Documents\GitHub\Blaze_Wave\.godot\mono\temp\obj\Debug\Blaze.dll
+C:\Users\hw\Documents\GitHub\Blaze_Wave\.godot\mono\temp\obj\Debug\refint\Blaze.dll
+C:\Users\hw\Documents\GitHub\Blaze_Wave\.godot\mono\temp\obj\Debug\Blaze.pdb
+C:\Users\hw\Documents\GitHub\Blaze_Wave\.godot\mono\temp\obj\Debug\ref\Blaze.dll

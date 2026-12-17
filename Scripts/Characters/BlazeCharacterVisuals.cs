@@ -75,6 +75,13 @@ public partial class BlazeCharacterVisuals : NCreatureVisuals
 		string path = $"res://Blaze/images/char/default/{form}{index}.tres";
 		var skeletonResource = PreloadManager.Cache.GetAsset<Resource>(path);
 		SpineBody.SetSkeletonDataRes(new MegaSkeletonDataResource(Variant.From(skeletonResource)));
-		_combatCreature.SetAnimationTrigger("Idle");
+		if (_combatCreature.Entity.GetPower<AmmunitionPower>() != null && BlazeRunState.IsCaster(player))
+		{
+			_combatCreature.SetAnimationTrigger("Skill_3_Loop");
+		}
+		else
+		{
+			_combatCreature.SetAnimationTrigger("Idle");
+		}
 	}
 }

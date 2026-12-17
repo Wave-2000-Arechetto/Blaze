@@ -36,7 +36,10 @@ public static class BlazeMechanics
     public static async Task ApplyBurnFromFireDamage(PlayerChoiceContext context, Creature target, Creature source)
     {
         await ApplyBurn(context, target, 1, source);
-        if (target.HasPower<ElementEnhancePower>()) await ApplyBurn(context, target, 1, source);
+        if (target.HasPower<ElementEnhancePower>()) 
+        {
+            await ApplyBurn(context, target, 1, source);
+        }
     }
 
     public static async Task StoreCandleCard(PlayerChoiceContext context, Player player, CardModel card)

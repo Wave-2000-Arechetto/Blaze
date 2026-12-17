@@ -19,6 +19,11 @@ using STS2RitsuLib.Scaffolding.Characters;
 using STS2RitsuLib.Interop.AutoRegistration;
 using Blaze.Scripts.Data;
 using STS2RitsuLib;
+using MegaCrit.Sts2.Core.Entities.Creatures;
+using Blaze.Scripts.Mechanics;
+using Blaze.Scripts.Powers;
+using Blaze.Scripts.Cards.Uncommon;
+using MegaCrit.Sts2.Core.Entities.Players;
 
 namespace Blaze.Scripts.Characters;
 
@@ -296,29 +301,110 @@ public class Blaze : ModCharacterTemplate<BlazeCardPool, BlazeRelicPool, BlazePo
 
 
 
+
     protected override IEnumerable<Type> StartingRelicTypes => [
         typeof(MeltPoint),
 
     ];
 
-    protected override CreatureAnimator? SetupCustomCreatureAnimator(MegaSprite controller)
+    public override CreatureAnimator GenerateAnimator(
+    MegaSprite controller,
+    Creature creature)
 {
     var idle = new AnimState("Idle", isLooping: true);
-    var cast = new AnimState("Skill_1") { NextState = idle };
-    var attack = new AnimState("Attack") { NextState = idle };
+    var skill1 = new AnimState("Skill_1");
+    var attack = new AnimState("Attack");
     var dead = new AnimState("Die");
-    var skill = new AnimState("Skill_2_Loop") { NextState = idle };
+    var skill = new AnimState("Skill_2_Loop");
     var relaxed = new AnimState("Idle", isLooping: true);
+    var hurt = new AnimState("Hit");
+
+    var skill3Loop = new AnimState(
+        "Skill_3_Loop",
+        isLooping: true);
+
+    var sawIdle = new AnimState(
+        "Skill_1_Idle",
+        isLooping: true);
+
+    var skill3Begin = new AnimState("Skill_3_Begin");
+    var skill3End = new AnimState("Skill_3_End");
+    var skill1Begin = new AnimState("Skill_1_Begin");
+    var skill1End = new AnimState("Skill_1_End");
+
+    bool IsCaster() =>
+        BlazeRunState.IsCaster(creature.Player!);
+
+    bool HasPlayedSaw(Player p) => 
+        CombatManager.Instance.History.CardPlaysFinished.Any(x => x.CardPlay.Card is LongSaw && x.CardPlay.Card.Owner == p);    
+
+    bool IsSkill3Active() =>
+        IsCaster() &&
+        creature.GetPower<AmmunitionPower>() is not null;
+
+    bool IsSawIdleActive() =>
+        !IsCaster() &&
+        HasPlayedSaw(creature.Player!);
+
+    bool IsDefaultIdleActive() =>
+        !IsSkill3Active() && !IsSawIdleActive();
+
+    AnimState GetCurrentIdleState()
+    {
+        if (IsSkill3Active())
+            return skill3Loop;
+
+        if (IsSawIdleActive())
+            return sawIdle;
+
+        return idle;
+    }
+
+    // 一次性动作结束后，根据当前形态和记录选择循环动画。
+    void AddReturnTransitions(AnimState state)
+    {
+        state.AddNextState(skill3Loop, IsSkill3Active);
+        state.AddNextState(sawIdle, IsSawIdleActive);
+        state.AddNextState(idle, IsDefaultIdleActive);
+    }
+
+    AddReturnTransitions(skill1);
+    AddReturnTransitions(attack);
+    AddReturnTransitions(skill);
+    AddReturnTransitions(hurt);
+    AddReturnTransitions(skill3Begin);
+    AddReturnTransitions(skill3End);
+    AddReturnTransitions(skill1Begin);
+    AddReturnTransitions(skill1End);
+
     relaxed.AddBranch("Idle", idle);
 
-    var animator = new CreatureAnimator(idle, controller);
-    animator.AddAnyState("Idle", idle);
+    var animator = new CreatureAnimator(
+        GetCurrentIdleState(),
+        controller);
+
+    animator.AddAnyState("Idle", skill3Loop, IsSkill3Active);
+    animator.AddAnyState("Idle", sawIdle, IsSawIdleActive);
+    animator.AddAnyState("Idle", idle, IsDefaultIdleActive);
+
     animator.AddAnyState("Dead", dead);
-    animator.AddAnyState("Hit", idle);
-    animator.AddAnyState("Attack", attack);
-    animator.AddAnyState("Cast", cast);
-    animator.AddAnyState("Skill_3", skill);
+    animator.AddAnyState("Hit", hurt);
+
+    // 只有 Skill 3 期间屏蔽普通攻击动作。
+    animator.AddAnyState("Attack", skill3Loop, IsSkill3Active);
+    animator.AddAnyState("Attack", skill1, IsSawIdleActive);
+    animator.AddAnyState("Attack", attack, () => IsDefaultIdleActive());
+
+    animator.AddAnyState("Skill_1", skill1);
+    animator.AddAnyState("Skill", skill);
+    animator.AddAnyState("Skill_3_Begin", skill3Begin);
+    animator.AddAnyState("Skill_3_End", skill3End);
+    animator.AddAnyState("Skill_3_Loop", skill3Loop);
+    animator.AddAnyState("Skill_1", sawIdle);
+    animator.AddAnyState("Skill_1_Begin", skill1Begin);
+    animator.AddAnyState("Skill_1_End", skill1End);
     animator.AddAnyState("Relaxed", relaxed);
+
     return animator;
 }
 

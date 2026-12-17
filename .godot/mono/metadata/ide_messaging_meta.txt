@@ -1,0 +1,2 @@
+﻿3070
+D:/STS2mod/尖塔2工具/megadot-4.5.1-m.8-windows-x86_64-llvm-editor-csharp/MegaDot_v4.5.1-stable_mono_win64.exe

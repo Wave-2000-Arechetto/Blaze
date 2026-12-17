@@ -1,10 +1,11 @@
 {
   "id": "Blaze",
-  "name": "顾烛煌 Blaze",
-  "author": "Codex",
-  "description": "顾烛煌，来自罗德岛的重装干员。",
+  "name": "煌",
+  "author": "Wave",
+  "description": "",
   "version": "0.1.0",
   "has_pck": true,
+  "extra_pcks": ["BlazeOriginalVisuals.pck"],
   "has_dll": true,
   "dependencies": [
     {
