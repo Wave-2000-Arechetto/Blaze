@@ -7,13 +7,22 @@ using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using STS2RitsuLib.Interop.AutoRegistration;
+using MegaCrit.Sts2.Core.HoverTips;
+using Blaze.Scripts.Enums;
 
 namespace Blaze.Scripts.Cards.Rare;
 
 [RegisterCard(typeof(BlazeCardPool))]
 public sealed class DifferentRoad : BlazeCard
 {
-    public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];
+    protected override IEnumerable<IHoverTip> AdditionalHoverTips =>
+    [
+        
+        HoverTipFactory.FromKeyword(BlazeKeywords.BringKeyword),
+    ];
+
+    
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust, BlazeKeywords.BringKeyword];
     protected override IEnumerable<DynamicVar> CanonicalVars => [new DynamicVar("Amount", 0)];
     public DifferentRoad() : base(1, CardType.Skill, CardRarity.Rare, TargetType.Self) { }
 

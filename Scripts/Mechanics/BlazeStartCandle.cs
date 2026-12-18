@@ -20,7 +20,7 @@ public static class BlazeStartCandle
     public static void MarkCandled(CardModel card)
     {
         Marked[card] = true;
-        card.AddKeyword(BlazeKeywords.CandledKeyword);
+        card.AddModKeyword(BlazeKeywords.CandledKeyword);
     }
 
     public static async Task Choose(PlayerChoiceContext context, Player player)
@@ -51,7 +51,10 @@ public static class BlazeStartCandle
 
         // 读档后关键词不一定还在，根据持久化的 Marked 恢复牌组显示。
         foreach (var deckCard in player.Deck.Cards.Where(c => Marked[c]))
-            deckCard.AddKeyword(BlazeKeywords.CandledKeyword);
+        {
+            if (!deckCard.HasModKeyword(BlazeKeywords.CandledKeyword))
+                deckCard.AddModKeyword(BlazeKeywords.CandledKeyword);
+        }
 
         // 将所有已标记牌组原卡对应的战斗副本放入燃烛台。
         var cards = combatCards
@@ -59,6 +62,8 @@ public static class BlazeStartCandle
             .ToList();
 
         foreach (var card in cards)
-            await BlazeMechanics.CandleChosenCard(context, player, card);
+        {
+            await BlazeMechanics.CandleChosenCard(context, player, card, false);
+        }
     }
 }

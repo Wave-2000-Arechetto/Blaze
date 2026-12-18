@@ -15,7 +15,7 @@ public sealed class CommonBody : BlazeCard
 {
     protected override IEnumerable<MegaCrit.Sts2.Core.HoverTips.IHoverTip> AdditionalHoverTips =>
     [
-        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<global::Blaze.Scripts.Cards.Basic.PlusTrain>(),
+        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<PlusTrain>(),
     ];
 
     [SavedProperty]

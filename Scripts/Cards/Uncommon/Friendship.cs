@@ -15,14 +15,14 @@ public sealed class Friendship : BlazeCard
 {
     protected override IEnumerable<MegaCrit.Sts2.Core.HoverTips.IHoverTip> AdditionalHoverTips =>
     [
-        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<global::Blaze.Scripts.Cards.Colorless.Ace>(),
-        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<global::Blaze.Scripts.Cards.Colorless.Logos>(),
-        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<global::Blaze.Scripts.Cards.Colorless.Mantra>(),
-        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<global::Blaze.Scripts.Cards.Colorless.Raidian>(),
-        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<global::Blaze.Scripts.Cards.Colorless.Rosmontis>(),
-        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<global::Blaze.Scripts.Cards.Colorless.Sharp>(),
-        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<global::Blaze.Scripts.Cards.Colorless.Stormeye>(),
-        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<global::Blaze.Scripts.Cards.Colorless.Touch>(),
+        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<Colorless.Ace>(),
+        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<Colorless.Logos>(),
+        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<Colorless.Mantra>(),
+        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<Colorless.Raidian>(),
+        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<Colorless.Rosmontis>(),
+        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<Colorless.Sharp>(),
+        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<Colorless.Stormeye>(),
+        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<Colorless.Touch>(),
     ];
 
     public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];

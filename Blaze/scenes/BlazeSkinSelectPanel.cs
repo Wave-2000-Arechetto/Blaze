@@ -50,7 +50,7 @@ public partial class BlazeSkinSelectPanel : Control
 	if (_rightBtn == null) { GD.PushError("[SkinPreviewPanel] 找不到 RightBtn"); return; }
 	
 
-	_skins = CasterForm ? Scripts.Characters.Blaze.CasterSkins : Scripts.Characters.Blaze.GuardSkins;
+	_skins = CasterForm ? Characters.Blaze.CasterSkins : Characters.Blaze.GuardSkins;
 	var saved = RitsuLibFramework.GetDataStore("Blaze").Get<SkinData>("skin_data");
 _currentIndex = Math.Clamp(CasterForm ? saved.CasterSkinIndex : saved.SelectedSkinIndex, 0, _skins.Count - 1);
 	if (_currentIndex < 0) _currentIndex = 0;
@@ -67,7 +67,7 @@ _currentIndex = Math.Clamp(CasterForm ? saved.CasterSkinIndex : saved.SelectedSk
 	private void ChangeSkin(int delta)
 	{
 		_currentIndex = (_currentIndex + delta + _skins.Count) % _skins.Count;
-		Scripts.Characters.Blaze.selectedSkinIndex = _currentIndex;
+        Characters.Blaze.selectedSkinIndex = _currentIndex;
 		var store = RitsuLibFramework.GetDataStore("Blaze");
 
 		// 使用内置的 Modify 闭包函数进行修改，它能确保状态的线程一致性

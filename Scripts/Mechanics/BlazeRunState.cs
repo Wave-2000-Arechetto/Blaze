@@ -20,7 +20,7 @@ public static class BlazeRunState
     public static void CaptureStance(Creature creature)
     {
         var player = creature.Player;
-        if (player?.Character is not Blaze.Scripts.Characters.Blaze) return;
+        if (player?.Character is not Characters.Blaze) return;
 
         if (creature.GetPower<CasterStancePower>() != null) SetStance(player, true);
         else if (creature.GetPower<GuardStancePower>() != null) SetStance(player, false);

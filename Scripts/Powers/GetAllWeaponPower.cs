@@ -20,7 +20,7 @@ public sealed class GetAllWeaponPower : BlazePower
         DamageResult result, ValueProp props, Creature target, CardModel? cardSource)
     {
         if (!Owner.HasPower<CasterStancePower>() && dealer == Owner && target.Side != Owner.Side &&
-            result.UnblockedDamage > 0 && props.IsPoweredAttack() && cardSource is not Blaze.Scripts.Cards.BlazeCard { DealsBurnDamage: true })
+            result.UnblockedDamage > 0 && props.IsPoweredAttack() && cardSource is not Cards.BlazeCard { DealsBurnDamage: true })
             await BlazeMechanics.ApplyBurn(context, target, 1, Owner);
     }
 

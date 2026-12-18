@@ -1,8 +1,10 @@
+using Blaze.Scripts.Enums;
 using Blaze.Scripts.Mechanics;
 using Blaze.Scripts.Pools;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Saves.Runs;
 using MegaCrit.Sts2.Core.ValueProps;
@@ -25,6 +27,12 @@ public sealed class DontForget : BlazeCard
             DynamicVars.Damage.BaseValue = 8 + (IsUpgraded ? 2 : 0) + value;
         }
     }
+
+    protected override IEnumerable<IHoverTip> AdditionalHoverTips =>
+    [
+        HoverTipFactory.FromKeyword(BlazeKeywords.CandleKeyword),
+        
+    ];
     protected override IEnumerable<DynamicVar> CanonicalVars =>
         [new DamageVar(8, ValueProp.Move), new DynamicVar("Amount", 3)];
     public DontForget() : base(1, CardType.Attack, CardRarity.Uncommon, TargetType.AnyEnemy) { }

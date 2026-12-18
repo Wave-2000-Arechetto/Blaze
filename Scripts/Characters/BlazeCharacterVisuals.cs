@@ -27,7 +27,7 @@ public partial class BlazeCharacterVisuals : NCreatureVisuals
 
 	public override void _ExitTree()
 	{
-		if (_combatCreature != null && GodotObject.IsInstanceValid(_combatCreature))
+		if (_combatCreature != null && IsInstanceValid(_combatCreature))
 		{
 			_combatCreature.Entity.PowerApplied -= OnStanceChanged;
 			_combatCreature.Entity.PowerRemoved -= OnStanceChanged;
@@ -35,7 +35,7 @@ public partial class BlazeCharacterVisuals : NCreatureVisuals
 		base._ExitTree();
 	}
 
-	private void OnStanceChanged(MegaCrit.Sts2.Core.Models.PowerModel _) 
+	private void OnStanceChanged(PowerModel _) 
 	{
 		if (_combatCreature?.Entity.Player != null)
 		{

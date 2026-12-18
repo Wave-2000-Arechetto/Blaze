@@ -22,7 +22,7 @@ public sealed class PowerStrike : BlazeCard
     {
         if (Owner.Creature.GetPower<GuardStancePower>() != null)
         {
-            await DamageCmd.Attack(DynamicVars.Damage.BaseValue).FromCard(this, p).TargetingAllOpponents(base.CombatState).Execute(c);
+            await DamageCmd.Attack(DynamicVars.Damage.BaseValue).FromCard(this, p).TargetingAllOpponents(CombatState).Execute(c);
         }
         else
         {

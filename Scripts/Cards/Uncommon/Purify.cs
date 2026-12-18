@@ -11,10 +11,13 @@ namespace Blaze.Scripts.Cards.Uncommon;
 [RegisterCard(typeof(BlazeCardPool))]
 public sealed class Purify : BlazeCard
 {
-    public override IEnumerable<CardKeyword> CanonicalKeywords => IsUpgraded ? [CardKeyword.Innate] : [];
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Innate];
     protected override IEnumerable<DynamicVar> CanonicalVars => [new CardsVar(2)];
     public Purify() : base(1, CardType.Power, CardRarity.Uncommon, TargetType.Self) { }
     protected override async Task OnPlay(PlayerChoiceContext context, CardPlay play) =>
         await PowerCmd.Apply<PurifyPower>(context, Owner.Creature, DynamicVars.Cards.IntValue, Owner.Creature, this);
-    protected override void OnUpgrade() { }
+    protected override void OnUpgrade()
+    {
+        AddKeyword(CardKeyword.Innate);
+    }
 }

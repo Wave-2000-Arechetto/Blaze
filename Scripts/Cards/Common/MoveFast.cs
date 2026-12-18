@@ -12,6 +12,8 @@ namespace Blaze.Scripts.Cards.Common;
 public sealed class MoveFast : BlazeCard
 {
     public override bool GainsBlock => true;
+
+    
     protected override IEnumerable<DynamicVar> CanonicalVars => [new BlockVar(6, ValueProp.Move)];
     public MoveFast() : base(1, CardType.Skill, CardRarity.Common, TargetType.Self) { }
     protected override async Task OnPlay(PlayerChoiceContext c, CardPlay p) { await CreatureCmd.GainBlock(Owner.Creature,DynamicVars.Block,p); await BlazeMechanics.CandleOneFromHand(c,Owner,this); }

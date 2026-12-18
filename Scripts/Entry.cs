@@ -11,6 +11,9 @@ using MegaCrit.Sts2.Core.Modding;
 using STS2RitsuLib;
 using STS2RitsuLib.Interop;
 using STS2RitsuLib.Interop.AutoRegistration;
+using STS2RitsuLib.Combat.Rewards;
+using MegaCrit.Sts2.Core.Rewards;
+using MyMod.Scripts.Rewards;
 
 namespace Blaze.Scripts;
 
@@ -18,6 +21,8 @@ namespace Blaze.Scripts;
 public static class Entry
 {
     private static Harmony? _harmony;
+
+    public static RewardType CandleRewardType { get; private set; }
     public static void Init()
     {
         var assembly = Assembly.GetExecutingAssembly();
@@ -28,10 +33,18 @@ public static class Entry
             .Apply();
         using (RitsuLibFramework.BeginModDataRegistration("Blaze"))
         {
-            RitsuLibFramework.GetDataStore("Blaze").Register<SkinData>(
+            RitsuLibFramework.GetDataStore("Blaze").Register(
                 key: "skin_data", fileName: "blaze_skin_data.json", scope: SaveScope.Global,
                 defaultFactory: () => new SkinData(), autoCreateIfMissing: true);
         }
+
+        CandleRewardType = ModRewardRegistry.For("Blaze")
+            .RegisterOwned(
+                // 奖励ID，最终生成 MYMOD_REWARD_TOKEN
+                "candle",
+                // 工厂函数，读档时保存的奖励重建为运行时对象
+                (save, player, json) => new CandleACardReward(player))
+            .RewardType;
         _harmony = new Harmony("sts2.wave.Blaze");
 		_harmony.PatchAll();
         Log.Debug("Blaze mod initialized.");

@@ -17,7 +17,7 @@ public sealed class DeathBattle : BlazeCard
 {
     protected override IEnumerable<MegaCrit.Sts2.Core.HoverTips.IHoverTip> AdditionalHoverTips =>
     [
-        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<global::Blaze.Scripts.Cards.Curse.CurseFroze>(),
+        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<CurseFroze>(),
     ];
 
     public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];

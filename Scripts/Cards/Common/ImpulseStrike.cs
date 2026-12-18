@@ -12,7 +12,7 @@ public sealed class ImpulseStrike : BlazeCard
 {
     protected override IEnumerable<MegaCrit.Sts2.Core.HoverTips.IHoverTip> AdditionalHoverTips =>
     [
-        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<global::Blaze.Scripts.Cards.Curse.CurseImpulse>(),
+        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<Curse.CurseImpulse>(),
     ];
 
     protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(14, ValueProp.Move)];

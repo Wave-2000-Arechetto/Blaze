@@ -71,7 +71,7 @@ public partial class BlazeCandlePileScreen : Control, ICapstoneScreen
         _empty.AddThemeFontSizeOverride("font_size", 28);
         _content.AddChild(_empty);
         _back = PreloadManager.Cache.GetScene("res://scenes/ui/back_button.tscn").Instantiate<NBackButton>();
-        _back.Connect(NButton.SignalName.Released, Callable.From<NButton>(_ => NCapstoneContainer.Instance?.Close()));
+        _back.Connect(NClickableControl.SignalName.Released, Callable.From<NButton>(_ => NCapstoneContainer.Instance?.Close()));
         AddChild(_back);
         _back.Enable();
         _scroll.Resized += LayoutCards;
@@ -154,6 +154,6 @@ public partial class BlazeCandlePileScreen : Control, ICapstoneScreen
     public override void _ExitTree()
     {
         _state.Changed -= QueueRefresh;
-        if (GodotObject.IsInstanceValid(_inspect)) _inspect!.VisibilityChanged -= OnInspectVisibilityChanged;
+        if (IsInstanceValid(_inspect)) _inspect!.VisibilityChanged -= OnInspectVisibilityChanged;
     }
 }

@@ -1,9 +1,11 @@
 using Blaze.Scripts.Cards;
+using Blaze.Scripts.Enums;
 using Blaze.Scripts.Mechanics;
 using Blaze.Scripts.Pools;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Models.CardPools;
 using MegaCrit.Sts2.Core.ValueProps;
 using STS2RitsuLib.Interop.AutoRegistration;
@@ -13,10 +15,14 @@ namespace Blaze.Scripts.Cards.Basic;
 [RegisterCard(typeof(BlazeCardPool))]
 public sealed class ToCandle : BlazeCard
 {
-    protected override IEnumerable<MegaCrit.Sts2.Core.HoverTips.IHoverTip> AdditionalHoverTips =>
+    protected override IEnumerable<IHoverTip> AdditionalHoverTips =>
     [
-        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<global::Blaze.Scripts.Cards.Basic.BringCandle>(IsUpgraded),
+        HoverTipFactory.FromCard<BringCandle>(IsUpgraded),
+        HoverTipFactory.FromKeyword(BlazeKeywords.CandleKeyword),
+        HoverTipFactory.FromKeyword(BlazeKeywords.BringKeyword),
     ];
+
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [BlazeKeywords.CandleKeyword];
 
     public ToCandle() : base(0, CardType.Skill, CardRarity.Basic, TargetType.Self) { }
 

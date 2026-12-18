@@ -8,15 +8,18 @@ using MegaCrit.Sts2.Core.ValueProps;
 using STS2RitsuLib.Interop.AutoRegistration;
 using Blaze.Scripts.Cards.Basic;
 using Blaze.Scripts.Mechanics;
+using MegaCrit.Sts2.Core.HoverTips;
+using Blaze.Scripts.Enums;
 
 namespace Blaze.Scripts.Cards.Common;
 
 [RegisterCard(typeof(BlazeCardPool))]
 public sealed class HeatDefend : BlazeCard
 {
-    protected override IEnumerable<MegaCrit.Sts2.Core.HoverTips.IHoverTip> AdditionalHoverTips =>
+    protected override IEnumerable<IHoverTip> AdditionalHoverTips =>
     [
-        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<global::Blaze.Scripts.Cards.Basic.DefendBlaze>(),
+        HoverTipFactory.FromCard<DefendBlaze>(),
+        HoverTipFactory.FromKeyword(BlazeKeywords.CandleKeyword)
     ];
 
     public override bool GainsBlock => true;

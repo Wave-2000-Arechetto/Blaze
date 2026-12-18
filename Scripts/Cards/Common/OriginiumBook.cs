@@ -12,7 +12,7 @@ public sealed class OriginiumBook : BlazeCard
 {
     protected override IEnumerable<MegaCrit.Sts2.Core.HoverTips.IHoverTip> AdditionalHoverTips =>
     [
-        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<global::Blaze.Scripts.Cards.Basic.StrikeBlaze>(),
+        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<StrikeBlaze>(),
     ];
 
     protected override IEnumerable<DynamicVar> CanonicalVars => [new CardsVar(3)];

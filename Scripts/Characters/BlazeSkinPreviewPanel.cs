@@ -37,7 +37,7 @@ public partial class BlazeSkinPreviewPanel : Control
 
     private void ChangeSkin(int delta)
     {
-        var skins = CasterForm ? global::Blaze.Scripts.Characters.Blaze.CasterSkins : global::Blaze.Scripts.Characters.Blaze.GuardSkins;
+        var skins = CasterForm ? Characters.Blaze.CasterSkins : Characters.Blaze.GuardSkins;
         _currentIndex = (_currentIndex + delta + skins.Count) % skins.Count;
         var store = RitsuLibFramework.GetDataStore("Blaze");
         store.Modify<SkinData>("skin_data", value =>
@@ -54,7 +54,7 @@ public partial class BlazeSkinPreviewPanel : Control
 
     private void Refresh()
     {
-        var skins = CasterForm ? global::Blaze.Scripts.Characters.Blaze.CasterSkins : global::Blaze.Scripts.Characters.Blaze.GuardSkins;
+        var skins = CasterForm ? Characters.Blaze.CasterSkins : Characters.Blaze.GuardSkins;
         _skinName.Text = skins[_currentIndex].Name;
         for (var i = 0; i < _models.Count; i++)
         {

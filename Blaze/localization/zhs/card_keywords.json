@@ -1,10 +1,20 @@
 {
+  "BLAZE_KEYWORD_CANDLE.title": "燃烛",
+  "BLAZE_KEYWORD_CANDLE.description": "使不具有[gold]秉烛[/gold]的牌[gold]消耗[/gold]，并将其复制放入[gold]燃烛台[/gold]。",
+
+  "BLAZE_KEYWORD_BRING.title": "秉烛",
+  "BLAZE_KEYWORD_BRING.description": "从[gold]燃烛台[/gold]中随机获得指定数量的牌的[gold]复制[/gold]。\n这些牌耗能-1且使用后[gold]消耗[/gold]。",
+
+  "BLAZE_KEYWORD_BRING_OUT.title": "燃尽",
+  "BLAZE_KEYWORD_BRING_OUT.description": "将指定的牌[gold]秉烛[/gold]，并从[gold]燃烛台[/gold]中移除此牌。",
+
   "BLAZE_KEYWORD_CANDLED.title": "已燃烛",
   "BLAZE_KEYWORD_CANDLED.description": "此牌已被[gold]燃烛[/gold]。\n如果已被[gold]燃烛[/gold]的牌在牌组中，这些牌会在战斗开始时被[gold]燃烛[/gold]。",
 
   "BLAZE_KEYWORD_CHANGE_STANCE.title": "切换姿态",
   "BLAZE_KEYWORD_CHANGE_STANCE.description": "在[gold]近卫[/gold]和[gold]术师[/gold]之间切换。",
-  
+
+
   "BLAZE_KEYWORD_ELITE_OPERATOR.title": "精英干员牌",
   "BLAZE_KEYWORD_ELITE_OPERATOR.description": "由煌的卡牌效果生成的精英干员牌。"
 }

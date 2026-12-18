@@ -29,7 +29,7 @@ public sealed class GuardStancePower : BlazePower
             await BlazeMechanics.BringCandledCards(choiceContext, Owner.Player, 1);
     }
 
-    public override async Task<Task> AfterDamageReceived(PlayerChoiceContext choiceContext, Creature target, DamageResult result, ValueProp props, Creature? dealer, MegaCrit.Sts2.Core.Models.CardModel? cardSource)
+    public override async Task<Task> AfterDamageReceived(PlayerChoiceContext choiceContext, Creature target, DamageResult result, ValueProp props, Creature? dealer, CardModel? cardSource)
     {
         if (target == Owner && props.IsPoweredAttack() && dealer != null && dealer.Side != Owner.Side)
         {

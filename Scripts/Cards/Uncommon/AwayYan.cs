@@ -1,11 +1,13 @@
 using Blaze.Scripts.Cards;
 using Blaze.Scripts.Cards.Basic;
 using Blaze.Scripts.Cards.Curse;
+using Blaze.Scripts.Enums;
 using Blaze.Scripts.Mechanics;
 using Blaze.Scripts.Pools;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.ValueProps;
 using STS2RitsuLib.Interop.AutoRegistration;
@@ -17,9 +19,12 @@ public sealed class AwayYan : BlazeCard
 {
     protected override IEnumerable<MegaCrit.Sts2.Core.HoverTips.IHoverTip> AdditionalHoverTips =>
     [
-        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<global::Blaze.Scripts.Cards.Curse.CurseAway>(),
-        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<global::Blaze.Scripts.Cards.Basic.ReturnYan>(),
+        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<CurseAway>(),
+        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<ReturnYan>(),
+        HoverTipFactory.FromKeyword(BlazeKeywords.CandleKeyword),
     ];
+
+    
 
     public override bool GainsBlock => true;
     public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];

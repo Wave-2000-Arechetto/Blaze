@@ -1,9 +1,11 @@
 using Blaze.Scripts.Cards;
 using Blaze.Scripts.Cards.Basic;
+using Blaze.Scripts.Enums;
 using Blaze.Scripts.Pools;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
 using STS2RitsuLib.Interop.AutoRegistration;
@@ -11,10 +13,13 @@ namespace Blaze.Scripts.Cards.Common;
 [RegisterCard(typeof(BlazeCardPool))]
 public sealed class QuickAttack : BlazeCard
 {
-    protected override IEnumerable<MegaCrit.Sts2.Core.HoverTips.IHoverTip> AdditionalHoverTips =>
+    protected override IEnumerable<IHoverTip> AdditionalHoverTips =>
     [
-        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<global::Blaze.Scripts.Cards.Basic.StrikeBlaze>(IsUpgraded),
+        HoverTipFactory.FromCard<StrikeBlaze>(IsUpgraded),    
+        HoverTipFactory.FromKeyword(BlazeKeywords.CandleKeyword)
     ];
+
+    
 
     protected override IEnumerable<DynamicVar> CanonicalVars => [new CardsVar(2), new DynamicVar("Strikes",3)];
     public QuickAttack() : base(1, CardType.Skill, CardRarity.Common, TargetType.Self) { }

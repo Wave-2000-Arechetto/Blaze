@@ -38,7 +38,7 @@ public static class BlazeCombatLifecyclePatch
         await original;
         foreach (var player in combatState.Players)
         {
-            if (player.Character is not global::Blaze.Scripts.Characters.Blaze) continue;
+            if (player.Character is not Characters.Blaze) continue;
             var context = new ThrowingPlayerChoiceContext();
             var caster = BlazeRunState.IsCaster(player);
             if (caster)

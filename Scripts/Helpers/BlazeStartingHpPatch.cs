@@ -18,7 +18,7 @@ public static class BlazeStartingHpPatch
     [HarmonyPostfix]
     public static void SetStartingHp(Player __result)
     {
-        if (__result.Character is global::Blaze.Scripts.Characters.Blaze)
+        if (__result.Character is Characters.Blaze)
             __result.Creature.SetCurrentHpInternal(65);
     }
 }
@@ -34,7 +34,7 @@ public static class BlazeNeowStartingHpPatch
     public static void Begin(AncientEventModel __instance, bool isPreFinished)
     {
         if (!isPreFinished && __instance is MegaCrit.Sts2.Core.Models.Events.Neow
-            && __instance.Owner.Character is global::Blaze.Scripts.Characters.Blaze)
+            && __instance.Owner.Character is Characters.Blaze)
             Initializing.GetValue(__instance.Owner.Creature, _ => new object());
     }
 
@@ -71,7 +71,7 @@ public static class BlazeStartingHpPreviewPatch
     public static void ShowStartingHp(NCharacterSelectScreen __instance, NCharacterSelectButton charSelectButton)
     {
         if (charSelectButton.IsLocked || charSelectButton.IsRandom
-            || charSelectButton.Character is not global::Blaze.Scripts.Characters.Blaze) return;
+            || charSelectButton.Character is not Characters.Blaze) return;
         __instance.GetNode("InfoPanel/VBoxContainer/HpGoldSpacer/HpGold/Hp/Label")
             .Set("text", "65/80");
     }

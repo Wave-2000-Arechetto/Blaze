@@ -42,6 +42,8 @@ public static class BlazeMechanics
         }
     }
 
+    public static bool ShouldCandle(CardModel card) => !card.Keywords.Contains(BlazeKeywords.CandledKeyword) && !card.Keywords.Contains(BlazeKeywords.BringKeyword);
+
     public static async Task StoreCandleCard(PlayerChoiceContext context, Player player, CardModel card)
     {
         var state = BlazeRunState.For(player.Creature);
@@ -62,7 +64,7 @@ public static class BlazeMechanics
             context,
             player,
             new CardSelectorPrefs(CardSelectorPrefs.DiscardSelectionPrompt, 1),
-            null,
+            c => ShouldCandle(c),
             source);
         var card = selected.FirstOrDefault();
         if (card == null)
@@ -73,17 +75,23 @@ public static class BlazeMechanics
         CardCmd.ApplyKeyword(card, BlazeKeywords.CandledKeyword);
         await CardCmd.Exhaust(context, card);
         await StoreCandleCard(context, player, card);
+        CardCmd.Preview(card);
     }
 
-    public static async Task CandleChosenCard(PlayerChoiceContext context, Player player, CardModel card)
+    public static async Task CandleChosenCard(PlayerChoiceContext context, Player player, CardModel card, bool preview)
     {
-        if (!card.Keywords.Contains(BlazeKeywords.CandledKeyword))
+        if (!ShouldCandle(card))
+        {
+            return;
+        }
+        if (!card.Keywords.Contains(BlazeKeywords.CandleKeyword))
         {
             CardCmd.ApplyKeyword(card, BlazeKeywords.CandledKeyword);
-            await CardCmd.Exhaust(context, card);
-            await StoreCandleCard(context, player, card);
         }
-        
+        await CardCmd.Exhaust(context, card);
+        await StoreCandleCard(context, player, card);
+        if (preview)
+            CardCmd.Preview(card);
     }
 
     public static async Task ChooseAndCandleCard(PlayerChoiceContext context, Player player, IReadOnlyList<CardModel> cards, CardModel source)
@@ -92,8 +100,13 @@ public static class BlazeMechanics
             return;
 
         var selected = await CardSelectCmd.FromChooseACardScreen(context, cards, player, canSkip: true);
-        if (selected != null)
-            await CandleChosenCard(context, player, selected);
+        if (selected != null && ShouldCandle(selected))
+        {
+            await CandleChosenCard(context, player, selected, true);
+            
+        }
+            
+
     }
 
     public static async Task CandleRandomHandCard(PlayerChoiceContext context, Player player, CardModel source)
@@ -104,8 +117,10 @@ public static class BlazeMechanics
         var selected = await CardSelectCmd.FromHand(context, player,
             new CardSelectorPrefs(CardSelectorPrefs.ExhaustSelectionPrompt, 1), c => c != source, source);
         var card = selected.FirstOrDefault();
-        if (card != null)
-            await CandleChosenCard(context, player, card);
+        if (card != null && ShouldCandle(card))
+        {
+            await CandleChosenCard(context, player, card, true);
+        }
     }
 
     public static async Task CandleCardFromDrawPile(PlayerChoiceContext context, Player player, CardModel source)
@@ -117,8 +132,11 @@ public static class BlazeMechanics
         var selected = await CardSelectCmd.FromSimpleGrid(context, pile.Cards.ToList(), player,
             new CardSelectorPrefs(CardSelectorPrefs.ExhaustSelectionPrompt, 1));
         var card = selected.FirstOrDefault();
-        if (card != null)
-            await CandleChosenCard(context, player, card);
+        if (card != null && ShouldCandle(card))
+        {
+            await CandleChosenCard(context, player, card, true);
+            
+        }
     }
 
     public static async Task BringAndDraw(PlayerChoiceContext context, Player player, int amount)
@@ -182,8 +200,13 @@ public static class BlazeMechanics
     public static async Task CandleCurrentHand(PlayerChoiceContext context, Player player, CardModel source)
     {
         var cards = PileType.Hand.GetPile(player).Cards.Where(c => c != source).ToList();
-        foreach (var card in cards)
-            await CandleChosenCard(context, player, card);
+        foreach (var card in cards.Where(c => ShouldCandle(c)))
+        {
+            if (ShouldCandle(card))
+            {
+                await CandleChosenCard(context, player, card, true);
+            }
+        }
     }
 
     public static async Task ExhaustAllHandAndBring(PlayerChoiceContext context, Player player, int amount)

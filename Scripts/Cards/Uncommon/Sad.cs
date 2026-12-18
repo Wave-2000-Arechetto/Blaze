@@ -17,7 +17,7 @@ public sealed class Sad : BlazeCard
 {
     protected override IEnumerable<MegaCrit.Sts2.Core.HoverTips.IHoverTip> AdditionalHoverTips =>
     [
-        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<global::Blaze.Scripts.Cards.Curse.CurseRepression>(),
+        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<CurseRepression>(),
     ];
 
     public override bool GainsBlock => true;

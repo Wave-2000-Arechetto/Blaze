@@ -36,7 +36,7 @@ public sealed class CasterStancePower : BlazePower
 
     public override async Task AfterDamageGiven(PlayerChoiceContext choiceContext, Creature? dealer, DamageResult result, ValueProp props, Creature target, CardModel? cardSource)
     {
-        if (dealer == Owner && target.Side != Owner.Side && result.UnblockedDamage > 0 && props.IsPoweredAttack() && cardSource is not Blaze.Scripts.Cards.BlazeCard { DealsBurnDamage: true })
+        if (dealer == Owner && target.Side != Owner.Side && result.UnblockedDamage > 0 && props.IsPoweredAttack() && cardSource is not Cards.BlazeCard { DealsBurnDamage: true })
         {
             await BlazeMechanics.ApplyBurn(choiceContext, target, 1, Owner);
         }

@@ -32,6 +32,6 @@ public sealed class ChangeTacticsPower : BlazePower
             return;
 
         var card = candidates[Owner.Player.RunState.Rng.CombatCardSelection.NextInt(candidates.Count)];
-        await MegaCrit.Sts2.Core.Commands.CardPileCmd.Add(card, PileType.Hand, CardPilePosition.Bottom, this);
+        await CardPileCmd.Add(card, PileType.Hand, CardPilePosition.Bottom, this);
     }
 }

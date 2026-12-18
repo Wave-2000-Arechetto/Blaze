@@ -85,5 +85,5 @@ public static class BlazeActor
 
     private static bool IsAlternate(Node p) =>
         p.Get("profile_path").AsString().StartsWith("res://BlazeOriginalVisuals/profiles/char_1040_blaze2_",
-            System.StringComparison.Ordinal);
+            StringComparison.Ordinal);
 }

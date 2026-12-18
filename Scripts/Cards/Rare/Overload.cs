@@ -16,7 +16,7 @@ public sealed class Overload : BlazeCard
 {
     protected override IEnumerable<MegaCrit.Sts2.Core.HoverTips.IHoverTip> AdditionalHoverTips =>
     [
-        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<global::Blaze.Scripts.Cards.Curse.CurseOriginium>(),
+        MegaCrit.Sts2.Core.HoverTips.HoverTipFactory.FromCard<CurseOriginium>(),
     ];
 
     protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(20, ValueProp.Move)];

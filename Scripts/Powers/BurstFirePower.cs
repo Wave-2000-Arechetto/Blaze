@@ -24,7 +24,7 @@ public sealed class BurstFirePower : BlazePower
         {
             if (player.Creature.Side != Owner.Side)
             {
-                foreach (var relic in player.Relics.OfType<global::Blaze.Scripts.Relics.MeltPoint>())
+                foreach (var relic in player.Relics.OfType<Relics.MeltPoint>())
                     await relic.HealOnTrigger();
             }
             var fireCloud = player.Creature.GetPower<FireCloudPower>();
@@ -39,7 +39,7 @@ public sealed class BurstFirePower : BlazePower
         return target == Owner && props.IsPoweredAttack() ? 1m : 0m;
     }
 
-    public override async Task AfterSideTurnEnd(MegaCrit.Sts2.Core.GameActions.Multiplayer.PlayerChoiceContext choiceContext, MegaCrit.Sts2.Core.Combat.CombatSide side, IEnumerable<Creature> participants)
+    public override async Task AfterSideTurnEnd(PlayerChoiceContext choiceContext, CombatSide side, IEnumerable<Creature> participants)
     {
         if (side == CombatSide.Enemy)
         {

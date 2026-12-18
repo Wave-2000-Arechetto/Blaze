@@ -28,7 +28,7 @@ public sealed class ReturnPower : BlazePower
             if (cards.Count == 0)
                 break;
             var card = cards[Owner.Player.RunState.Rng.CombatCardSelection.NextInt(cards.Count)];
-            await BlazeMechanics.CandleChosenCard(context, Owner.Player, card);
+            await BlazeMechanics.CandleChosenCard(context, Owner.Player, card, true);
         }
     }
 }

@@ -23,6 +23,6 @@ public sealed class DrunkPower : BlazePower
         if (count == 0) return;
         var selected = await CardSelectCmd.FromHand(context, player,
             new CardSelectorPrefs(CardSelectorPrefs.ExhaustSelectionPrompt, 0, count), null, null);
-        foreach (var card in selected.ToList()) await BlazeMechanics.CandleChosenCard(context, player, card);
+        foreach (var card in selected.ToList()) await BlazeMechanics.CandleChosenCard(context, player, card, true);
     }
 }
