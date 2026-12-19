@@ -21,18 +21,127 @@
           }
         }
       },
-      "GodotSharpEditor/4.5.1": {
+      "Krafs.Publicizer/2.3.2": {
+        "type": "package",
+        "contentFiles": {
+          "contentfiles/cs/any/Publicizer/IgnoresAccessChecksToAttribute.cs": {
+            "buildAction": "Compile",
+            "codeLanguage": "cs",
+            "copyToOutput": false
+          }
+        },
+        "build": {
+          "build/Krafs.Publicizer.props": {},
+          "build/Krafs.Publicizer.targets": {}
+        }
+      },
+      "STS2.RitsuLib/0.6.23": {
         "type": "package",
         "dependencies": {
           "GodotSharp": "4.5.1"
         },
         "compile": {
-          "lib/net8.0/GodotSharpEditor.dll": {
+          "lib/net9.0/STS2-RitsuLib.Runtime.dll": {
+            "related": ".pdb;.xml"
+          },
+          "lib/net9.0/STS2-RitsuLib.Settings.dll": {
+            "related": ".pdb;.xml"
+          },
+          "lib/net9.0/STS2-RitsuLib.Shared.dll": {
+            "related": ".pdb;.xml"
+          },
+          "lib/net9.0/STS2-RitsuLib.Ui.dll": {
+            "related": ".pdb;.xml"
+          },
+          "lib/net9.0/STS2-RitsuLib.dll": {
+            "related": ".Runtime.pdb;.Runtime.xml;.runtimeconfig.json;.Settings.pdb;.Settings.xml;.Shared.pdb;.Shared.xml;.Ui.pdb;.Ui.xml;.xml"
+          }
+        },
+        "runtime": {
+          "lib/net9.0/STS2-RitsuLib.Runtime.dll": {
+            "related": ".pdb;.xml"
+          },
+          "lib/net9.0/STS2-RitsuLib.Settings.dll": {
+            "related": ".pdb;.xml"
+          },
+          "lib/net9.0/STS2-RitsuLib.Shared.dll": {
+            "related": ".pdb;.xml"
+          },
+          "lib/net9.0/STS2-RitsuLib.Ui.dll": {
+            "related": ".pdb;.xml"
+          },
+          "lib/net9.0/STS2-RitsuLib.dll": {
+            "related": ".Runtime.pdb;.Runtime.xml;.runtimeconfig.json;.Settings.pdb;.Settings.xml;.Shared.pdb;.Shared.xml;.Ui.pdb;.Ui.xml;.xml"
+          }
+        },
+        "contentFiles": {
+          "contentFiles/any/any/RitsuLib.References.props": {
+            "buildAction": "None",
+            "codeLanguage": "any",
+            "copyToOutput": false
+          },
+          "contentFiles/any/any/assets.rpak": {
+            "buildAction": "None",
+            "codeLanguage": "any",
+            "copyToOutput": false
+          },
+          "contentFiles/any/any/compat-target.txt": {
+            "buildAction": "None",
+            "codeLanguage": "any",
+            "copyToOutput": false
+          },
+          "contentFiles/any/any/loader/STS2-RitsuLib.dll": {
+            "buildAction": "None",
+            "codeLanguage": "any",
+            "copyToOutput": false
+          },
+          "contentFiles/any/any/mod_manifest.json": {
+            "buildAction": "None",
+            "codeLanguage": "any",
+            "copyToOutput": false
+          },
+          "contentFiles/any/any/ritsulib-variants.manifest": {
+            "buildAction": "None",
+            "codeLanguage": "any",
+            "copyToOutput": false
+          },
+          "contentFiles/any/any/viewer/assets/index.css": {
+            "buildAction": "None",
+            "codeLanguage": "any",
+            "copyToOutput": false
+          },
+          "contentFiles/any/any/viewer/assets/index.js": {
+            "buildAction": "None",
+            "codeLanguage": "any",
+            "copyToOutput": false
+          },
+          "contentFiles/any/any/viewer/index.html": {
+            "buildAction": "None",
+            "codeLanguage": "any",
+            "copyToOutput": false
+          }
+        },
+        "build": {
+          "buildTransitive/STS2.RitsuLib.targets": {}
+        }
+      }
+    },
+    "net9.0/win-x64": {
+      "Godot.SourceGenerators/4.5.1": {
+        "type": "package",
+        "build": {
+          "build/Godot.SourceGenerators.props": {}
+        }
+      },
+      "GodotSharp/4.5.1": {
+        "type": "package",
+        "compile": {
+          "lib/net8.0/GodotSharp.dll": {
             "related": ".xml"
           }
         },
         "runtime": {
-          "lib/net8.0/GodotSharpEditor.dll": {
+          "lib/net8.0/GodotSharp.dll": {
             "related": ".xml"
           }
         }
@@ -170,19 +279,6 @@
         "lib/net8.0/GodotSharp.xml"
       ]
     },
-    "GodotSharpEditor/4.5.1": {
-      "sha512": "8CM49047b0Us3qPJo6L7kdldreOvR7JCoXlKoSHzpA0TQP6+Qnoxz/26GZ1ONg2wW4vV9uzor0AHXSGUFP9XSw==",
-      "type": "package",
-      "path": "godotsharpeditor/4.5.1",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "godotsharpeditor.4.5.1.nupkg.sha512",
-        "godotsharpeditor.nuspec",
-        "lib/net8.0/GodotSharpEditor.dll",
-        "lib/net8.0/GodotSharpEditor.xml"
-      ]
-    },
     "Krafs.Publicizer/2.3.2": {
       "sha512": "SPk1Bv/k8yX3L0PLNSxeYg+tLB3o9Iyd9wEBb9tFEYHqMu+/x9N8kjEbwW55B7RGEu+cm7ly/7hwRmCnVCjgVw==",
       "type": "package",
@@ -244,7 +340,6 @@
     "net9.0": [
       "Godot.SourceGenerators >= 4.5.1",
       "GodotSharp >= 4.5.1",
-      "GodotSharpEditor >= 4.5.1",
       "Krafs.Publicizer >= *",
       "STS2.RitsuLib >= 0.6.23"
     ]
@@ -304,11 +399,6 @@
             "version": "[4.5.1, )",
             "autoReferenced": true
           },
-          "GodotSharpEditor": {
-            "target": "Package",
-            "version": "[4.5.1, )",
-            "autoReferenced": true
-          },
           "Krafs.Publicizer": {
             "suppressParent": "All",
             "target": "Package",
@@ -336,11 +426,23 @@
             "version": "[9.0.23, 9.0.23]"
           },
           {
+            "name": "Microsoft.AspNetCore.App.Runtime.win-x64",
+            "version": "[9.0.23, 9.0.23]"
+          },
+          {
             "name": "Microsoft.NETCore.App.Ref",
             "version": "[9.0.23, 9.0.23]"
           },
           {
+            "name": "Microsoft.NETCore.App.Runtime.win-x64",
+            "version": "[9.0.23, 9.0.23]"
+          },
+          {
             "name": "Microsoft.WindowsDesktop.App.Ref",
+            "version": "[9.0.23, 9.0.23]"
+          },
+          {
+            "name": "Microsoft.WindowsDesktop.App.Runtime.win-x64",
             "version": "[9.0.23, 9.0.23]"
           }
         ],
@@ -350,6 +452,11 @@
           }
         },
         "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.404/PortableRuntimeIdentifierGraph.json"
+      }
+    },
+    "runtimes": {
+      "win-x64": {
+        "#import": []
       }
     }
   }

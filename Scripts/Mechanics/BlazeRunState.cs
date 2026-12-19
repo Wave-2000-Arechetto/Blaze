@@ -22,8 +22,10 @@ public static class BlazeRunState
         var player = creature.Player;
         if (player?.Character is not Characters.Blaze) return;
 
-        if (creature.GetPower<CasterStancePower>() != null) SetStance(player, true);
-        else if (creature.GetPower<GuardStancePower>() != null) SetStance(player, false);
+        if (creature.GetPower<CasterUpgradePower>() != null || creature.GetPower<CasterStancePower>() != null)
+            SetStance(player, true);
+        else if (creature.GetPower<GuardUpgradePower>() != null || creature.GetPower<GuardStancePower>() != null)
+            SetStance(player, false);
     }
 
     private sealed class StanceState

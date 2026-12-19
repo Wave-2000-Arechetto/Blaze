@@ -13,18 +13,19 @@ public sealed class StanceUpgradePower : BlazePower
 {
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Single;
+
     public override async Task AfterApplied(Creature? applier, CardModel? cardSource)
     {
         var context = new ThrowingPlayerChoiceContext();
-        if (Owner.GetPower<GuardStancePower>() is { } guard)
+        if ((Owner.GetPower<GuardUpgradePower>() as GuardStancePower ?? Owner.GetPower<GuardStancePower>()) is { } guard && guard is not GuardUpgradePower)
         {
             await PowerCmd.Remove(guard);
-            await PowerCmd.Apply<GuardStancePower>(context, Owner, 1, Owner, cardSource);
+            await PowerCmd.Apply<GuardUpgradePower>(context, Owner, 1, Owner, cardSource);
         }
-        else if (Owner.GetPower<CasterStancePower>() is { } caster)
+        else if ((Owner.GetPower<CasterUpgradePower>() as CasterStancePower ?? Owner.GetPower<CasterStancePower>()) is { } caster && caster is not CasterUpgradePower)
         {
             await PowerCmd.Remove(caster);
-            await PowerCmd.Apply<CasterStancePower>(context, Owner, 1, Owner, cardSource);
+            await PowerCmd.Apply<CasterUpgradePower>(context, Owner, 1, Owner, cardSource);
         }
     }
 }

@@ -10,7 +10,7 @@ using STS2RitsuLib.Interop.AutoRegistration;
 namespace Blaze.Scripts.Powers;
 
 [RegisterPower]
-public sealed class CasterStancePower : BlazePower
+public class CasterStancePower : BlazePower
 {
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Single;
@@ -20,7 +20,7 @@ public sealed class CasterStancePower : BlazePower
         if (power == this)
         {
             if (Owner.Player != null) BlazeRunState.SetStance(Owner.Player, true);
-            var enhanced = Owner.HasPower<StanceUpgradePower>();
+            var enhanced = this is CasterUpgradePower;
             await PowerCmd.Apply<BlazeTemporaryStrengthPower>(choiceContext, Owner, enhanced ? 3 : 2, Owner, null);
             if (enhanced)
             {

@@ -28,7 +28,6 @@ public static class Entry
         var assembly = Assembly.GetExecutingAssembly();
         RitsuLibFramework.EnsureGodotScriptsRegistered(assembly);
         ModTypeDiscoveryHub.RegisterModAssembly("BLAZE", assembly);
-        new Harmony("sts2.blaze").PatchAll(assembly);
         RitsuLibFramework.CreateContentPack("Blaze")
             .Apply();
         using (RitsuLibFramework.BeginModDataRegistration("Blaze"))

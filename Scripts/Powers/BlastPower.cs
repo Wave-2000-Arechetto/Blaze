@@ -20,7 +20,7 @@ public sealed class BlastPower : BlazePower
 
     public override async Task AfterSideTurnEnd(PlayerChoiceContext choiceContext, CombatSide side, IEnumerable<Creature> participants)
     {
-        if (side == Owner.Side)
+        if (side == CombatSide.Enemy)
             await MegaCrit.Sts2.Core.Commands.PowerCmd.Remove(this);
     }
 }

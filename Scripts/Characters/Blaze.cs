@@ -52,15 +52,15 @@ public class Blaze : ModCharacterTemplate<BlazeCardPool, BlazeRelicPool, BlazePo
 
     public static readonly List<BlazeCharacterSkinData> GuardSkins = new()
     {
-        new("guard1", "近卫1", "res://Blaze/scenes/BlazeGuard1Model.tscn"),
-        new("guard2", "近卫2", "res://Blaze/scenes/BlazeGuard2Model.tscn"),
-        new("guard3", "近卫3", "res://Blaze/scenes/BlazeGuard3Model.tscn")
+        new("guard1", "近卫1", "res://Blaze/scenes/BlazeGuard1Model.tscn", 1.5f),
+        new("guard2", "近卫2", "res://Blaze/scenes/BlazeGuard2Model.tscn", 1.5f),
+        new("guard3", "近卫3", "res://Blaze/scenes/BlazeGuard3Model.tscn", 1.5f)
     };
     public static readonly List<BlazeCharacterSkinData> CasterSkins = new()
     {
-        new("caster1", "术师1", "res://Blaze/scenes/BlazeCaster1Model.tscn"),
-        new("caster2", "术师2", "res://Blaze/scenes/BlazeCaster2Model.tscn"),
-        new("caster3", "术师3", "res://Blaze/scenes/BlazeCaster3Model.tscn")
+        new("caster1", "术师1", "res://Blaze/scenes/BlazeCaster1Model.tscn", 1.5f),
+        new("caster2", "术师2", "res://Blaze/scenes/BlazeCaster2Model.tscn", 1.5f),
+        new("caster3", "术师3", "res://Blaze/scenes/BlazeCaster3Model.tscn", 0.75f)
     };
     public static List<BlazeCharacterSkinData> Skins => GuardSkins;
     public static BlazeCharacterSkinData SelectedSkin { get; set; } = GuardSkins[0];

@@ -78,6 +78,19 @@ public static class BlazeMechanics
         CardCmd.Preview(card);
     }
 
+    public static async Task CandleChosenCard(PlayerChoiceContext context, Player player, CardModel card)
+    {
+        if (!ShouldCandle(card))
+        {
+            return;
+        }
+        if (!card.Keywords.Contains(BlazeKeywords.CandleKeyword))
+        {
+            CardCmd.ApplyKeyword(card, BlazeKeywords.CandledKeyword);
+        }
+        await CardCmd.Exhaust(context, card);
+        await StoreCandleCard(context, player, card);
+    }
     public static async Task CandleChosenCard(PlayerChoiceContext context, Player player, CardModel card, bool preview)
     {
         if (!ShouldCandle(card))
@@ -331,19 +344,40 @@ public static class BlazeMechanics
 
     public static async Task SwitchStance(PlayerChoiceContext context, Creature owner)
     {
-        var guardStance = owner.GetPower<GuardStancePower>();
-        var casterStance = owner.GetPower<CasterStancePower>();
-        if (guardStance != null)
+        var guardStance = owner.GetPower<GuardUpgradePower>() as GuardStancePower
+            ?? owner.GetPower<GuardStancePower>();
+        var casterStance = owner.GetPower<CasterUpgradePower>() as CasterStancePower
+            ?? owner.GetPower<CasterStancePower>();
+        var player = owner.Player;
+        var targetCaster = guardStance != null || casterStance == null;
+        var upgraded = owner.HasPower<StanceUpgradePower>();
+
+        if (player != null)
+            BlazeRunState.SetStance(player, targetCaster);
+
+        if (targetCaster)
         {
-            await PowerCmd.Remove(guardStance);
             if (casterStance == null)
-                await PowerCmd.Apply<CasterStancePower>(context, owner, 1, owner, null);
+            {
+                if (upgraded)
+                    await PowerCmd.Apply<CasterUpgradePower>(context, owner, 1, owner, null);
+                else
+                    await PowerCmd.Apply<CasterStancePower>(context, owner, 1, owner, null);
+            }
+            if (guardStance != null)
+                await PowerCmd.Remove(guardStance);
         }
         else
         {
+            if (guardStance == null)
+            {
+                if (upgraded)
+                    await PowerCmd.Apply<GuardUpgradePower>(context, owner, 1, owner, null);
+                else
+                    await PowerCmd.Apply<GuardStancePower>(context, owner, 1, owner, null);
+            }
             if (casterStance != null)
                 await PowerCmd.Remove(casterStance);
-            await PowerCmd.Apply<GuardStancePower>(context, owner, 1, owner, null);
         }
 
         BlazeRunState.CaptureStance(owner);

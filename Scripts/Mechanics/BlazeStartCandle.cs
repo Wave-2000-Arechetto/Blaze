@@ -63,7 +63,9 @@ public static class BlazeStartCandle
 
         foreach (var card in cards)
         {
-            await BlazeMechanics.CandleChosenCard(context, player, card, false);
+            // 清除从牌组原卡克隆继承的关键词，避免被 CandleChosenCard 误判为“已在战斗中燃烛”。
+            card.RemoveModKeyword(BlazeKeywords.CandledKeyword);
+            await BlazeMechanics.CandleChosenCard(context, player, card);
         }
     }
 }

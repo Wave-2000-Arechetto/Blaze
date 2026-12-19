@@ -27,9 +27,16 @@
   "BLAZE_POWER_EMERGENCY_CURE_POWER.description": "回合结束时，失去{Amount}点生命。",
   "BLAZE_POWER_EMERGENCY_CURE_POWER.smartDescription": "回合结束时，失去{Amount}点生命。",
 
+  "BLAZE_POWER_GUARD_UPGRADE_POWER.title": "近卫升级",
+  "BLAZE_POWER_GUARD_UPGRADE_POWER.description": "近卫姿态已升级。",
+  "BLAZE_POWER_GUARD_UPGRADE_POWER.smartDescription": "近卫姿态已升级。",
+
+  "BLAZE_POWER_CASTER_UPGRADE_POWER.title": "术师升级",
+  "BLAZE_POWER_CASTER_UPGRADE_POWER.description": "术师姿态已升级。",
+  "BLAZE_POWER_CASTER_UPGRADE_POWER.smartDescription": "术师姿态已升级。",
   "BLAZE_POWER_GUARD_STANCE_POWER.title": "近卫",
   "BLAZE_POWER_GUARD_STANCE_POWER.description": "进入时获得8点[gold]格挡[/gold]。\n每当你受到攻击伤害时，给予来源1层[gold]灼燃损伤[/gold]。",
-  "BLAZE_POWER_GUARD_STANCE_POWER.smartDescription": "进入时获得8点[gold]格挡[/gold]。\n每当你受到攻击伤害时，给予来源1层[gold]灼燃损伤[/gold]。",
+  "BLAZE_POWER_GUARD_STANCE_POWER.alt.description": "进入时获得12点[gold]格挡[/gold]并[gold]秉烛[/gold]1。\n每当你受到攻击伤害时，给予来源1层[gold]灼燃损伤[/gold]。",
 
   "BLAZE_POWER_HAND_OF_HELP_POWER.title": "炙手之援",
   "BLAZE_POWER_HAND_OF_HELP_POWER.description": "你的回合结束时，给予所有敌人{Amount}点[gold]灼燃损伤[/gold]。",

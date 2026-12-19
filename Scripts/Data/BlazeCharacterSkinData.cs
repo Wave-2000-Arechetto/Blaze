@@ -1,4 +1,3 @@
-// Blaze/Scripts/Data/CharacterSkinData.cs
 namespace Blaze.Scripts.Data;
 
 public class BlazeCharacterSkinData
@@ -6,9 +5,13 @@ public class BlazeCharacterSkinData
     public string Id { get; }
     public string Name { get; }
     public string ModelPath { get; }
+    public float Scale { get; }
 
-    public BlazeCharacterSkinData(string id, string name, string path)
+    public BlazeCharacterSkinData(string id, string name, string path, float scale)
     {
-        Id = id; Name = name; ModelPath = path;
+        Id = id;
+        Name = name;
+        ModelPath = path;
+        Scale = scale;
     }
 }
