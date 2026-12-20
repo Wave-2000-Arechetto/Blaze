@@ -14,6 +14,8 @@
   "BLAZE_KEYWORD_CHANGE_STANCE.title": "切换姿态",
   "BLAZE_KEYWORD_CHANGE_STANCE.description": "在[gold]近卫[/gold]和[gold]术师[/gold]之间切换。",
 
+  "BLAZE_KEYWORD_FIRE_DAMAGE.title": "灼燃伤害",
+  "BLAZE_KEYWORD_FIRE_DAMAGE.description": "造成未被格挡的伤害时，给予目标1层[gold]灼燃损伤[/gold]。",
 
   "BLAZE_KEYWORD_ELITE_OPERATOR.title": "精英干员牌",
   "BLAZE_KEYWORD_ELITE_OPERATOR.description": "由煌的卡牌效果生成的精英干员牌。"

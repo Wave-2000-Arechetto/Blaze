@@ -7,10 +7,18 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.ValueProps;
 using STS2RitsuLib.Interop.AutoRegistration;
+using Blaze.Scripts.Enums;
+using MegaCrit.Sts2.Core.HoverTips;
 namespace Blaze.Scripts.Cards.Common;
 [RegisterCard(typeof(BlazeCardPool))]
 public sealed class RelaxTime : BlazeCard
 {
+    protected override IEnumerable<IHoverTip> AdditionalHoverTips =>
+    [
+        HoverTipFactory.FromKeyword(BlazeKeywords.ChangeStanceKeyword),
+        HoverTipFactory.FromPower<GuardStancePower>(),
+        HoverTipFactory.FromPower<CasterStancePower>(),
+    ];
     public override bool GainsBlock => true;
     protected override IEnumerable<DynamicVar> CanonicalVars => [new BlockVar(8, ValueProp.Move)];
     public RelaxTime() : base(1, CardType.Skill, CardRarity.Common, TargetType.Self) { }

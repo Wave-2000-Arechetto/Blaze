@@ -19,6 +19,7 @@ public class BlazeKeywords
     public static readonly string Bring = ModContentRegistry.GetQualifiedKeywordId("Blaze", nameof(Bring));
     
     public static readonly string ChangeStance = ModContentRegistry.GetQualifiedKeywordId("Blaze", nameof(ChangeStance));
+    public static readonly string FireDamage = ModContentRegistry.GetQualifiedKeywordId("Blaze", nameof(FireDamage));
 
     public static readonly string BringOut = ModContentRegistry.GetQualifiedKeywordId("Blaze", nameof(BringOut));
     
@@ -26,5 +27,6 @@ public class BlazeKeywords
     public static readonly CardKeyword BringOutKeyword = BringOut.GetModCardKeyword();
     public static readonly CardKeyword CandledKeyword = Candled.GetModCardKeyword();
     public static readonly CardKeyword CandleKeyword = Candle.GetModCardKeyword();
+    public static readonly CardKeyword FireDamageKeyword = FireDamage.GetModCardKeyword();
     public static readonly CardKeyword ChangeStanceKeyword = ChangeStance.GetModCardKeyword();
 }
