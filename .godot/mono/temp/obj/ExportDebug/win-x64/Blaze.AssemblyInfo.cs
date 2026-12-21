@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Blaze")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("ExportDebug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+07881925f0b9649f6d6e6cc653912b4f3a51f237")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+942bf4ce3650cd0115458cba770f035839cc4e4a")]
 [assembly: System.Reflection.AssemblyProductAttribute("Blaze")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Blaze")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -259,7 +259,7 @@ public class Blaze : ModCharacterTemplate<BlazeCardPool, BlazeRelicPool, BlazePo
             ),
             Audio: new(
                 // 攻击音效
-                AttackSfx: "res://Blaze/audio/p_atk_blaze_s.wav",
+                AttackSfx: BlazeRunState.IsCaster(BlazeRunState.CurrentSfxStancePlayer) ? "res://Blaze/audio/p_atk_firemag_n.mp3" : "res://Blaze/audio/p_atk_chainsaw_n.mp3",
                 // 施法音效
                 CastSfx: null,
                 // 死亡音效

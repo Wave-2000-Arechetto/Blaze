@@ -2,6 +2,8 @@ using System.Runtime.CompilerServices;
 using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.Entities.Players;
 using Blaze.Scripts.Powers;
+using HarmonyLib;
+using MegaCrit.Sts2.Core.Commands;
 
 namespace Blaze.Scripts.Mechanics;
 
@@ -12,7 +14,22 @@ public static class BlazeRunState
 
     public static CandleState For(Creature owner) => CandleStates.GetValue(owner, _ => new CandleState());
 
-    public static bool IsCaster(Player player) => StanceStates.GetValue(player, _ => new StanceState()).IsCaster;
+    public static Player? CurrentSfxStancePlayer { get; set; }
+
+    public static class BlazeStartingHpPatch
+{
+    [HarmonyPatch(typeof(CreatureCmd), nameof(CreatureCmd.TriggerAnim))]
+    [HarmonyPrefix]
+    public static void SetSfxPlayer(Creature creature, string triggerName, float waitTime)
+    {
+        CurrentSfxStancePlayer = triggerName is "Attack" ? creature.Player : null;
+    }
+}
+    public static bool IsCaster(Player? player)
+    {
+        if (player is null) return false;
+        return StanceStates.GetValue(player, _ => new StanceState()).IsCaster;
+    }
 
     public static void SetStance(Player player, bool isCaster) =>
         StanceStates.GetValue(player, _ => new StanceState()).IsCaster = isCaster;
