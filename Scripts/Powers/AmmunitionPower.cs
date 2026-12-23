@@ -23,15 +23,25 @@ public sealed class AmmunitionPower : BlazePower
         var shots = Math.Min(5, Amount);
         for (var i = 0; i < shots; i++)
         {
+            
+            
+        }
+        for (var i = 0; i < shots; i++)
+        {
             var targets = CombatState.HittableEnemies.ToList();
             if (targets.Count == 0) break;
             var target = targets[Owner.Player!.RunState.Rng.CombatCardSelection.NextInt(targets.Count)];
-            BlazeFx.PlayOn(target, "blaze2_skill_03_hit_02", 2, false);
-            await Cmd.Wait(0.2f);
-            var results = await CreatureCmd.Damage(context, target, 1, ValueProp.Unpowered, Owner);
+            BlazeFx.PlayOn(Owner, "blaze2_skill_03_start", 2, false);
+            SfxCmd.Play("res://Blaze/audio/p_atk_hcnsrfr_s.wav");
             
+            var results = await CreatureCmd.Damage(context, target, 1, ValueProp.Unpowered, Owner);
             if (results.Any(r => r.UnblockedDamage > 0) && !target.IsDead)
+            {
                 await BlazeMechanics.ApplyBurnFromFireDamage(context, target, Owner);
+                BlazeFx.PlayOn(target, "blaze2_skill_03_hit_02", 2, false);
+                SfxCmd.Play("res://Blaze/audio/p_imp_hcnsrfr_s.wav");
+            }
+                
             await PowerCmd.Decrement(this);
         }
     }

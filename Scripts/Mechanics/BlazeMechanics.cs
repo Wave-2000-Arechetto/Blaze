@@ -112,10 +112,10 @@ public static class BlazeMechanics
         if (cards.Count == 0)
             return;
 
-        var selected = await CardSelectCmd.FromChooseACardScreen(context, cards, player, canSkip: true);
-        if (selected != null && ShouldCandle(selected))
+        var selected = await CardSelectCmd.FromSimpleGrid(context, cards.Where(ShouldCandle).ToList(), player, new CardSelectorPrefs(CardSelectorPrefs.ExhaustSelectionPrompt, 1));
+        if (selected != null)
         {
-            await CandleChosenCard(context, player, selected, true);
+            await CandleChosenCard(context, player, selected.FirstOrDefault()!, true);
             
         }
             
@@ -128,9 +128,9 @@ public static class BlazeMechanics
             return;
 
         var selected = await CardSelectCmd.FromHand(context, player,
-            new CardSelectorPrefs(CardSelectorPrefs.ExhaustSelectionPrompt, 1), c => c != source, source);
+            new CardSelectorPrefs(CardSelectorPrefs.ExhaustSelectionPrompt, 1), c => c != source && ShouldCandle(c), source);
         var card = selected.FirstOrDefault();
-        if (card != null && ShouldCandle(card))
+        if (card != null)
         {
             await CandleChosenCard(context, player, card, true);
         }
@@ -142,10 +142,10 @@ public static class BlazeMechanics
         if (pile.IsEmpty)
             return;
 
-        var selected = await CardSelectCmd.FromSimpleGrid(context, pile.Cards.ToList(), player,
+        var selected = await CardSelectCmd.FromSimpleGrid(context, pile.Cards.Where(ShouldCandle).ToList(), player,
             new CardSelectorPrefs(CardSelectorPrefs.ExhaustSelectionPrompt, 1));
         var card = selected.FirstOrDefault();
-        if (card != null && ShouldCandle(card))
+        if (card != null)
         {
             await CandleChosenCard(context, player, card, true);
             

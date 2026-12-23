@@ -22,10 +22,12 @@ export.json::JSON::-1::1795448248::0::1::::<><><>0<>0<><>::
 Blaze.json::JSON::-1::1794662376::0::1::::<><><>0<>0<><>::
 ::res://Blaze/::1797857688
 skin.json::JSON::-1::1779087548::0::1::::<><><>0<>0<><>::
-::res://Blaze/audio/::1797855188
+::res://Blaze/audio/::1797907707
 p_atk_chainsaw_n.mp3::AudioStreamMP3::6682368883541125443::1791368876::1797857697::1::::<><><>0<>0<>04d2294d74149ac67a2a905b13d3e25d<>res://.godot/imported/p_atk_chainsaw_n.mp3-f09a0cc1f17595da94ff3bc64e4c4c93.mp3str::
 p_atk_firemag_n.mp3::AudioStreamMP3::2994304500617044178::1791368876::1797857697::1::::<><><>0<>0<>bc84e7bf18a7a315b61d3ed160c4cd18<>res://.godot/imported/p_atk_firemag_n.mp3-2844fcb7f11d62c878f04018af502721.mp3str::
+p_atk_hcnsrfr_s.wav::AudioStreamWAV::731338054136748007::1797856886::1797907006::1::::<><><>0<>0<>6ff1635f527ef239fa96b61833f45bfa<>res://.godot/imported/p_atk_hcnsrfr_s.wav-c2d42eff2f9f728440e7384d9b372c3d.sample::
 p_imp_chainsaw_n.mp3::AudioStreamMP3::7428950448248652451::1791368876::1797857697::1::::<><><>0<>0<>c4324b5f70de3e62afe0fe6a27a3e39a<>res://.godot/imported/p_imp_chainsaw_n.mp3-7f115dfc46f7cf8dcfc4cb4c82b94cc6.mp3str::
+p_imp_hcnsrfr_s.wav::AudioStreamWAV::8844575251127138337::1797856886::1797907777::1::::<><><>0<>0<>741d34f64433d86a8fac7d018dcf50c2<>res://.godot/imported/p_imp_hcnsrfr_s.wav-1cf586a8c7741547efadfd705dd3a454.sample::
 ::res://Blaze/images/::1797322990
 111.png::CompressedTexture2D::2544501484019745970::1778032900::1794761570::1::::<><><>0<>0<>c21a48ce9d1632f6776a2d71c13e509e<>res://.godot/imported/111.png-03c6bcacf5badf5d4df112fadf8d9ad7.ctex::
 222.png::CompressedTexture2D::5103889889293696158::1778032900::1794761570::1::::<><><>0<>0<>685d2bd816b26fc18b187db58dbcca84<>res://.godot/imported/222.png-743dad6718247daf973a56cf8dcc00e8.ctex::
@@ -449,7 +451,7 @@ Sad.cs::CSharpScript::6129652178373107003::1797595860::0::1::::<><><>0<>0<><>::
 SeenAsCaster.cs::CSharpScript::7474982724122803757::1797596668::0::1::::<><><>0<>0<><>::
 Teach.cs::CSharpScript::3263334606532192527::1797597039::0::1::::<><><>0<>0<><>::
 ::res://Scripts/Characters/::1797318759
-Blaze.cs::CSharpScript::8023049976789884059::1797856907::0::1::::<><><>0<>0<><>::
+Blaze.cs::CSharpScript::8023049976789884059::1797905255::0::1::::<><><>0<>0<><>::
 BlazeCharacterVisuals.cs::CSharpScript::4050120271394615475::1797674630::0::1::::<><><>0<>0<><>::
 BlazeSkinPreviewPanel.cs::CSharpScript::9008156200739450449::1797594999::0::1::::<><><>0<>0<><>::
 BlazeSkinSelectScreen.cs::CSharpScript::7478337746601067704::1795231190::0::1::::<><><>0<>0<><>::
@@ -478,7 +480,7 @@ BlazeRelicPool.cs::CSharpScript::98795609957784608::1794662384::0::1::::<><><>0<
 BlazeTokenCardPool.cs::CSharpScript::7896354068990841298::1795269454::0::1::::<><><>0<>0<><>::
 ::res://Scripts/Powers/::1797674837
 AllPower.cs::CSharpScript::7648627684220932961::1795448194::0::1::::<><><>0<>0<><>::
-AmmunitionPower.cs::CSharpScript::8729318105823945981::1797508673::0::1::::<><><>0<>0<><>::
+AmmunitionPower.cs::CSharpScript::8729318105823945981::1797907754::0::1::::<><><>0<>0<><>::
 BangTianPower.cs::CSharpScript::7442052873892052897::1794743214::0::1::::<><><>0<>0<><>::
 BlastPower.cs::CSharpScript::2434935225466357704::1797649547::0::1::::<><><>0<>0<><>::
 BlazePower.cs::CSharpScript::1825093510003459726::1795799518::0::1::::<><><>0<>0<><>::

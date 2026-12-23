@@ -52,15 +52,15 @@ public class Blaze : ModCharacterTemplate<BlazeCardPool, BlazeRelicPool, BlazePo
 
     public static readonly List<BlazeCharacterSkinData> GuardSkins = new()
     {
-        new("guard1", "近卫1", "res://Blaze/scenes/BlazeGuard1Model.tscn", 1.5f),
-        new("guard2", "近卫2", "res://Blaze/scenes/BlazeGuard2Model.tscn", 1.5f),
-        new("guard3", "近卫3", "res://Blaze/scenes/BlazeGuard3Model.tscn", 1.5f)
+        new("guard1", "默认", "res://Blaze/scenes/BlazeGuard1Model.tscn", 1.5f),
+        new("guard2", "爆裂菲林", "res://Blaze/scenes/BlazeGuard2Model.tscn", 1.5f),
+        new("guard3", "易爆蓝焰", "res://Blaze/scenes/BlazeGuard3Model.tscn", 1.5f)
     };
     public static readonly List<BlazeCharacterSkinData> CasterSkins = new()
     {
-        new("caster1", "术师1", "res://Blaze/scenes/BlazeCaster1Model.tscn", 1.5f),
-        new("caster2", "术师2", "res://Blaze/scenes/BlazeCaster2Model.tscn", 1.5f),
-        new("caster3", "术师3", "res://Blaze/scenes/BlazeCaster3Model.tscn", 0.75f)
+        new("caster1", "默认", "res://Blaze/scenes/BlazeCaster1Model.tscn", 1.5f),
+        new("caster2", "夜归人", "res://Blaze/scenes/BlazeCaster2Model.tscn", 1.5f),
+        new("caster3", "夜行烛火", "res://Blaze/scenes/BlazeCaster3Model.tscn", 0.75f)
     };
     public static List<BlazeCharacterSkinData> Skins => GuardSkins;
     public static BlazeCharacterSkinData SelectedSkin { get; set; } = GuardSkins[0];
@@ -214,7 +214,7 @@ public class Blaze : ModCharacterTemplate<BlazeCardPool, BlazeRelicPool, BlazePo
     // 地图上的角色标记图标、表情轮盘上的角色头像
     // public override string CustomMapMarkerPath => null;
     // 攻击音效
-    public override string CustomAttackSfx => "res://Blaze/audio/p_atk_blaze_s.wav";
+    public override string CustomAttackSfx => BlazeRunState.IsCaster(BlazeRunState.CurrentSfxStancePlayer) ? "res://Blaze/audio/p_atk_firemag_n.mp3" : "res://Blaze/audio/p_atk_chainsaw_n.mp3";
     // 施法音效
     // public override string CustomCastSfx => null;
     // 死亡音效
@@ -259,7 +259,7 @@ public class Blaze : ModCharacterTemplate<BlazeCardPool, BlazeRelicPool, BlazePo
             ),
             Audio: new(
                 // 攻击音效
-                AttackSfx: BlazeRunState.IsCaster(BlazeRunState.CurrentSfxStancePlayer) ? "res://Blaze/audio/p_atk_firemag_n.mp3" : "res://Blaze/audio/p_atk_chainsaw_n.mp3",
+                AttackSfx: CustomAttackSfx,
                 // 施法音效
                 CastSfx: null,
                 // 死亡音效
